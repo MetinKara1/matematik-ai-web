@@ -1,0 +1,87 @@
+{
+  "slug": "photomath-alternatifleri-gauth-ve-matai-karsilastirmasi",
+  "shortTitle": "Photomath Alternatifleri ve Karşılaştırma",
+  "category": "Yapay Zeka ve Matematik",
+  "symbol": "VS",
+  "formula": "Photomath vs Gauth vs Google Lens vs MatAI",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "title": "Photomath Alternatifleri (2026): Gauth, Google Lens ve MatAI",
+  "description": "Photomath alternatifleri 2026 karşılaştırması: Gauth, Google Lens ve MatAI uygulamalarının TYT-AYT paragraf desteği, Türkçe çözüm kalitesi, artıları ve eksileri.",
+  "summary": "Sadece saf denklem ve cebir işlemleri için Photomath hâlâ hızlıdır; ancak Türkçe yeni nesil TYT-AYT paragraf problemleri, geometri şekilleri ve anlaşılır Türkçe adım adım anlatım arıyorsanız MatAI veya Gauth çok daha verimli bir Photomath alternatifidir.",
+  "intro": [
+    "Fotoğrafla matematik sorusu çözen uygulama arayan öğrencilerin ilk aklına gelen araç genellikle Photomath olur. Ancak TYT ve AYT'deki uzun Türkçe problem metinleri, şekilli geometri soruları veya ödeme duvarı (Plus abonelik) arkasında kalan ayrıntılı çözüm adımları nedeniyle pek çok öğrenci 2026 yılında daha uygun bir Photomath alternatifi aramaktadır.",
+    "Bu rehberde Türkiye'deki öğrencilerin en sık karşılaştırdığı dört çözümü — Photomath, Gauth (Gauthmath), Google Lens ve MatAI — Türkçe müfredat uyumu, doğruluk oranı, fiyat modeli ve dürüst artı/eksi yönleriyle yan yana inceliyoruz."
+  ],
+  "sections": [
+    [
+      "kisa-karsilastirma",
+      "1. Photomath vs Gauth vs Google Lens vs MatAI: Hangisi Kimin İçin?",
+      [
+        "Her matematik soru çözücü aynı soru tipinde aynı başarıyı vermez. Photomath klasik cebir, kesirli denklem, türev ve integral ifadelerinde sembolik motoru sayesinde çok hızlıdır; fakat uzun Türkçe hikâyeleştirilmiş TYT problemlerinde metni denkleme çevirmekte zorlanır.",
+        "Gauth geniş yapay zeka desteğiyle sözel problemlerde Photomath'ten daha esnektir ancak Türkçe anlatım dili zaman zaman çeviri hissi verebilir ve ücretsiz soru limitleri hızlı dolabilir. Google Lens ücretsiz ve pratiktir fakat çoğunlukla doğrudan internetteki eski benzer soru linklerini getirir; özgün bir soruyu adım adım öğretmek yerine arama sonucu sunar. MatAI ise doğrudan Türkçe TYT-AYT soru dili, adım adım sade anlatım ve fotoğraf/metin/ses girişi odağıyla tasarlanmıştır."
+      ],
+      [
+        "Saf denklem & cebir hızı: Photomath güçlü, ancak Türkçe yeni nesil problemlerde zayıf",
+        "Çoklu ders & genel AI: Gauth güçlü, ancak abonelik baskısı ve çeviri üslubu görülebilir",
+        "Ücretsiz hızlı arama: Google Lens pratik, ancak adım adım öğretmen anlatımı sınırlı",
+        "Türkçe TYT-AYT & adım adım rehberlik: MatAI doğrudan Türkçe müfredata uyumlu"
+      ]
+    ],
+    [
+      "tyt-ayt-uyumu",
+      "2. Türkçe Yeni Nesil TYT-AYT Problemleri ve Geometri Performansı",
+      [
+        "ÖSYM tarzı yeni nesil sorularda zorluk yalnızca işlem yapmak değil, üç paragraflık Türkçe metni doğru matematiksel modele (denklem, oran-orantı veya fonksiyon grafiği) dönüştürmektir. Sembolik çözücüler sadece '2x + 5 = 17' gibi hazır ifadeleri okuduğu için paragraf sorularında ya hata verir ya da soruyu algılayamaz.",
+        "Yapay zeka tabanlı çözücülerde (MatAI ve Gauth gibi) ise metin, tablo ve şekil birlikte yorumlanır. Buna rağmen karmaşık geometri çizimlerinde açı etiketleri küçük veya gölgeli ise hiçbir uygulama %100 kusursuz değildir; bu yüzden okunan verilenleri ilk 5 saniyede kontrol etmek her araçta şarttır."
+      ],
+      [
+        "Paragraf + tablo içeren TYT sorularında fotoğrafı tek soru olacak şekilde net kırpın",
+        "Geometri sorularında 'AB ⊥ BC' gibi yan metin kısıtlarını mutlaka kadraja dahil edin"
+      ]
+    ],
+    [
+      "fiyat-ve-limitler",
+      "3. Ücretsiz Kullanım ve Abonelik Maliyetleri Karşılaştırması",
+      [
+        "Öğrencilerin Photomath alternatifi aramasının en büyük nedenlerinden biri temel çözüm adımlarının ücretli katmanlara taşınmasıdır. Photomath temel sonucu ücretsiz verse de detaylı açıklamalar ve animasyonlu adımlar için Photomath Plus aboneliği ister. Gauth da benzer şekilde günlük ücretsiz kullanım sonrası abonelik paketine yönlendirir.",
+        "Google Lens tamamen ücretsizdir ancak soru çözme uygulaması değil genel görsel arama aracıdır. MatAI, web ve mobil üzerinden hızlı başlangıç imkânı ve şeffaf Pro seçenekleri sunarak öğrencinin soruyu çözüp öğrenmesine odaklanır. Hangi aracı seçerseniz seçin, deneme dönemlerinde ayda kaç soru çözdüğünüzü hesaplayarak gerçekten kullandığınız özelliklere ödeme yapın."
+      ],
+      [
+        "Google Lens: %100 ücretsiz, fakat adım adım kişisel açıklama sınırlı",
+        "Photomath & Gauth: Freemium yapı, detaylı adımlar çoğunlukla ücretli pakette",
+        "MatAI: Türkçe odaklı adım adım çözüm + web konu anlatımı rehberleriyle ücretsiz destek"
+      ]
+    ],
+    [
+      "durust-arti-eksi",
+      "4. Dört Uygulamanın Dürüst Artıları ve Eksileri (MatAI Dahil)",
+      [
+        "Photomath artıları: klasik cebirde son derece kararlı sembolik hesaplama ve temiz arayüz. Eksileri: Türkçe paragraf problemlerinde yetersiz kalması ve detaylı anlatımın ücretli olması. Gauth artıları: sözel problemlerde güçlü AI modeli ve farklı ders desteği. Eksileri: yoğun abonelik yönlendirmeleri ve Türkçe terimlerde zaman zaman doğal olmayan ifadeler.",
+        "Google Lens artıları: ücretsiz, hızlı ve kurulum gerektirmemesi. Eksileri: yeni veya özgün sorularda internette eşleşme bulamayınca çözümsüz kalması. MatAI artıları: doğal Türkçe TYT-AYT dili, fotoğraf/metin/ses ile soru sorabilme ve sitedeki ücretsiz konu anlatımı rehberleriyle bütünleşik öğrenme. MatAI'nin dürüst eksileri: el yazısı çok silik veya aşırı kalabalık geometri şekillerinde OCR doğrulaması gerektirmesi ve hiçbir yapay zeka gibi %100 hatasızlık garantisi verememesidir."
+      ],
+      [
+        "Hiçbir yapay zeka cevabını sağlamasını yapmadan doğrudan doğru kabul etmeyin",
+        "İntegral ve denklem sonuçlarını türev veya yerine koyma testiyle 10 saniyede doğrulayın"
+      ]
+    ],
+    [
+      "dogru-secim-plani",
+      "5. Sınav Hazırlığında Hangi Uygulamaya Geçmelisiniz?",
+      [
+        "Eğer yalnızca lise 9–10 düzeyinde klasik denklem ve çarpanlara ayırma kontrolü yapıyorsanız Photomath işinizi görmeye devam eder. Ancak hedefiniz TYT problemler, AYT türev-integral-trigonometri ve yeni nesil soruları gerçekten anlayarak net artırmaksa, Türkçe açıklaması güçlü bir yapay zeka çözücüye geçmek zaman kazandırır.",
+        "En verimli çalışma düzeni, soruyu önce 2 dakika kendiniz denemek, takıldığınız yerde MatAI ile adım adım çözüm yolunu incelemek ve ardından ekranı kapatıp soruyu kendi defterinize bakmadan yeniden çözmektir. Bu alışkanlık uygulamayı bir kopya aracından gerçek bir özel ders asistanına dönüştürür."
+      ],
+      [
+        "1) Klasik işlem kontrolü -> Photomath yeterli olabilir",
+        "2) Türkçe TYT-AYT yeni nesil soru ve net artışı -> MatAI ile adım adım öğrenme",
+        "3) Her çözüm sonrası 1 dakikalık sağlama ve deftere tekrar -> Kalıcı sınav başarısı"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "matematik-soru-sor-cevaplasin-yapay-zeka-rehberi",
+    "title": "Matematik Soru Sor Cevaplasın: Adım Adım Çözüm Rehberi",
+    "text": "Fotoğraf ve metinle soru sorarken en doğru sonucu alma kurallarını inceleyin"
+  }
+}
