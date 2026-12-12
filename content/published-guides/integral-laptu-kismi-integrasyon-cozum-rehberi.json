@@ -1,0 +1,89 @@
+{
+  "slug": "integral-laptu-kismi-integrasyon-cozum-rehberi",
+  "shortTitle": "İntegral LAPTÜ (Kısmi İntegrasyon)",
+  "category": "İntegral ve Kalkülüs",
+  "symbol": "∫",
+  "formula": "∫ u dv = u·v − ∫ v du",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "title": "İntegral LAPTÜ Kuralı Nedir? Kısmi İntegrasyon Formülü ve Çözümlü Örnekler",
+  "description": "Kısmi integrasyonda LAPTÜ (Logaritma, Ark, Polinom, Trigonometrik, Üstel) sırasıyla u ve dv seçimi, formül uygulaması ve çözümlü integral örnekleri.",
+  "summary": "İntegralde LAPTÜ kuralı, kısmi integrasyon (∫ u dv = u·v − ∫ v du) yaparken hangi ifadeye u diyeceğinizi belirleyen öncelik sırasıdır: Logaritma, Ark (ters trigonometrik), Polinom, Trigonometrik, Üstel sırasında önde gelen ifadeye u, kalana dv denir.",
+  "intro": [
+    "İki farklı türden fonksiyonun çarpımı (örneğin x·eˣ, x·ln(x) veya x·sin(x)) integral içinde yer aldığında basit değişken değiştirme işe yaramaz; bu noktada kısmi integrasyon yöntemi devreye girer. Öğrencilerin en çok zorlandığı kısım ise hangi çarpana u, hangi çarpana dv diyeceğini seçmektir.",
+    "LAPTÜ kısaltması bu seçimi saniyeler içinde hatasız yapmanızı sağlar. Bu rehberde LAPTÜ sırasının mantığını, temel kısmi integrasyon formülünü ve en çok çıkan dört klasik örneği adım adım çözüyoruz."
+  ],
+  "sections": [
+    [
+      "laptu-nedir",
+      "1. LAPTÜ Sırası Ne Anlama Gelir ve Neden Çalışır?",
+      [
+        "Kısmi integrasyon formülü çarpımın türevinden gelir: ∫ u dv = u·v − ∫ v du. Bu formülün işe yaraması için u seçilen ifadenin türevi alındığında (du) basitleşmesi, dv seçilen ifadenin ise integralinin (v) kolayca alınabilmesi gerekir.",
+        "LAPTÜ kısaltması tam olarak bu öncelik sırasını verir — soldan sağa ilk gelen fonksiyona u, geriye kalan ifadeye ise dv dersiniz:"
+      ],
+      [
+        "L → Logaritmik fonksiyonlar: ln(x), log(x)",
+        "A → Ark (ters trigonometrik) fonksiyonlar: arctan(x), arcsin(x)",
+        "P → Polinom (cebirsel) fonksiyonlar: x, x², 3x + 1",
+        "T → Trigonometrik fonksiyonlar: sin(x), cos(x)",
+        "Ü → Üstel fonksiyonlar: eˣ, 2ˣ"
+      ]
+    ],
+    [
+      "ornek-polinom-ustel",
+      "2. Çözümlü Örnek 1: Polinom × Üstel (∫ x · eˣ dx)",
+      [
+        "x bir polinom (P), eˣ ise üstel fonksiyondur (Ü). LAPTÜ sırasında P harfi Ü harfinden önce geldiği için u = x ve dv = eˣ dx seçilir. u'nun türevini alınca du = dx olur ve x tamamen ortadan kalkar:"
+      ],
+      [
+        "u = x ⇒ du = dx",
+        "dv = eˣ dx ⇒ v = eˣ",
+        "∫ x · eˣ dx = u·v − ∫ v du = x·eˣ − ∫ eˣ dx = x·eˣ − eˣ + C"
+      ]
+    ],
+    [
+      "ornek-logaritma",
+      "3. Çözümlü Örnek 2: Logaritma × Polinom (∫ x · ln(x) dx ve ∫ ln(x) dx)",
+      [
+        "Logaritma (L) LAPTÜ sırasının en başındadır çünkü ln(x)'in doğrudan kolay bir integrali yoktur ama türevi 1/x gibi basit bir cebirsel ifadeye dönüşür. Bu yüzden yanında polinom olsa bile u = ln(x) seçilir.",
+        "Aynı yöntemle tek başına ∫ ln(x) dx integralinde bile ln(x) · 1 yazarak u = ln(x) ve dv = 1·dx seçimiyle sonuca ulaşabilirsiniz:"
+      ],
+      [
+        "Soru: ∫ ln(x) dx",
+        "u = ln(x) ⇒ du = (1/x) dx ; dv = dx ⇒ v = x",
+        "∫ ln(x) dx = x·ln(x) − ∫ x·(1/x) dx = x·ln(x) − ∫ 1 dx = x·ln(x) − x + C"
+      ]
+    ],
+    [
+      "hata-ve-saglama",
+      "4. Sık Yapılan Hatalar ve Türevle Hızlı Sağlama",
+      [
+        "Kısmi integrasyonda en sık yapılan iki hata, formüldeki eksi işaretini (u·v − ∫ v du) artı yazmak ve x²·eˣ gibi ikinci dereceden polinom içeren sorularda kısmi integrasyonu ikinci kez uygulamayı unutmaktır. Polinomun derecesi 2 ise kısmi integrasyon iki kez uygulanır veya pratik tablo (DI) yöntemi kullanılır.",
+        "İşlemi bitirdiğinizde mutlaka bulduğunuz ifadenin türevini çarpım kuralıyla alın; baştaki integrandı veriyorsa çözümünüz kesin olarak doğrudur. Karmaşık kısmi integrasyon adımlarını MatAI üzerinden adım adım kontrol ederek hangi u-dv seçiminde takıldığınızı anında görebilirsiniz."
+      ],
+      [
+        "Kontrol (∫ ln(x) dx için): (x·ln(x) − x)' = 1·ln(x) + x·(1/x) − 1 = ln(x) ✓",
+        "Belirli integralde sınırları u·v terimine de uygulamayı unutmayın: [u·v]ₐᵇ − ∫[a,b] v du"
+      ]
+    ],
+    [
+      "tablo-yontemi",
+      "5. Çözümlü Örnek 3: Polinom × Trigonometrik ve Tablo (DI) Yöntemi",
+      [
+        "∫ x·cos(x) dx gibi bir soruda LAPTÜ sırasına göre Polinom (P), Trigonometrik (T) fonksiyondan önce geldiği için u = x ve dv = cos(x) dx seçilir. Türev ve integral adımları iki satırda tamamlanır: u = x ⇒ du = dx, v = sin(x) olduğundan sonuç x·sin(x) − ∫ sin(x) dx = x·sin(x) + cos(x) + C olur.",
+        "Eğer x²·eˣ veya x²·sin(x) gibi yüksek dereceli bir polinom varsa, sol sütunda u ifadesinin türevlerini sıfır olana kadar (x² → 2x → 2 → 0), sağ sütunda dv ifadesinin integrallerini alt alta yazıp çapraz artı-eksi (+, −, +) işaretleriyle çarparak aynı sonucu yarı sürede hatasız bulabilirsiniz. Bu tablo yöntemi özellikle zamana karşı yarışılan sınavlarda işaret ve parantez hatalarını neredeyse sıfıra indirerek hem hız hem de yüksek doğruluk kazandırır."
+      ],
+      [
+        "Soru: ∫ x · cos(x) dx",
+        "u = x ⇒ du = dx ; dv = cos(x) dx ⇒ v = sin(x)",
+        "= x·sin(x) − ∫ sin(x) dx = x·sin(x) + cos(x) + C",
+        "DI Tablosu (x²·eˣ): +x²·eˣ − 2x·eˣ + 2·eˣ + C = eˣ(x² − 2x + 2) + C"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+    "title": "AYT İntegral Sınav Taktikleri",
+    "text": "Değişken değiştirme ve belirli integral alan hesabı rehberine geçin"
+  }
+}

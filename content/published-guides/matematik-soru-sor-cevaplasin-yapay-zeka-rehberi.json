@@ -1,0 +1,87 @@
+{
+  "slug": "matematik-soru-sor-cevaplasin-yapay-zeka-rehberi",
+  "shortTitle": "Matematik Soru Sor Cevaplasın",
+  "category": "Yapay Zeka ve Matematik",
+  "symbol": "AI",
+  "formula": "Fotoğraf / Metin → Adım Adım Cevap",
+  "publishedAt": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "title": "Matematik Soru Sor Cevaplasın: Fotoğrafla Adım Adım Çözüm Rehberi",
+  "description": "Matematik sorusu sorup saniyeler içinde adım adım cevap alma rehberi: denklem, türev, integral ve TYT-AYT sorularında en doğru sonucu alma taktikleri.",
+  "summary": "Yapay zekaya matematik sorusu sorup doğru cevap almanın en hızlı yolu soruyu tek başına, gölgesiz ve net biçimde yüklemek; okunan denklemi ilk 5 saniyede doğrulamak ve her çözüm adımını sağlamayla kontrol etmektir.",
+  "intro": [
+    "Ödev yaparken veya TYT-AYT deneme sınavına hazırlanırken takıldığınız bir soruda saatlerce beklemek yerine 'matematik soru sor cevaplasın' mantığıyla çalışan yapay zeka çözücüler büyük hız kazandırır. Ancak pek çok öğrenci yalnızca nihai şıkkı alıp geçtiği veya bulanık bir fotoğraf yüklediği için hem hatalı sonuçlarla karşılaşır hem de benzer soruyu sınavda tekrar kaçırır.",
+    "Bu rehberde hem metinle hem de fotoğrafla matematik sorusu sorarken doğruluk oranını en üst seviyeye çıkaracak kuralları, hangi soru tiplerinde nelere dikkat etmeniz gerektiğini ve aldığınız cevabı kalıcı öğrenmeye dönüştürme yöntemini paylaşıyoruz."
+  ],
+  "sections": [
+    [
+      "dogru-sorma",
+      "1. Matematik Sorusu Sorarken Doğru Cevap Almanın 4 Altın Kuralı",
+      [
+        "İster fotoğraf yükleyin ister klavyeyle yazın, yapay zekanın hatasız çözüm üretmesi girdinin belirsiz olmamasına bağlıdır. Kesirli ifadelerde parantez eksikliği — örneğin (x+2)/(x-1) yerine x+2/x-1 yazmak — tamamen farklı bir denklem anlamına gelir ve yanlış cevap üretir.",
+        "Fotoğrafla soru sorarken kamerayı kağıda tam dik tutun, yalnızca tek bir soruyu kırpın ve şeklin hemen yanındaki 'AB = AC' veya 'x > 0' gibi verilen kısıtları asla kadraj dışında bırakmayın."
+      ],
+      [
+        "Metinde parantez kullanın: (x² − 4) / (x − 2)",
+        "Fotoğrafta tek kare = tek soru kuralını uygulayın",
+        "Geometri ve grafik sorularında tüm verilen metni şekille birlikte çekin"
+      ]
+    ],
+    [
+      "hangi-konular",
+      "2. Hangi Matematik Konularında Adım Adım Cevap Alabilirsiniz?",
+      [
+        "MatAI gibi modern matematik soru çözücüler yalnızca dört işlem veya basit denklemleri değil; TYT problemler, üslü-köklü sayılar, fonksiyonlar, ikinci dereceden eşitsizlikler, logaritma, limit, türev ve integral dahil tüm lise ve üniversiteye hazırlık müfredatını adım adım çözebilir.",
+        "Özellikle uzun işlemli türev ve integral sorularında tek bir sonuç yerine ara dönüşümleri (örneğin u = x² + 1 seçimi ve sınır güncellemesi) görmek, kendi çözümünüzde nerede takıldığınızı anında fark etmenizi sağlar."
+      ],
+      [
+        "TYT: Problemler, mutlak değer, üslü-köklü sayılar, çarpanlara ayırma, fonksiyonlar",
+        "AYT: Polinom, parabol, trigonometri, logaritma, limit, türev ve integral"
+      ]
+    ],
+    [
+      "dogrulama",
+      "3. Gelen Cevabı 10 Saniyede Nasıl Doğrularsınız?",
+      [
+        "Yapay zeka modelleri hız kazandırır ancak hiçbir sistem %100 hatasız değildir; özellikle el yazısı silikse veya çok adımlı bir geometri sorusu çözülüyorsa ufak bir işaret hatası olabilir. Bu yüzden gelen cevabı mutlaka basit bir sağlamayla test edin.",
+        "Denklem kökünü orijinal soruda yerine koyun, logaritma ve köklü ifadelerde tanım kümesini kontrol edin, belirsiz integralde ise bulduğunuz sonucun türevini alarak baştaki ifadeyi verip vermediğine bakın."
+      ],
+      [
+        "Okunan soru kitapçıktakiyle birebir aynı mı?",
+        "Bulunan kök paydayı sıfır veya kök içini negatif yapıyor mu?",
+        "İntegral cevabının türevi baştaki ifadeyi veriyor mu?"
+      ]
+    ],
+    [
+      "kalici-ogrenme",
+      "4. Cevabı Gördükten Sonra Net Artıran 3 Dakikalık Tekrar",
+      [
+        "Bir sorunun cevabını yalnızca ekrandan okuyup geçmek, birkaç gün sonra aynı kalıp denemede çıktığında soruyu yeniden yapamamanıza neden olur. Bunun yerine cevabı inceledikten sonra ekranı kapatın ve soruyu boş kağıda bakmadan baştan çözün.",
+        "Takıldığınız kırılma noktasını tek cümleyle kenara not edin ve aynı konudan iki benzer örnek daha çözün. MatAI'nin adım adım açıklamalarını bu disiplinle kullandığınızda 'soru sor cevap al' süreci doğrudan kalıcı sınav netine dönüşür."
+      ],
+      [
+        "1) Önce 2 dakika kendin dene, takıldığın yeri netleştir",
+        "2) Adım adım çözümü incele ve kırılma noktasını not et",
+        "3) Ekranı kapatıp soruyu temiz kağıda kendi başına tekrar çöz"
+      ]
+    ],
+    [
+      "sik-sorulan-hatalar",
+      "5. Fotoğraf ve Metin Girişinde En Sık Yapılan 3 Hata",
+      [
+        "Birinci hata, sayfada birden fazla soruyu aynı fotoğrafa dahil etmektir; bu durumda yapay zeka iki sorunun sayılarını birleştirebilir veya yanlış soruyu çözebilir. İkinci hata, parlak lamba altında eğik açıyla fotoğraf çekmektir; üs (x²) ve kesir çizgileri perspektifte bozulduğu için hatalı okunur.",
+        "Üçüncü hata ise çok aşamalı yeni nesil TYT paragraf problemlerinde yalnızca sorunun son cümlesini kesip üstteki tabloyu veya grafiği kırpmaktır. Sorunun tüm bağlamını tek net karede verdiğinizde ve cevabı kendi defterinizde tekrar ettiğinizde hem zamandan kazanır hem de gerçek sınav performansınızı istikrarlı biçimde yükseltirsiniz. Ayrıca her akşam yalnızca 15 dakikanızı o gün takıldığınız üç soruyu temiz kağıda bakmadan tekrar çözmeye ayırırsanız, bir ay içinde hem işlem hızınızın hem de TYT ve AYT deneme sınavlarındaki gerçek matematik netlerinizin belirgin biçimde arttığını görürsünüz."
+      ],
+      [
+        "Her zaman 1 fotoğraf = 1 tam soru (tablo + metin + şıklar net)",
+        "Karanlık ve gölgeli çekim yerine düz gün ışığında dik açı kullanın",
+        "Haftalık düzenli yanlış soru defteri tutarak aynı işlem hatasını sınavda ikinci kez yapmayın"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "fotografla-matematik-sorusu-cozerken-dogru-sonuc-alma-rehberi",
+    "title": "Fotoğrafla Matematik Sorusu Çözme Rehberi",
+    "text": "Fotoğraf çekim kuralları ve OCR doğrulama ipuçlarını inceleyin"
+  }
+}
