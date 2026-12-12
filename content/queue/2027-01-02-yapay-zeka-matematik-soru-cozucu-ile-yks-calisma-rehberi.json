@@ -1,0 +1,94 @@
+{
+  "slug": "yapay-zeka-matematik-soru-cozucu-ile-yks-calisma-rehberi",
+  "shortTitle": "Yapay Zeka ile YKS Matematik Programı",
+  "category": "YKS Çalışma ve Yapay Zeka",
+  "symbol": "AI",
+  "formula": "Dene → Kontrol → Analiz",
+  "publishAfter": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "title": "Yapay Zeka Matematik Soru Çözücü ile YKS Çalışma Programı Nasıl Kurulur?",
+  "description": "Yapay zeka matematik soru çözücü kullanarak TYT ve AYT netlerinizi artıracak haftalık YKS çalışma programı, hata analiz matrisi ve aktif çözüm protokolünü öğrenin.",
+  "summary": "Yapay zeka matematik soru çözücüyü verimli kullanmanın temel kuralı, çözüme bakmadan önce her soruda en az 3 dakika kendi başınıza uğraşmak ve yapay zekayı yalnızca takıldığınız adımı teşhis eden bir öğretmen gibi kullanmaktır. Yanlışları kavram, işlem ve süre hatası olarak sınıflandırmak net artışını hızlandırır.",
+  "intro": [
+    "TYT ve AYT Matematik hazırlığında öğrencilerin en sık yaşadığı tıkanma noktası, gece geç saatte veya bireysel çalışma sırasında çözemedikleri soruların birikmesidir. Yapay zeka destekli matematik soru çözücüler bu boşluğu anında doldursa da, yanlış alışkanlıkla kullanıldığında (soruyu okur okumaz çözüme bakmak) öğrenme yerine pasif okuma yanılgısı yaratır.",
+    "Bu rehberde yapay zeka matematik soru çözücüyü YKS çalışma rutininize bilimsel ve ölçülebilir biçimde nasıl entegre edeceğinizi, haftalık çalışma döngüsünü, 3 sütunlu hata analiz matrisini ve sınav öncesi son 30 gün tekrar protokolünü somut adımlarla anlatıyoruz."
+  ],
+  "sections": [
+    [
+      "uc-dakika-kurali",
+      "1. Altın Kural: Pasif Okuma Tuzağından Kurtulmak İçin '3 Dakika Protokolü'",
+      [
+        "Bir matematik sorusunun çözümünü baştan sona okuyup 'anladım' demek ile o soruyu sınav anında sıfırdan çözebilmek tamamen farklı becerilerdir. Çözemediğiniz bir soruyu doğrudan yapay zekaya taratıp tam çözümü okumak kısa vadede rahatlatıcı görünse de, ertesi hafta benzer bir soruda yine takılmanıza yol açar.",
+        "Bunun yerine '3 Dakika Protokolü' uygulayın: Soruya en az 3 dakika boyunca kağıt-kalemle uğraşın, bildiğiniz formülleri ve verilenleri yazın. Tıkandığınızda tam çözümü değil, yalnızca takıldığınız ilk adımı kontrol edin; ardından çözümü kapatıp kalan kısmı kendi başınıza tamamlayın."
+      ],
+      [
+        "Adım 1 (0–3 dk): Verilenleri yaz, şekil çiz, en az bir çözüm yolu dene",
+        "Adım 2 (Kontrol): Kendi yazdığın adımla adım adım çözümü karşılaştır, kırılma satırını bul",
+        "Adım 3 (Yeniden çöz): Ekranı kapatıp soruyu 24 saat sonra temiz kağıda tekrar çöz",
+        "Adım 4 (Benzer soru): Aynı kazanımdan farklı sayılarla 1 pekiştirme sorusu çöz"
+      ]
+    ],
+    [
+      "haftalik-program",
+      "2. Örnek Haftalık YKS Matematik Çalışma Döngüsü (Pazartesi–Pazar)",
+      [
+        "Verimli bir YKS programı her gün rastgele soru çözmek yerine konu öğrenimi, karma tarama ve yanlış temizliği dengesine dayanmalıdır. Aşağıdaki 7 günlük şablon hem okul/dershane temposuna hem de bireysel hazırlanan adaylara kolayca uyarlanabilir.",
+        "Özellikle çarşamba ve pazar günlerini yalnızca 'yanlış defteri temizliği' için ayırmak, yeni konu öğrenmekten çok daha hızlı net artışı sağlar."
+      ],
+      [
+        "Pazartesi–Salı: 1 yeni AYT/TYT konu çalışması + orta düzey 40 soru + takılan soruların adım analizi",
+        "Çarşamba: Geçen haftanın çözülemeyen 15 sorusunu yeniden çözme (ekransız test) + 1 TYT branş denemesi",
+        "Perşembe–Cuma: Yeni konunun ÖSYM tarzı ileri soruları (35 soru) + günlük 15 TYT problem / geometri",
+        "Cumartesi: Süreli tam TYT veya AYT Matematik denemesi (sınav saatinde, kesintisiz)",
+        "Pazar: Denemedeki tüm boş ve yanlışların 3 sütunlu hata matrisine işlenmesi + haftalık zayıf konu tekrarı"
+      ]
+    ],
+    [
+      "hata-analiz-matrisi",
+      "3. Somut Örnek: 3 Sütunlu Hata Analiz Matrisi Nasıl Çalışır?",
+      [
+        "Haftada 40 yanlış yapan bir YKS adayını düşünelim. Bu 40 yanlışın tamamı 'konu bilmiyorum' anlamına gelmez; yanlışların kök nedenini üç kategoriye ayırdığınızda hangi çalışmanın size en hızlı net getireceği ortaya çıkar.",
+        "Örneğin bir haftalık deneme ve test taramasında 40 yanlış şu şekilde dağılmış olsun: 18 işlem/dikkatsizlik hatası, 14 kavram/formül eksikliği, 8 süre/strateji hatası. Bu tablo öğrenciye yeni konu videosu izlemek yerine işlem kontrol alışkanlığı kazanması gerektiğini açıkça gösterir."
+      ],
+      [
+        "İşlem Hatası (18 soru / %45): İşaret, parantez veya soru kökünü yanlış okuma ⇒ Her adım sonunda 5 saniyelik kontrol",
+        "Kavram Eksikliği (14 soru / %35): Örn. çift katlı kök veya parabol teğet şartı ⇒ Kısa konu özeti + 10 hedefli soru",
+        "Süre Tuzağı (8 soru / %20): Tek soruda 4 dakikadan fazla kalma ⇒ Turlama tekniği ile 90 saniye sınırı",
+        "Haftalık hedef: Bir sonraki hafta işlem hatalarını %45'ten %20'nin altına çekmek"
+      ]
+    ],
+    [
+      "yapay-zeka-kullanim-yontemleri",
+      "4. Yapay Zeka Soru Çözücüden Maksimum Verim Almanın 4 Yolu",
+      [
+        "Yapay zeka soru çözücüyü yalnızca cevabı öğrenmek için değil, kendi çözüm yolunuzun neden yanlış olduğunu veya daha kısa bir yol olup olmadığını görmek için kullanın. Özellikle TYT problemler ve AYT türev-integral sorularında tek bir soru bazen iki farklı yolla çözülebilir; kısa yolu görmek sınavda dakikalar kazandırır.",
+        "Fotoğrafla soru yüklerken net ışık, tam kadraj ve el yazısı karalamalarından arındırılmış bir görünüm sağlamak okuma doğruluğunu belirgin şekilde artırır. MatAI gibi adım adım açıklama sunan araçlarda her satırdaki cebirsel geçişi kendi defterinizle kıyaslayarak hangi adımda koptuğunuzu net biçimde görebilirsiniz."
+      ],
+      [
+        "1) Kendi çözümünü kontrol ettir: 'Hangi satırda hata yaptım?' yaklaşımıyla ilerle",
+        "2) Alternatif kısa yol iste: Uzun denklem yerine oran-orantı veya grafik yorumunu öğren",
+        "3) Kavram bağını sor: Sorunun hangi ÖSYM kazanımına ait olduğunu not al",
+        "4) Dijital yanlış arşivi tut: Zorlandığın soruları konu başlığına göre etiketle"
+      ]
+    ],
+    [
+      "son-30-gun-stratejisi",
+      "5. Sınav Öncesi Son 30 Gün İçin Hızlı Net Artırma Stratejisi",
+      [
+        "YKS'ye son bir ay kala yeni ve çok ağır soru bankalarına başlamak yerine, yıl boyunca biriktirdiğiniz yanlış defterini ve son 5 yılın çıkmış ÖSYM sorularını merkeze alın. Her sabah bir branş denemesi çözüp öğleden sonra yalnızca o denemedeki boş ve yanlış soruların alt başlıklarını temizlemek, net grafiğini en istikrarlı biçimde yukarı taşır.",
+        "Unutmayın: Sınavda netinizi belirleyen şey toplamda kaç bin soru çözdüğünüz değil, çözemediğiniz kaç sorunun mantığını kalıcı olarak düzelttiğinizdir. Düzenli hata analizi ve disiplinli adım kontrolüyle yapay zeka desteği, bireysel çalışmanızı profesyonel bir koçluk sistemine dönüştürür."
+      ],
+      [
+        "Hafta 1–2: Günlük 1 TYT + 1 AYT branş denemesi + aynı gün hata matrisi temizliği",
+        "Hafta 3: Son 5 yıl çıkmış YKS sorularının süre tutularak çözülmesi ve konu eşleştirme",
+        "Hafta 4: Sadece yanlış defterinden seçilmiş 100 kritik sorunun ekransız tekrar çözümü"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "fotografla-matematik-sorusu-cozerken-dogru-sonuc-alma-rehberi",
+    "title": "Fotoğrafla Soru Çözerken Doğru Sonuç Alma",
+    "text": "Fotoğrafla soru taratırken en yüksek doğruluğu almanın pratik kurallarını okuyun"
+  }
+}

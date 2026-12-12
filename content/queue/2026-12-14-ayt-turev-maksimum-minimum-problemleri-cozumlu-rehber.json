@@ -1,0 +1,92 @@
+{
+  "slug": "ayt-turev-maksimum-minimum-problemleri-cozumlu-rehber",
+  "shortTitle": "AYT Türev Max-Min Problemleri",
+  "category": "Türev ve AYT Matematik",
+  "symbol": "f'",
+  "formula": "f'(x) = 0",
+  "publishAfter": "2026-12-14",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "title": "AYT Türev Maksimum Minimum Problemleri: Adım Adım Çözüm Rehberi",
+  "description": "AYT Matematik türev maksimum-minimum problemlerinde tek değişkene indirme, kritik nokta bulma, geometri ve alan optimizasyonu sorularını çözümlü örneklerle öğrenin.",
+  "summary": "AYT türev maksimum-minimum problemlerini hatasız çözmek için önce istenen büyüklüğü tek bir değişkene indirin, tanım aralığını belirleyin, f'(x) = 0 denklemiyle kritik noktayı bulun ve cevabın soru kökünde istenen büyüklükle (kenar mı, alan mı) uyuştuğunu kontrol edin.",
+  "intro": [
+    "AYT Matematik sınavında türevin geometrik yorumu ile birlikte en çok soru gelen başlıklardan biri maksimum-minimum (optimizasyon) problemleridir. Öğrencilerin çoğu türev alma kurallarını rahatça uygulasa da, iki değişkenli bir geometri veya gelir-maliyet probleminden tek değişkenli fonksiyonu kurarken zorlanır.",
+    "Bu rehberde ÖSYM tarzı maksimum-minimum sorularında değişmez 4 adımlı çözüm şablonunu, parabol içi dikdörtgen ve çevresi sabit alan optimizasyonu gibi klasik soru tiplerini çözümlü örneklerle ve sınavda en sık yapılan hatalarla birlikte inceliyoruz."
+  ],
+  "sections": [
+    [
+      "dort-adim",
+      "1. Her Maksimum-Minimum Sorusunda Çalışan 4 Adımlı Şablon",
+      [
+        "Soru ister bir dikdörtgenin maksimum alanını, ister bir fabrikanın en büyük kârını, ister bir noktanın eğriye en kısa uzaklığını sorsun; çözüm mekaniği her zaman aynı dört adımdan oluşur. Önce en büyük veya en küçük olması istenen hedef büyüklüğü (örneğin Alan A, Hacim V veya Kâr K) belirleyin.",
+        "Ardından soruda verilen kısıt eşitliğini kullanarak ifadeyi tek bir x değişkenine indirin. Fonksiyonu tek değişkene indirdikten sonra f'(x) = 0 kökünü bulun, işaret tablosuyla maksimum mu minimum mu olduğunu doğrulayın ve en son soru kökünün x'i mi yoksa hedef değeri mi sorduğunu mutlaka kontrol edin."
+      ],
+      [
+        "1) Hedef fonksiyonu yaz (Alan, Hacim, Uzaklık, Kâr)",
+        "2) Verilen kısıtla tek değişkene indir → f(x)",
+        "3) f'(x) = 0 ile kritik noktayı bul ve işaret tablosunu kontrol et",
+        "4) Soru x'i mi yoksa f(x)'i mi istiyor? Yerine koy ve doğrula"
+      ]
+    ],
+    [
+      "cevre-alan",
+      "2. Klasik Kalıp 1: Çevresi veya Kenar Kısıtı Verilen Maksimum Alan",
+      [
+        "Sınavda en sık çıkan kalıplardan biri, bir kenarı duvarla veya nehirle sınırlı bir bahçenin sabit uzunlukta telle çevrilerek en büyük alanın bulunmasıdır. Burada kısıt denklemini doğru kurmak bütün soruyu çözer: duvar olan kenara tel çekilmeyeceği için çevre eşitliğinde yalnızca üç kenar yer alır.",
+        "Aşağıdaki örnekte 80 metrelik tel kullanılarak bir kenarı duvar olan dikdörtgen bahçenin en büyük alanını bulalım:"
+      ],
+      [
+        "Kısıt: 2x + y = 80 ⇒ y = 80 − 2x",
+        "Hedef Alan: A(x) = x · y = x(80 − 2x) = 80x − 2x²",
+        "Türev: A'(x) = 80 − 4x = 0 ⇒ x = 20 metre",
+        "y = 80 − 40 = 40 metre ⇒ Maksimum Alan = 20 · 40 = 800 m²"
+      ]
+    ],
+    [
+      "parabol-dikdortgen",
+      "3. Klasik Kalıp 2: Parabol veya Doğru Altına Çizilen Maksimum Dikdörtgen",
+      [
+        "Analitik düzlemde y = 12 − x² parabolü ile x ekseni arasına yerleştirilen ve iki köşesi parabol üzerinde bulunan dikdörtgenin maksimum alanı, ÖSYM'nin çok sevdiği bir başka soru tipidir. Simetrik bir parabolde sağ köşenin apsisini x (x > 0) seçtiğinizde dikdörtgenin taban uzunluğu 2x, yüksekliği ise y = 12 − x² olur.",
+        "Bu kurulum sayesinde alan fonksiyonu doğrudan tek değişkenli bir kübik polinoma dönüşür ve türevle kritik nokta saniyeler içinde bulunur:"
+      ],
+      [
+        "Taban = 2x, Yükseklik = 12 − x² (0 < x < √12)",
+        "A(x) = 2x(12 − x²) = 24x − 2x³",
+        "A'(x) = 24 − 6x² = 0 ⇒ x² = 4 ⇒ x = 2",
+        "Maksimum Alan = A(2) = 24(2) − 2(8) = 48 − 16 = 32 birimkare"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "4. AYT Sınavında En Sık Yapılan 3 Hata ve Kontrol Yöntemi",
+      [
+        "Birinci hata, tanım kümesinin sınırlarını (uç noktaları) kontrol etmemektir. Kapalı bir [a, b] aralığında tanımlı fonksiyonun mutlak maksimum veya minimumu kritik noktada değil, aralığın uç noktalarında da oluşabilir. Bu yüzden hem f'(x) = 0 köklerini hem de f(a) ile f(b) değerlerini karşılaştırın.",
+        "İkinci hata, bulunan x değerini doğrudan işaretlemektir; oysa soru çoğu zaman 'bu alan en çok kaçtır?' veya 'uzun kenar kaç cm'dir?' diye sorar. Üçüncü hata ise negatif uzunluk kökünü elemeyi unutmaktır. Kendi çözdüğünüz sorularda takıldığınız kurulum adımını MatAI ile adım adım kontrol ederek benzer geometri ve maliyet problemlerinde hız kazanabilirsiniz."
+      ],
+      [
+        "Kontrol 1: Uzunluk ve adet değişkenleri pozitif mi?",
+        "Kontrol 2: Kapalı aralık varsa uç noktalar f(a) ve f(b) test edildi mi?",
+        "Kontrol 3: Şıklarda işaretlenen sayı soru kökünün sorduğu büyüklük mü?"
+      ]
+    ],
+    [
+      "gelir-maliyet-ornegi",
+      "5. Klasik Kalıp 3: Gelir, Maliyet ve Kâr Optimizasyonu Örneği",
+      [
+        "ÖSYM son yıllarda geometri kadar günlük hayat kâr-zarar optimizasyonu da soruyor. Bir ürünün fiyatı artırıldığında satış adedinin doğrusal olarak azaldığı sorularda, fiyat artış miktarına x deyip Toplam Gelir = (Yeni Fiyat) × (Yeni Adet) fonksiyonunu kurmak işlemi saniyeler içinde bitirir.",
+        "Örnek: Tanesi 100 TL'den günde 40 adet satılan bir üründe fiyata yapılan her 10 TL zam, günlük satışı 2 adet azaltıyor. Günlük gelirin en büyük olması için ürün kaç TL'ye satılmalıdır?"
+      ],
+      [
+        "x kez 10 TL zam yapılırsa: Fiyat = 100 + 10x ; Adet = 40 − 2x",
+        "Gelir G(x) = (100 + 10x)(40 − 2x) = 4000 + 200x − 20x²",
+        "G'(x) = 200 − 40x = 0 ⇒ x = 5 ⇒ En kârlı fiyat = 100 + 50 = 150 TL"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+    "title": "AYT İntegral Sınav Taktikleri",
+    "text": "Türev sonrası AYT integralde değişken değiştirme ve alan hesabına geçin"
+  }
+}

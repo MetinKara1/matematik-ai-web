@@ -1,0 +1,94 @@
+{
+  "slug": "tyt-mutlak-deger-denklem-ve-esitsizlik-rehberi",
+  "shortTitle": "TYT Mutlak Değer Rehberi",
+  "category": "TYT Matematik",
+  "symbol": "|x|",
+  "formula": "|x − a| ≤ r ⇔ a−r ≤ x ≤ a+r",
+  "publishAfter": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "title": "TYT Mutlak Değer Denklem ve Eşitsizlikleri Çözümlü Rehber",
+  "description": "TYT Matematik mutlak değer işaret inceleme, bilinmeyenli denklemlerde kök testi, mutlak değer eşitsizlikleri ve en küçük değer sorularını çözümlü örneklerle öğrenin.",
+  "summary": "Mutlak değer bir sayının sayı doğrusunda sıfıra olan uzaklığıdır ve asla negatif olamaz. |f(x)| = g(x) denklemini çözerken g(x) ≥ 0 şartı mutlaka kontrol edilmeli; |f(x)| ≤ a eşitsizliği −a ≤ f(x) ≤ a biçiminde sıkıştırılarak çözülmelidir.",
+  "intro": [
+    "Mutlak değer, TYT Matematik sınavında her yıl en az bir soru olarak gelen ve son dönemde ÖSYM tarafından günlük hayat mesafe/sıcaklık aralığı problemlerine uyarlanan önemli bir konudur. Konunun tanımı çok kısa olmasına rağmen, negatif işaretli ifadeleri mutlak değer dışına çıkarırken ve denklem köklerini elerken sık hata yapılır.",
+    "Bu rehberde harfli ifadelerde mutlak değerin içini işaretine göre açmayı, sağ tarafı bilinmeyenli mutlak değer denklemlerinde yalancı kökleri elemeyi, eşitsizlik kalıplarını ve iki mutlak değer toplamının en küçük değerini çözümlü örneklerle açıklıyoruz."
+  ],
+  "sections": [
+    [
+      "isaret-inceleme",
+      "1. Çözümlü Örnek 1: Harfli İfadelerde İşaret İncelemesiyle Mutlak Değer Açma",
+      [
+        "Mutlak değerin tanımı nettir: İçerideki ifade pozitif veya sıfırsa aynen dışarı çıkar, negatifse önüne eksi (−) işareti alarak dışarı çıkar. Harfli ifadelerde işaret belirlerken kafadan tahmin etmek yerine verilen eşitsizliğe uygun basit birer sayı denemek (örneğin x = −1, y = 2) hata olasılığını sıfıra indirir.",
+        "Soru: x < 0 < y olduğuna göre |x − y| + |2x| − |y| ifadesinin en sade hali nedir?"
+      ],
+      [
+        "1) x − y işareti: Küçükten büyük çıktığı için x − y < 0 ⇒ |x − y| = −(x − y) = y − x",
+        "2) 2x işareti: x < 0 olduğundan 2x < 0 ⇒ |2x| = −2x",
+        "3) y işareti: y > 0 olduğundan |y| = y",
+        "4) Yerine yaz: (y − x) + (−2x) − y = y − x − 2x − y = −3x"
+      ]
+    ],
+    [
+      "denklem-kok-testi",
+      "2. Çözümlü Örnek 2: Sağ Tarafı Bilinmeyenli Denklemlerde Kök Kontrolü",
+      [
+        "Bir |f(x)| = g(x) denkleminde sol taraf bir mutlak değer olduğu için sağ taraf kesinlikle g(x) ≥ 0 şartını sağlamalıdır. Bu şartı kontrol etmeden f(x) = g(x) ve f(x) = −g(x) denklemlerinden gelen her sayıyı çözüm kümesine almak TYT'nin en klasik tuzağıdır.",
+        "Soru: |2x − 5| = x + 1 denkleminin çözüm kümesini bulunuz. (Karşılaştırma: Sağ taraf x − 4 olsaydı ne değişirdi?)"
+      ],
+      [
+        "1) Şart: x + 1 ≥ 0 ⇒ x ≥ −1 olmalı",
+        "2) Durum 1: 2x − 5 = x + 1 ⇒ x = 6 (6 ≥ −1 şartını sağlar)",
+        "3) Durum 2: 2x − 5 = −(x + 1) ⇒ 2x − 5 = −x − 1 ⇒ 3x = 4 ⇒ x = 4/3 (4/3 ≥ −1 sağlar)",
+        "4) Çözüm kümesi: {4/3, 6}",
+        "Tuzak notu: |2x − 5| = x − 4 olsaydı şart x ≥ 4 olur, gelen x = 1 ve x = 3 kökleri elenerek çözüm kümesi boş küme (∅) çıkardı!"
+      ]
+    ],
+    [
+      "mutlak-esitsizlik",
+      "3. Mutlak Değer Eşitsizlikleri ve Günlük Hayat Aralığı Modelleme",
+      [
+        "ÖSYM son yıllarda 'bir ürünün ağırlığı 500 gramdan en fazla 12 gram sapmaktadır' tarzı sözel soruları mutlak değer eşitsizliği olarak soruyor. Merkez değeri a ve sapma miktarı r olan bir aralık her zaman |x − a| ≤ r biçiminde yazılır.",
+        "Eğer eşitsizlik küçük-eşit (≤) yönündeyse ifade −r ≤ x − a ≤ r şeklinde araya sıkıştırılır. Büyük-eşit (≥) yönündeyse iki ayrı parça halinde f(x) ≥ r veya f(x) ≤ −r olarak çözülür."
+      ],
+      [
+        "Sıkıştırma kalıbı: |2x − 3| ≤ 7 ⇒ −7 ≤ 2x − 3 ≤ 7 ⇒ −4 ≤ 2x ≤ 10 ⇒ −2 ≤ x ≤ 5",
+        "Ayrıştırma kalıbı: |x − 4| > 3 ⇒ x − 4 > 3 (x > 7) veya x − 4 < −3 (x < 1)",
+        "Sözel model: 500 gr ± 12 gr aralığı ⇔ |x − 500| ≤ 12 ⇔ 488 ≤ x ≤ 512",
+        "Negatif karşılaştırma: |x + 3| < −2 eşitsizliğinin çözümü ∅; |x + 3| > −2 eşitsizliğinin çözümü ℝ'dir"
+      ]
+    ],
+    [
+      "en-kucuk-deger",
+      "4. Çözümlü Örnek 3: İki Mutlak Değer Toplamının En Küçük Değeri",
+      [
+        "Soru: f(x) = |x − 2| + |x + 5| ifadesinin alabileceği en küçük değer kaçtır ve bu değer hangi x aralığında elde edilir?",
+        "Bu soru tipini uzatmadan çözmenin iki yolu vardır: Ya her iki mutlak değerin kritik noktalarını (x = 2 ve x = −5) ifadede yerine koyup en küçük sonucu alırsınız, ya da geometrik yorumla 'sayı doğrusunda 2 ve −5 noktalarına uzaklıklar toplamı en az iki nokta arasındaki mesafe kadardır' dersiniz."
+      ],
+      [
+        "1) Kritik noktalar: x − 2 = 0 ⇒ x = 2 ve x + 5 = 0 ⇒ x = −5",
+        "2) x = 2 için: |2 − 2| + |2 + 5| = 0 + 7 = 7",
+        "3) x = −5 için: |−5 − 2| + |−5 + 5| = 7 + 0 = 7",
+        "4) En küçük değer 7'dir ve bu değer −5 ≤ x ≤ 2 aralığındaki tüm x reel sayıları için sağlanır"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Mutlak Değer Sorularında Hata Yapmamak İçin 3 Kontrol",
+      [
+        "Birinci kontrol, −x ifadesinin her zaman negatif olmadığını hatırlamaktır. Eğer x < 0 ise −x pozitif bir sayıdır; bu yüzden x < 0 iken |x| = −x yazdığınızda sonuç pozitiftir.",
+        "İkinci kontrol, |a − b| = |b − a| simetrisini sadeleştirmelerde kullanmaktır; örneğin |x − 3| + |6 − 2x| ifadesi |x − 3| + 2|x − 3| = 3|x − 3| şeklinde tek terime iner. Üçüncü kontrol ise mutlak değerli eşitsizliklerde negatif bir sayıyla karşılaştırma yaparken mekanik işlem açmamaktır. Mutlak değerli denklem ve eşitsizlik alıştırmalarınızda kök kontrolü adımlarını MatAI üzerinden doğrulayarak sınavda güvenli hız kazanabilirsiniz."
+      ],
+      [
+        "Kontrol 1: |f(x)| = g(x) denkleminde bulduğun kökleri g(x) ≥ 0 şartında test et.",
+        "Kontrol 2: |a − b| = |b − a| özelliğini kullanarak benzer terimleri birleştir.",
+        "Kontrol 3: |f(x)| = negatif sayı ise çözüm doğrudan boş kümedir (∅)."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-belirli-integralde-mutlak-deger-ve-parcali-fonksiyonlar",
+    "title": "AYT İntegralde Mutlak Değer",
+    "text": "Mutlak değer kritik nokta ayırma tekniğini AYT belirli integralde uygulayın"
+  }
+}

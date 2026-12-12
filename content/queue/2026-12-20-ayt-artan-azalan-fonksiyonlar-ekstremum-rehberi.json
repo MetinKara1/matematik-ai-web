@@ -1,0 +1,95 @@
+{
+  "slug": "ayt-artan-azalan-fonksiyonlar-ekstremum-rehberi",
+  "shortTitle": "AYT Artan Azalan ve Ekstremum",
+  "category": "Türev ve AYT Matematik",
+  "symbol": "f'↑↓",
+  "formula": "f'(x) > 0 ⇔ f artan",
+  "publishAfter": "2026-12-20",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "title": "AYT Artan Azalan Fonksiyonlar ve Ekstremum Noktaları Rehberi",
+  "description": "AYT Matematik artan-azalan fonksiyon aralıkları, yerel maksimum-minimum noktaları, daima artan şartı ve f'(x) grafiği yorumlama tekniklerini çözümlü örneklerle öğrenin.",
+  "summary": "Türevlenebilir bir fonksiyonda f'(x) > 0 olan aralıklarda fonksiyon artan, f'(x) < 0 olan aralıklarda azalandır. Yerel ekstremum oluşması için türevin sıfır olması tek başına yetmez; türevin işaretinin artıdan eksiye veya eksiden artıya değişmesi şarttır.",
+  "intro": [
+    "AYT Matematik sınavında türev sorularının en büyük ikinci grubunu artan-azalan fonksiyonlar ve yerel ekstremum noktaları oluşturur. Özellikle ÖSYM, son yıllarda doğrudan cebirsel işlem sormak yerine f'(x) türev grafiğini verip f(x) fonksiyonu hakkında öncüllü yorumlar istemektedir.",
+    "Bu rehberde birinci türev işaret tablosunu hatasız kurmayı, polinom fonksiyonların daima artan veya daima azalan olma koşulunu, çift katlı kök tuzağını ve f'(x) grafiğini saniyeler içinde okuma yöntemini çözümlü örneklerle ele alıyoruz."
+  ],
+  "sections": [
+    [
+      "artan-azalan-kural",
+      "1. Birinci Türev İşareti ile Artanlık, Azalanlık ve Ekstremum İlişkisi",
+      [
+        "Bir [a, b] aralığında sürekli ve (a, b) aralığında türevlenebilir bir f fonksiyonu için f'(x) > 0 ise f artan, f'(x) < 0 ise f azalandır. Bir kritik noktada f' işareti pozitiften negatife geçiyorsa fonksiyon artmayı bırakıp azalmaya geçtiği için o noktada yerel maksimum oluşur.",
+        "Tersine f' işareti negatiften pozitife dönüyorsa yerel minimum vardır. Ancak f'(x₀) = 0 olduğu halde işaret değişmiyorsa (çift katlı kök gibi) o noktada yerel ekstremum yoktur. Ayrıca bir noktanın türevi olmasa bile fonksiyon o noktada tanımlı ve yön değiştiriyorsa (örneğin f(x) = |x| fonksiyonunda x = 0) yine yerel ekstremum oluşur."
+      ],
+      [
+        "f'(x) > 0 ⇒ f(x) artan ; f'(x) < 0 ⇒ f(x) azalan",
+        "f' işareti (+) → (−) geçerse: Yerel Maksimum noktası",
+        "f' işareti (−) → (+) geçerse: Yerel Minimum noktası",
+        "Çift katlı kökte işaret değişmez ⇒ Ekstremum YOKTUR (ör. f(x) = x³ için x = 0)"
+      ]
+    ],
+    [
+      "isaret-tablosu-ornegi",
+      "2. Çözümlü Örnek 1: Artan-Azalan Aralıklar ve Yerel Ekstremum Değerleri",
+      [
+        "Soru: f(x) = x³ − 3x² − 9x + 5 fonksiyonunun artan ve azalan olduğu en geniş aralıkları ile yerel maksimum ve yerel minimum değerlerini bulunuz.",
+        "Önce türevi alıp kökleri buluyoruz, ardından kökleri sayı doğrusuna yerleştirerek baş katsayının işaretinden başlayıp sağdan sola işaret tablosunu dolduruyoruz. Ekstremum 'değeri' istendiğinde bulunan x apsislerini mutlaka orijinal f(x) fonksiyonunda yerine koymalıyız."
+      ],
+      [
+        "1) Türev: f'(x) = 3x² − 6x − 9 = 3(x² − 2x − 3) = 3(x − 3)(x + 1)",
+        "2) Kritik noktalar: x = −1 ve x = 3 (ikisi de tek katlı kök)",
+        "3) İşaret tablosu: (−∞, −1) aralığında (+), (−1, 3) aralığında (−), (3, +∞) aralığında (+)",
+        "4) Artan aralıklar: (−∞, −1] ve [3, +∞) ; Azalan aralık: [−1, 3]",
+        "5) Yerel maksimum değeri: f(−1) = (−1)³ − 3(1) − 9(−1) + 5 = 10",
+        "6) Yerel minimum değeri: f(3) = 27 − 27 − 27 + 5 = −22"
+      ]
+    ],
+    [
+      "daima-artan",
+      "3. Çözümlü Örnek 2: Kübik Fonksiyonun Daima Artan Olma Şartı",
+      [
+        "ÖSYM'nin sık sorduğu bir diğer kalıp, parametreli üçüncü dereceden bir fonksiyonun tüm reel sayılarda daima artan veya daima azalan olmasıdır. Üçüncü dereceden bir fonksiyonun türevi ikinci dereceden bir parabol olduğundan, f'(x) ≥ 0 eşitsizliğinin her x reel sayısı için sağlanması gerekir.",
+        "Soru: f(x) = x³ + kx² + 3x − 2 fonksiyonu tüm reel sayılarda daima artan olduğuna göre k tam sayısının alabileceği kaç farklı değer vardır? Burada kritik nokta Δ < 0 değil, Δ ≤ 0 alınmasıdır; çünkü tek bir noktada türevin sıfır olması (çift katlı kök) daima artanlığı bozmaz."
+      ],
+      [
+        "1) Türev: f'(x) = 3x² + 2kx + 3 ≥ 0 (her x ∈ ℝ için)",
+        "2) Baş katsayı a = 3 > 0 olduğu için parabol x ekseninin altında kalmamalı ⇒ Δ ≤ 0",
+        "3) Δ = (2k)² − 4(3)(3) = 4k² − 36 ≤ 0 ⇒ k² ≤ 9",
+        "4) −3 ≤ k ≤ 3 aralığında k ∈ {−3, −2, −1, 0, 1, 2, 3} ⇒ 7 farklı tam sayı değeri"
+      ]
+    ],
+    [
+      "turev-grafigi-okuma",
+      "4. Çözümlü Örnek 3: f'(x) Grafiğinden f(x) Hakkında Doğru Yorum Yapma",
+      [
+        "Sınavda bir grafik gördüğünüzde ilk bakacağınız yer eksen etiketi olmalıdır: verilen grafik f(x)'in mi yoksa f'(x)'in mi grafiği? Eğer f'(x) grafiği verilmişse, eğrinin yukarı çıkması veya aşağı inmesi f'nin artanlığını değil, f''(x) ikinci türevin işaretini gösterir.",
+        "f(x)'in artan veya azalan olduğunu anlamak için f'(x) grafiğinin x ekseninin üstünde mi (pozitif) yoksa altında mı (negatif) olduğuna bakılır. Örnek senaryo: f'(x) grafiği x eksenini x = −2'de alttan üste kesiyor, x = 1'de üst taraftan x eksenine teğet geçiyor ve x = 4'te üstten alta kesiyor olsun."
+      ],
+      [
+        "x = −2: f' (−) → (+) geçtiği için f(x)'in yerel minimum apsisidir",
+        "x = 1: f' (+) → (+) kaldığı (teğet) için işaret değişmez; ekstremum DEĞİLDİR",
+        "x = 4: f' (+) → (−) geçtiği için f(x)'in yerel maksimum apsisidir",
+        "(−2, 4) aralığında f'(x) ≥ 0 olduğundan f(x) bu aralıkta artandır"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Sınavda Puan Kaybettiren 3 Klasik Tuzak",
+      [
+        "Birinci tuzak, 'ekstremum noktası' ile 'ekstremum değeri' kavramlarını karıştırmaktır. Nokta dendiğinde (x₀, f(x₀)) sıralı ikilisi, apsis dendiğinde x₀, değer dendiğinde ise ordinat olan f(x₀) kastedilir.",
+        "İkinci tuzak, kapalı [a, b] aralığında tanımlı fonksiyonun uç noktalarını unutmaktır. Kapalı aralığın sınır noktaları f'(x) = 0 denkleminden gelmez ama mutlak maksimum veya mutlak minimum bu uç noktalarda oluşabilir. Üçüncü tuzak ise paydası sıfır olan noktaları ekstremum sanmaktır; fonksiyonun tanımlı olmadığı noktada ekstremum olamaz. İşaret tablosu ve grafik yorumlama alıştırmalarında tereddüt ettiğiniz soruları MatAI ile adım adım doğrulayarak kalıcı alışkanlık kazanabilirsiniz."
+      ],
+      [
+        "Kural 1: f'(x) grafiğinde yüksekliğe (x ekseninin üstü/altı) bak, eğime değil.",
+        "Kural 2: Daima artan/azalan kübik sorularda Δ ≤ 0 eşitliğini unutma.",
+        "Kural 3: Tanım kümesinde olmayan (paydayı sıfır yapan) noktaları ekstremum sayma."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-turev-geometrik-yorumu-teget-denklemi-rehberi",
+    "title": "AYT Türev Geometrik Yorumu",
+    "text": "Teğet eğimi ve normal denklemi kurma taktiklerini inceleyin"
+  }
+}

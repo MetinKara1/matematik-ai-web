@@ -1,0 +1,89 @@
+{
+  "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+  "shortTitle": "AYT İntegral Sınav Taktikleri",
+  "category": "İntegral ve AYT Matematik",
+  "symbol": "∫",
+  "formula": "∫ f(g(x))·g'(x) dx",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "title": "AYT İntegral Sınav Taktikleri: Değişken Değiştirme ve Alan Hesabı",
+  "description": "AYT Matematik integral sorularında değişken değiştirme, belirli integral sınır güncellemesi, alan hesabı ve sınav hatalarını çözümlü örneklerle öğrenin.",
+  "summary": "AYT integral sorularını hızlı ve hatasız çözmek için önce integrand içinde bir ifadenin türevini arayın, belirli integralde u dönüşümü yaparken sınırları da mutlaka yeni değişkene çevirin ve alan sorularında eksen altı bölgelerin işaretini kontrol edin.",
+  "intro": [
+    "AYT Matematik sınavında integral, hem yüksek puan ağırlığı hem de türev ve grafik okuma bilgisini birleştirmesi nedeniyle en belirleyici konulardan biridir. Öğrencilerin çoğu temel kuralları bilmesine rağmen sınav anında hangi yöntemi seçeceğine karar verirken vakit kaybeder veya sınır dönüşümünde küçük bir işaret hatasıyla soruyu kaçırır.",
+    "Bu rehberde ÖSYM tarzı AYT integral sorularında en sık karşılaşılan dört kalıbı — değişken değiştirme, belirli integralde sınır güncelleme, grafikle alan hesabı ve türev-integral ilişkisi — adım adım çözümlü örneklerle ve pratik kontrol listesiyle ele alıyoruz."
+  ],
+  "sections": [
+    [
+      "yontem-secimi",
+      "1. Soruya Bakınca Doğru Yöntemi 10 Saniyede Nasıl Seçersiniz?",
+      [
+        "Bir integral sorusunu gördüğünüzde ilk refleksiniz hemen karmaşık dönüşümler denemek olmamalıdır. Önce ifadenin terim terim ayrılıp ayrılmadığına bakın: paydada tek terim varsa bölme yapmak çoğu zaman soruyu iki satırda temel polinom integraline indirger.",
+        "Eğer ifade bileşke bir fonksiyon içeriyorsa (kök içi, parantez kuvveti, trigonometrik açı veya payda) ve içerideki ifadenin türevi çarpım durumunda bir sabitle birlikte dışarıda duruyorsa, en hızlı yol değişken değiştirmedir (u dönüşümü)."
+      ],
+      [
+        "Payda tek terimse: (x³ + 2x) / x² = x + 2x⁻¹ → doğrudan integral al",
+        "Bileşke + türev varsa: u = g(x), du = g'(x) dx"
+      ]
+    ],
+    [
+      "degisken-degistirme",
+      "2. Değişken Değiştirme (u Dönüşümü) ve Sınır Güncelleme Kuralı",
+      [
+        "AYT sorularında en çok puan kaybettiren nokta, belirli integralde u = g(x) dönüşümü yaptıktan sonra eski x sınırlarını kullanmaya devam etmektir. Değişkeni x'ten u'ya çevirdiğiniz anda alt ve üst sınırları da u(a) = g(a) ve u(b) = g(b) olarak yenilemelisiniz. Böylece integral sonunda tekrar x'e dönmenize gerek kalmaz ve işlem süresi yarıya iner.",
+        "Aşağıdaki klasik ÖSYM tarzı örnekte parantez içindeki ifadenin türevi olan 2x dışarıda yer aldığı için u = x² + 1 seçimi integrali tek adımda basitleştirir:"
+      ],
+      [
+        "Soru: ∫[0, 2] 2x · (x² + 1)² dx",
+        "u = x² + 1 ⇒ du = 2x dx",
+        "x = 0 için u = 1 ; x = 2 için u = 5",
+        "= ∫[1, 5] u² du = [u³ / 3]₁⁵ = (125 − 1) / 3 = 124 / 3"
+      ]
+    ],
+    [
+      "grafik-alan",
+      "3. Grafikle Alan Hesabı ve İşaret Tuzağı",
+      [
+        "Belirli integral, x ekseninin üstündeki alanı pozitif, x ekseninin altındaki alanı ise negatif değer olarak verir. Soru sizden 'integralin değeri' yerine 'taralı bölgenin alanı' istiyorsa, x ekseninin altında kalan bölgenin integralinin önüne mutlaka eksi işareti koymalı veya üstteki eğriden alttaki eğriyi çıkarmalısınız.",
+        "İki eğri arasında kalan alanı bulurken önce f(x) = g(x) denklemini çözerek kesişim noktalarını belirleyin. Kesişim noktaları integralin sınırlarını verir; aralık içinde hangi eğrinin üstte olduğunu ise aralıktan basit bir test noktası seçerek saniyeler içinde doğrulayabilirsiniz."
+      ],
+      [
+        "Alan = ∫[a, b] (Üst Eğri − Alt Eğri) dx",
+        "Örnek: y = x² ve y = x eğrileri x = 0 ve x = 1'de kesişir.",
+        "[0, 1] aralığında x ≥ x² olduğundan: Alan = ∫[0, 1] (x − x²) dx = 1/2 − 1/3 = 1/6"
+      ]
+    ],
+    [
+      "turev-integral-iliskisi",
+      "4. İntegralin Türevi ve Sınırları Değişken Olan Sorular",
+      [
+        "ÖSYM'nin sık sorduğu bir diğer kalıp, belirsiz integralin türevini almak veya üst sınırı x'e bağlı belirli integralin türevini hesaplamaktır. Belirsiz integralde diferansiyel ile integral birbirini götürürken, son işlem integral ise +C sabitini asla unutmamak gerekir; son işlem türev ise +C sabiti sıfırlanır.",
+        "Üst sınırı g(x), alt sınırı sabit olan bir belirli integralin x'e göre türevinde (Leibniz kuralının özel hali), üst sınırı fonksiyonun içine yazıp üst sınırın türeviyle çarpmak yeterlidir."
+      ],
+      [
+        "d/dx [ ∫ f(x) dx ] = f(x)",
+        "∫ d(f(x)) = f(x) + C",
+        "d/dx [ ∫[a, g(x)] f(t) dt ] = f(g(x)) · g'(x)"
+      ]
+    ],
+    [
+      "hata-kontrol",
+      "5. Sınav Anında 15 Saniyelik Hata Kontrol Listesi",
+      [
+        "Çözümü bitirdikten sonra şıkkı işaretlemeden önce üç hızlı kontrol yapın: belirsiz integralde bulduğunuz sonucun türevini zihinden alıp başlangıçtaki integrandı verip vermediğini kontrol edin, belirli integralde sınırları dönüşümden sonra güncelleyip güncellemediğinize bakın ve alan sorusunda sonucun pozitif çıktığından emin olun.",
+        "Kendi çözdüğünüz sorularda takıldığınız adımları MatAI ile adım adım inceleyebilir, hangi dönüşümde veya sınır güncellemesinde hata yaptığınızı görerek benzer ÖSYM AYT soru tiplerinde kalıcı hız, güven ve işlem doğruluğu kazanabilirsiniz."
+      ],
+      [
+        "1) Belirsiz integral cevabının türevi = baştaki ifade mi?",
+        "2) u dönüşümünde alt ve üst sınırlar güncellendi mi?",
+        "3) Alan sonucu pozitif ve birim olarak mantıklı mı?",
+        "4) Parçalı fonksiyonlarda kritik nokta sınırları doğru ayrıldı mı?"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "integralde-degisken-degistirme",
+    "title": "İntegralde Değişken Değiştirme",
+    "text": "Değişken değiştirme tekniğini temel örneklerle pekiştirin"
+  }
+}

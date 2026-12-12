@@ -1,0 +1,93 @@
+{
+  "slug": "tyt-fonksiyonlar-bileske-ters-ve-grafik-rehberi",
+  "shortTitle": "TYT Fonksiyonlar ve Grafik",
+  "category": "TYT Matematik",
+  "symbol": "f∘g",
+  "formula": "(f∘g)⁻¹ = g⁻¹∘f⁻¹",
+  "publishAfter": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "title": "TYT Fonksiyonlar: Bileşke, Ters Fonksiyon ve Grafik Okuma Rehberi",
+  "description": "TYT Matematik fonksiyonlar konusunda bileşke işlemi, ters fonksiyon kısa yolları, içi dolu fonksiyonlarda değer bulma ve grafik okuma taktiklerini çözümlü örneklerle öğrenin.",
+  "summary": "Bir fonksiyonun tersini almak için her zaman kuralını çıkarmak gerekmez: f(a) = b ⇔ f⁻¹(b) = a eşitliği çoğu TYT sorusunu tek adımda çözer. Bileşke işleminde (f∘g)(x) = f(g(x)) sırasına sadık kalmak ve tersi alırken sırayı tersine çevirmek (g⁻¹∘f⁻¹) hatasız çözüm sağlar.",
+  "intro": [
+    "Fonksiyonlar, hem TYT hem de AYT Matematik sınavlarının omurgasıdır. TYT'de doğrudan 2 ila 3 soru getirmesinin yanı sıra grafik yorumlama ve problem modelleme sorularında da karşımıza çıkar. Özellikle ters fonksiyon ve bileşke işlemlerinde gereksiz cebirsel uzatmalar öğrencilerin sınav süresini tüketir.",
+    "Bu rehberde ters fonksiyon kuralını bulmadan doğrudan değer hesaplama tekniğini, bileşke fonksiyon denkleminden bilinmeyen fonksiyonu çekmeyi ve ötelenmiş f(x + k) grafiklerini hatasız okuma yöntemini çözümlü örneklerle ele alıyoruz."
+  ],
+  "sections": [
+    [
+      "ters-fonksiyon-kisayol",
+      "1. Ters Fonksiyonun Altın Kuralı ve Kesirli Kısayol",
+      [
+        "Bir fonksiyonun tersinin var olabilmesi için bire bir ve örten olması gerekir. Sınavda f⁻¹(k) değeri sorulduğunda önce f⁻¹(x) kuralını bulmaya çalışmak çoğu zaman vakit kaybıdır. Bunun yerine f(a) = b ⇔ f⁻¹(b) = a özelliğini kullanarak fonksiyonun sonucunu k'ye eşitlemek çok daha hızlıdır.",
+        "Eğer kuralın kendisi gerekiyorsa, kesirli doğrusal fonksiyonlarda f(x) = (ax + b) / (cx + d) için paydaki x'in katsayısı a ile paydadaki sabit d hem yer hem işaret değiştirir: f⁻¹(x) = (−dx + b) / (cx − a). Bu kuralı uygulamadan önce pay ve paydada x'li terimlerin başta olduğuna dikkat edin."
+      ],
+      [
+        "Değer bulma kısayolu: f⁻¹(k) = ? ⇒ f(x) = k denklemini çöz",
+        "Doğrusal fonksiyon: f(x) = ax + b ⇒ f⁻¹(x) = (x − b) / a",
+        "Kesirli fonksiyon: f(x) = (ax + b) / (cx + d) ⇒ f⁻¹(x) = (−dx + b) / (cx − a)",
+        "Tersin bileşkesi: (f ∘ g)⁻¹(x) = (g⁻¹ ∘ f⁻¹)(x) (sıra tersine döner!)"
+      ]
+    ],
+    [
+      "ornek-ters-fonksiyon",
+      "2. Çözümlü Örnek 1: İçi Dolu Fonksiyonda Ters Değer Bulma",
+      [
+        "Soru: f(3x − 1) = 5x + 7 olduğuna göre f⁻¹(22) değeri kaçtır?",
+        "Bu soruda önce f(x)'i bulup sonra tersini almak iki kat işlem demektir. Bunun yerine f(a) = b ⇔ f⁻¹(b) = a kuralıyla iç ve dış ifadeyi doğrudan yer değiştiririz: f⁻¹(5x + 7) = 3x − 1. Artık parantezin içini 22 yapan x değerini bulmak yeterlidir."
+      ],
+      [
+        "1) İç-dış yer değiştirme: f(3x − 1) = 5x + 7 ⇔ f⁻¹(5x + 7) = 3x − 1",
+        "2) İstenen ifade f⁻¹(22) olduğu için: 5x + 7 = 22 ⇒ 5x = 15 ⇒ x = 3",
+        "3) x = 3 değerini sağ tarafta yerine koy: 3(3) − 1 = 9 − 1 = 8",
+        "4) Sonuç: f⁻¹(22) = 8"
+      ]
+    ],
+    [
+      "ornek-bileske",
+      "3. Çözümlü Örnek 2: Bileşke Fonksiyondan Bilinmeyen Fonksiyonu Bulma",
+      [
+        "Bileşke sorularında (f ∘ g)(x) = f(g(x)) yazılımı en güvenli yoldur. Dışarıdaki f fonksiyonunun kuralı biliniyorsa x gördüğünüz her yere g(x) yazarak denklemi doğrudan çözebilirsiniz; içerideki g biliniyorsa g⁻¹(x) ile sağdan bileşke almak gerekir.",
+        "Soru: (f ∘ g)(x) = 6x − 5 ve f(x) = 2x + 1 olduğuna göre g(x) fonksiyonunun kuralı nedir ve g(4) kaçtır?"
+      ],
+      [
+        "1) Bileşke tanımı: (f ∘ g)(x) = f(g(x)) = 6x − 5",
+        "2) f(x) = 2x + 1 kuralında x yerine g(x) yaz: 2 · g(x) + 1 = 6x − 5",
+        "3) g(x)'i yalnız bırak: 2 · g(x) = 6x − 6 ⇒ g(x) = 3x − 3",
+        "4) İstenen değer: g(4) = 3(4) − 3 = 9"
+      ]
+    ],
+    [
+      "grafik-okuma",
+      "4. Çözümlü Örnek 3: Ötelenmiş f(x + k) Grafiğini Hatasız Okuma",
+      [
+        "TYT grafik sorularında en büyük tuzak, çizilen eğrinin y = f(x) yerine y = f(x + 2) veya y = f(2x − 1) grafiği olarak verilmesidir. Grafik üzerindeki bir (a, b) noktası her zaman verilen denklemde x yerine a, y yerine b yazarak okunur.",
+        "Soru: y = f(x + 2) fonksiyonunun grafiği A(1, 5) ve B(−2, 0) noktalarından geçmektedir. Buna göre f(3) + f⁻¹(0) toplamı kaçtır?"
+      ],
+      [
+        "1) A(1, 5) noktası y = f(x + 2) üzerinde ⇒ x = 1, y = 5 yaz ⇒ f(1 + 2) = 5 ⇒ f(3) = 5",
+        "2) B(−2, 0) noktası y = f(x + 2) üzerinde ⇒ x = −2, y = 0 yaz ⇒ f(−2 + 2) = 0 ⇒ f(0) = 0",
+        "3) f(0) = 0 olduğundan f⁻¹(0) = 0",
+        "4) Toplam: f(3) + f⁻¹(0) = 5 + 0 = 5"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. TYT Fonksiyon Sorularında Dikkat Edilecek 3 Kritik Nokta",
+      [
+        "Birinci nokta, düşey doğru testi ile yatay doğru testini karıştırmamaktır. Bir grafiğin fonksiyon olup olmadığını anlamak için y eksenine paralel (düşey) doğrular çizilir; bire bir olup olmadığını anlamak için x eksenine paralel (yatay) doğrular çizilir.",
+        "İkinci nokta, bileşke işleminde değişme özelliği olmadığını (f ∘ g ≠ g ∘ f) unutmamaktır. Üçüncü nokta ise tanım ve değer kümelerini kontrol etmeden ters fonksiyon almamaktır. Parçalı fonksiyonlar ve bileşke grafik sorularında çözüm adımlarınızı MatAI ile karşılaştırarak sınavda en sık karıştırılan grafik okuma tuzaklarından kurtulabilirsiniz."
+      ],
+      [
+        "Kontrol 1: Grafik başlığı f(x) mi yoksa f(x + k) mı? Her noktayı o denklemde yerine koy.",
+        "Kontrol 2: Ters değer sorulduğunda kural çıkarma; f(x) = k denklemini çöz.",
+        "Kontrol 3: (f ∘ g)⁻¹ açarken sırayı mutlaka g⁻¹ ∘ f⁻¹ olarak ters çevir."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-parabol-tepe-noktasi-ve-grafik-cozum-rehberi",
+    "title": "AYT Parabol ve Tepe Noktası",
+    "text": "Fonksiyon grafiklerinden ikinci dereceden parabol sorularına geçiş yapın"
+  }
+}

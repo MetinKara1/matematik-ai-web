@@ -1,0 +1,95 @@
+{
+  "slug": "ayt-aritmetik-ve-geometrik-diziler-sinav-rehberi",
+  "shortTitle": "AYT Aritmetik ve Geometrik Diziler",
+  "category": "AYT Matematik",
+  "symbol": "aₙ",
+  "formula": "aₙ = a₁ + (n−1)d",
+  "publishAfter": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "title": "AYT Diziler: Aritmetik ve Geometrik Dizi Sınav Taktikleri",
+  "description": "AYT Matematik diziler konusunda aritmetik ve geometrik dizi genel terimi, ilk n terim toplamı, simetrik terim özelliği ve indirgemeli dizileri çözümlü örneklerle öğrenin.",
+  "summary": "Aritmetik dizide ardışık terimler arasındaki fark sabit (d), geometrik dizide ise oran sabittir (r). İndisleri toplamı eşit olan terimlerin aritmetik dizide toplamları, geometrik dizide ise çarpımları birbirine eşittir; bu özellik sınav sorularını tek satıra indirir.",
+  "intro": [
+    "AYT Matematik sınavında diziler konusu, formül sayısı az olmasına rağmen yüksek net getiren en verimli ünitelerden biridir. Genellikle 1 veya 2 soruyla karşımıza çıkan bu başlıkta ÖSYM, uzun işlem yerine terimler arası simetriyi ve indirgeme mantığını yakalayan adayları ödüllendirir.",
+    "Bu rehberde aritmetik ve geometrik dizilerin genel terim ve toplam formüllerini, tek hamlede soru çözdüren ortanca terim kuralını, taraf tarafa toplama ile çözülen indirgemeli dizileri ve sınavda dikkat edilmesi gereken tanım kümesi tuzaklarını inceliyoruz."
+  ],
+  "sections": [
+    [
+      "temel-karsilastirma",
+      "1. Aritmetik ve Geometrik Dizi: Karşılaştırmalı Formül Özeti",
+      [
+        "Bir dizinin tanım kümesi daima pozitif tam sayılar (ℤ⁺ = {1, 2, 3, ...}) kümesidir. Bu nedenle bir ifadenin dizi olabilmesi için n'ye 1, 2, 3 değerleri verildiğinde paydayı sıfır yapan veya çift dereceli kök içini negatif yapan hiçbir pozitif tam sayı bulunmamalıdır.",
+        "Aritmetik dizide herhangi iki terim arasındaki ilişki aₙ = aₖ + (n − k)d, geometrik dizide ise aₙ = aₖ · rⁿ⁻ᵏ şeklindedir. Özellikle başlangıç terimi a₁ verilmediğinde, her şeyi a₁'e çevirmek yerine doğrudan bu genel bağıntıyı kullanmak ciddi zaman kazandırır."
+      ],
+      [
+        "Aritmetik dizi: aₙ = aₖ + (n − k)d ; Sₙ = (n / 2)(a₁ + aₙ)",
+        "Aritmetik simetri: m + p = k + t ise aₘ + aₚ = aₖ + aₜ (ortanca terim: 2aₙ = aₙ₋ₖ + aₙ₊ₖ)",
+        "Geometrik dizi: aₙ = aₖ · rⁿ⁻ᵏ ; Sₙ = a₁ · (1 − rⁿ) / (1 − r) (r ≠ 1)",
+        "Geometrik simetri: m + p = k + t ise aₘ · aₚ = aₖ · aₜ (ortanca terim: aₙ² = aₙ₋ₖ · aₙ₊ₖ)"
+      ]
+    ],
+    [
+      "aritmetik-ornek",
+      "2. Çözümlü Örnek 1: Simetri Özelliği ile Aritmetik Dizi Toplamı",
+      [
+        "Soru: Bir (aₙ) aritmetik dizisinde a₄ + a₁₀ = 34 olduğuna göre bu dizinin ilk 13 teriminin toplamı (S₁₃) kaçtır?",
+        "Burada a₁ ve d değerlerini ayrı ayrı bulmaya çalışmak gereksizdir çünkü elimizde tek denklem vardır. İndislere baktığımızda 4 + 10 = 14 ve 1 + 13 = 14 olduğunu görürüz. Dolayısıyla hem a₄ + a₁₀ hem de a₁ + a₁₃ ifadeleri ortanca terim olan 2a₇'ye eşittir."
+      ],
+      [
+        "1) İndis simetrisi: 4 + 10 = 2 · 7 ⇒ a₄ + a₁₀ = 2a₇ = 34 ⇒ a₇ = 17",
+        "2) İlk 13 terim toplamı: S₁₃ = (13 / 2) · (a₁ + a₁₃)",
+        "3) 1 + 13 = 14 olduğu için a₁ + a₁₃ = 2a₇ = 34",
+        "4) S₁₃ = (13 / 2) · 34 = 13 · 17 = 221"
+      ]
+    ],
+    [
+      "geometrik-ornek",
+      "3. Çözümlü Örnek 2: Pozitif Terimli Geometrik Dizide Ortak Çarpan ve Toplam",
+      [
+        "Soru: Pozitif terimli bir (aₙ) geometrik dizisinde a₃ = 12 ve a₆ = 96 olduğuna göre dizinin ilk 5 teriminin toplamı (S₅) kaçtır?",
+        "Geometrik dizide verilen iki terimi birbirine oranladığınızda a₁ doğrudan sadeleşir ve ortak çarpan r'nin kuvveti kalır. Pozitif terimli ifadesi, çift kuvvetli kök geldiğinde negatif r değerini elememiz için kritik ipucudur."
+      ],
+      [
+        "1) Oranlama: a₆ / a₃ = r⁶⁻³ = r³ ⇒ 96 / 12 = 8 ⇒ r³ = 8 ⇒ r = 2",
+        "2) İlk terim: a₃ = a₁ · r² ⇒ 12 = a₁ · 4 ⇒ a₁ = 3",
+        "3) İlk 5 terim toplamı: S₅ = a₁ · (r⁵ − 1) / (r − 1)",
+        "4) S₅ = 3 · (2⁵ − 1) / (2 − 1) = 3 · (32 − 1) = 3 · 31 = 93"
+      ]
+    ],
+    [
+      "indirgemeli-dizi",
+      "4. Çözümlü Örnek 3: İndirgemeli Dizide Taraf Tarafa Toplama (Teleskopik Yöntem)",
+      [
+        "Bazı AYT soruları standart aritmetik veya geometrik dizi değildir; terimler bir önceki terime bağlı olarak (aₙ₊₁ − aₙ = f(n) gibi) tanımlanır. Bu kalıpta n = 1'den istenen indisin bir eksiğine kadar eşitlikleri alt alta yazıp topladığınızda ara terimler birbirini götürür.",
+        "Soru: a₁ = 3 ve her n ≥ 1 için aₙ₊₁ − aₙ = 2n bağıntısıyla tanımlanan dizinin 10. terimi (a₁₀) kaçtır?"
+      ],
+      [
+        "n = 1 için: a₂ − a₁ = 2 · 1",
+        "n = 2 için: a₃ − a₂ = 2 · 2",
+        "...",
+        "n = 9 için: a₁₀ − a₉ = 2 · 9",
+        "Taraf tarafa toplama: a₁₀ − a₁ = 2(1 + 2 + ... + 9) = 2 · (9 · 10 / 2) = 90",
+        "a₁ = 3 yerine yazılırsa: a₁₀ = 90 + 3 = 93"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Dizi Sorularında Sık Yapılan Hatalar ve Hızlı Kontroller",
+      [
+        "İlk hata, hem aritmetik hem geometrik dizi olan bir dizinin ancak sabit dizi (d = 0 ve r = 1) olabileceğini unutmaktır. ÖSYM bu bilgiyi parametreli sorularda sıklıkla gizli ipucu olarak kullanır.",
+        "İkinci hata, Sₙ ilk n terim toplamı verildiğinde tek bir aₙ terimini bulmak için Sₙ − Sₙ₋₁ = aₙ bağıntısını kullanmayı akla getirmemektir. Üçüncü hata ise geometrik dizide r² = 4 gibi bir eşitlikte sorunun 'pozitif terimli' deyip demediğine bakmadan tek işaret almaktır. İndirgemeli ve toplamlı dizi sorularında çözüm adımlarınızı MatAI ile karşılaştırarak eksik hamleleri hızla görebilirsiniz."
+      ],
+      [
+        "İpucu 1: Hem aritmetik hem geometrik dizi ⇒ Tüm terimleri eşit (sabit dizi).",
+        "İpucu 2: Sₙ verildiyse tek terim için aₙ = Sₙ − Sₙ₋₁ bağıntısını kullan.",
+        "İpucu 3: Dizi indisi daima n ≥ 1 pozitif tam sayısıdır; 0 veya negatif değer verilemez."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-logaritma-ve-ustel-denklemler-cozumlu-sinav-rehberi",
+    "title": "AYT Logaritma ve Üstel Denklemler",
+    "text": "Geometrik dizilerle sıkça birleştirilen logaritma soru kalıplarını inceleyin"
+  }
+}

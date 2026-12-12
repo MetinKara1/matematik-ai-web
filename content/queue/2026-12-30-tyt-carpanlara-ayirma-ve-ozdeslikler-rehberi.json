@@ -1,0 +1,93 @@
+{
+  "slug": "tyt-carpanlara-ayirma-ve-ozdeslikler-rehberi",
+  "shortTitle": "TYT Çarpanlara Ayırma ve Özdeşlikler",
+  "category": "TYT Matematik",
+  "symbol": "a²−b²",
+  "formula": "a² − b² = (a − b)(a + b)",
+  "publishAfter": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "title": "TYT Çarpanlara Ayırma ve Özdeşlikler: Hızlı İşlem Teknikleri",
+  "description": "TYT ve AYT Matematik çarpanlara ayırma ve özdeşliklerde iki kare farkı, küp açılımı, gruplandırma, rasyonel sadeleştirme ve x + 1/x kalıplarını çözümlü örneklerle öğrenin.",
+  "summary": "Çarpanlara ayırma sorularında ilk hamle daima ortak çarpan parantezine almak, ardından iki kare farkı, tam kare veya gruplandırma aramaktır. Özellikle x ± 1/x tipi değer bulma sorularında doğrudan kare veya küp almak yerine özdeşlik dönüşümü kullanmak işlemi yarıya indirir.",
+  "intro": [
+    "Çarpanlara ayırma ve özdeşlikler, TYT Matematik'te doğrudan soru getirmesinin ötesinde AYT limit, türev, integral ve polinom sorularının tamamında hız belirleyici bir araçtır. Rasyonel bir ifadeyi iki saniyede sadeleştirebilen öğrenci, belirsizlik ve denklem sorularında ciddi zaman avantajı yakalar.",
+    "Bu rehberde her ifadede işe yarayan 4 adımlı çarpanlara ayırma sırasını, x − 1/x kalıplarında kare ve küp geçişlerini, dört terimli gruplandırma sadeleştirmelerini ve büyük sayılarda özdeşlik kısayollarını çözümlü örneklerle anlatıyoruz."
+  ],
+  "sections": [
+    [
+      "temel-ozdeslikler",
+      "1. Her Soruda Uygulanacak 4 Adımlı Çarpanlara Ayırma Sırası",
+      [
+        "Karmaşık bir cebirsel ifadeyi çarpanlara ayırırken rastgele deneme yapmak yerine sabit bir sırayı izlemek gerekir. İlk kontrol her zaman 'tüm terimlerde ortak bir çarpan var mı?' sorusudur; bu adım atlandığında iki kare farkı veya tam kare gizli kalır.",
+        "Ortak çarpan alındıktan sonra terim sayısına bakılır: iki terim varsa iki kare farkı (a² − b²) veya küp toplamı/farkı (a³ ± b³); üç terim varsa tam kare veya ax² + bx + c çarpan ayırma; dört terim varsa ikişerli gruplandırma uygulanır."
+      ],
+      [
+        "1) Ortak çarpan parantezi: 2x³ − 8x = 2x(x² − 4) = 2x(x − 2)(x + 2)",
+        "2) İki kare farkı: a² − b² = (a − b)(a + b)",
+        "3) Tam kare: (a ± b)² = a² ± 2ab + b²",
+        "4) İki küp farkı/toplamı: a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²)"
+      ]
+    ],
+    [
+      "x-bir-bolu-x",
+      "2. Çözümlü Örnek 1: x − 1/x Kalıbında Kare ve Küp Değeri Bulma",
+      [
+        "Sınavların klasik sorularından biri, x − 1/x veya x + 1/x değerini verip yüksek kuvvetlerin toplam/farkını istemektir. Burada x'i bulmaya çalışmak büyük hatadır; özdeşlik kullanarak doğrudan istenen ifadeye geçilir.",
+        "Soru: x − 1/x = 4 olduğuna göre x² + 1/x² ve x³ − 1/x³ değerlerini ayrı ayrı bulunuz."
+      ],
+      [
+        "1) Kare al: (x − 1/x)² = 4² ⇒ x² − 2(x)(1/x) + 1/x² = 16",
+        "2) Düzenle: x² − 2 + 1/x² = 16 ⇒ x² + 1/x² = 18",
+        "3) Küp özdeşliği: a³ − b³ = (a − b)³ + 3ab(a − b)",
+        "4) Yerine koy: x³ − 1/x³ = (x − 1/x)³ + 3(x)(1/x)(x − 1/x) = 4³ + 3(4) = 64 + 12 = 76"
+      ]
+    ],
+    [
+      "gruplandirma-sadelestirme",
+      "3. Çözümlü Örnek 2: Dört Terimli Gruplandırma ve Rasyonel Sadeleştirme",
+      [
+        "Dört terimli bir polinom gördüğünüzde ilk iki terimi ve son iki terimi ayrı ayrı ortak paranteze alarak aynı parantez bloğunu yakalamaya çalışın. Rasyonel sadeleştirme sorularında pay ve paydadaki ortak çarpanlar elenerek en sade ifade bulunur.",
+        "Soru: (x³ − x² − 4x + 4) / (x² − 3x + 2) ifadesinin en sade halini bulunuz (x ≠ 1, x ≠ 2)."
+      ],
+      [
+        "1) Payı gruplandır: x²(x − 1) − 4(x − 1) = (x − 1)(x² − 4)",
+        "2) İki kare farkını aç: Pay = (x − 1)(x − 2)(x + 2)",
+        "3) Paydayı ayır: x² − 3x + 2 = (x − 1)(x − 2)",
+        "4) Sadeleştir: [(x − 1)(x − 2)(x + 2)] / [(x − 1)(x − 2)] = x + 2"
+      ]
+    ],
+    [
+      "sayisal-kisayol",
+      "4. Çözümlü Örnek 3: Büyük Sayılarda Özdeşlikle Saniyelik Hesaplama",
+      [
+        "ÖSYM, büyük yıl sayıları veya ondalıklı ifadelerle iki kare farkı ve tam kare özdeşliğini test eder. Bu sorularda asla çarpma işlemi yapmayın; iki kare farkı kalıbını doğrudan uygulayın ya da ortadaki sayıya harf (a) verip özdeşliği sadeleştirin.",
+        "Soru: (2027² − 2023²) / 4050 işleminin sonucu kaçtır? Aynı yaklaşımla 998 · 1002 + 4 işleminin karekökü istendiğinde 998 = 1000 − 2 ve 1002 = 1000 + 2 yazarak ifadeyi (1000² − 4) + 4 = 1000² haline getirebilir ve sonucu tek hamlede 1000 olarak bulabilirsiniz."
+      ],
+      [
+        "1) İki kare farkı uygula: 2027² − 2023² = (2027 − 2023)(2027 + 2023)",
+        "2) Parantez içlerini hesapla: 4 · 4050",
+        "3) Paydaya böl: (4 · 4050) / 4050 = 4",
+        "Ek kısayol: √(998 · 1002 + 4) = √[(1000 − 2)(1000 + 2) + 4] = √(1000² − 4 + 4) = 1000"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Çarpanlara Ayırmada En Sık Yapılan 3 Hata",
+      [
+        "Birinci hata, (a + b)² ifadesini a² + b² diye açıp ortadaki 2ab terimini unutmaktır. Benzer şekilde (a − b)³ açılımında işaretlerin (+, −, +, −) şeklinde sıralandığına dikkat edin.",
+        "İkinci hata, a² + b² toplamını reel sayılarda çarpanlara ayırmaya çalışmaktır; iki kare toplamı reel sayılarda çarpanlara ayrılmaz, ancak (a + b)² − 2ab veya (a − b)² + 2ab biçiminde dönüştürülebilir. Üçüncü hata ise rasyonel sadeleştirme sorularında (a − b) / (b − a) = −1 işaret farkını kaçırmaktır. Özdeşlik ve sadeleştirme alıştırmalarında yaptığınız adımları MatAI üzerinden kontrol ederek işlem akıcılığınızı hızla artırabilirsiniz."
+      ],
+      [
+        "Kontrol 1: (a − b) / (b − a) = −1 (işaret değişimini unutma).",
+        "Kontrol 2: a² + b² çarpanlara ayrılmaz; (a ± b)² ∓ 2ab dönüşümünü kullan.",
+        "Kontrol 3: Şıklı sadeleştirme sorularında paydayı sıfır yapmayan küçük bir x değeri vererek sonucu test et."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-polinomlar-kalan-bulma-ve-bolunebilme-rehberi",
+    "title": "AYT Polinomlar ve Kalan Bulma",
+    "text": "Çarpanlara ayırma becerinizi AYT polinom bölünebilme sorularında kullanın"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "ayt-polinomlar-kalan-bulma-ve-bolunebilme-rehberi",
+  "shortTitle": "AYT Polinomlar ve Kalan Bulma",
+  "category": "AYT Matematik",
+  "symbol": "P(x)",
+  "formula": "P(x) = Q(x)·B(x) + K(x)",
+  "publishAfter": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "title": "AYT Polinomlar: Kalan Bulma, Bölünebilme ve Katsayılar Toplamı",
+  "description": "AYT Matematik polinomlar konusunda kalan bulma, ikinci dereceden polinoma bölünebilme, katsayılar toplamı ve polinom kurma sorularını çözümlü örneklerle öğrenin.",
+  "summary": "Bir P(x) polinomunun (x − a) ile bölümünden kalan doğrudan P(a) değeridir. Bölen ikinci dereceden ise kalan en fazla birinci dereceden ax + b biçiminde yazılır; katsayılar toplamı için x = 1, sabit terim için x = 0 yalnızca ilgili polinomda yerine konur.",
+  "intro": [
+    "Polinomlar, AYT Matematik sınavında son yıllarda zorluk seviyesi en çok artan ve seçici soruların geldiği konulardan biridir. Artık yalnızca P(2) hesaplatan klasik sorular yerine, baş katsayısı ve kökleri dolaylı verilen yüksek dereceli polinomları kurma becerisi test edilmektedir.",
+    "Bu rehberde polinom olma şartını, katsayılar toplamı ve sabit terim tuzaklarını, ikinci dereceden bölenlerde kalan bulma şablonunu ve ÖSYM tarzı polinom kurma sorularını adım adım çözümlü örneklerle inceliyoruz."
+  ],
+  "sections": [
+    [
+      "polinom-temelleri",
+      "1. Polinom Olma Şartı, Katsayılar Toplamı ve Sabit Terim",
+      [
+        "Bir cebirsel ifadenin polinom olabilmesi için değişkenin (x'in) tüm üslerinin doğal sayı (0, 1, 2, ...) olması zorunludur. Negatif üsler (x⁻²) veya kesirli üsler (√x = x¹/²) içeren ifadeler polinom değildir; ancak katsayılar köklü veya kesirli reel sayı olabilir.",
+        "Katsayılar toplamı ve sabit terim sorularında öğrencilerin en sık yaptığı hata, her soruda doğrudan P(1) veya P(0) hesaplamaktır. Doğru kural şudur: Hangi polinomun katsayılar toplamı soruluyorsa o polinomda x yerine 1, sabit terimi soruluyorsa x yerine 0 yazılır. Örneğin P(2x − 3) polinomunun sabit terimi P(2·0 − 3) = P(−3) değeridir."
+      ],
+      [
+        "Polinom şartı: Her x teriminin kuvveti ∈ ℕ = {0, 1, 2, ...}",
+        "P(ax + b) katsayılar toplamı: x = 1 yaz ⇒ P(a + b)",
+        "P(ax + b) sabit terimi: x = 0 yaz ⇒ P(b)",
+        "Çift dereceli terimlerin katsayılar toplamı: [P(1) + P(−1)] / 2"
+      ]
+    ],
+    [
+      "ikinci-derece-kalan",
+      "2. Çözümlü Örnek 1: İkinci Dereceden İfadeye Bölümden Kalan Bulma",
+      [
+        "Bir P(x) polinomu n. dereceden bir B(x) polinomuna bölündüğünde kalanın derecesi daima bölenin derecesinden küçüktür. Dolayısıyla bölen ikinci dereceden ise kalan en fazla K(x) = ax + b biçimindedir.",
+        "Soru: Bir P(x) polinomunun (x − 2) ile bölümünden kalan 7, (x + 1) ile bölümünden kalan −2'dir. Buna göre P(x) polinomunun (x² − x − 2) ile bölümünden kalan nedir?"
+      ],
+      [
+        "1) Verilenler: P(2) = 7 ve P(−1) = −2",
+        "2) Böleni çarpanlara ayır: x² − x − 2 = (x − 2)(x + 1)",
+        "3) Bölme özdeşliği: P(x) = (x − 2)(x + 1) · Q(x) + (ax + b)",
+        "4) x = 2 yaz: P(2) = 2a + b = 7 ; x = −1 yaz: P(−1) = −a + b = −2",
+        "5) İki denklemi çıkar: 3a = 9 ⇒ a = 3 ; b = 1 ⇒ Kalan K(x) = 3x + 1"
+      ]
+    ],
+    [
+      "polinom-kurma",
+      "3. Çözümlü Örnek 2: ÖSYM Tarzı Polinom Kurma Sorusu",
+      [
+        "ÖSYM'nin son yıllardaki favori kalıbı, P(1) = P(2) = P(3) = k gibi eşitlikler verip üçüncü dereceden polinomu kurdurmaktır. Bu durumda P(x) − k polinomunun kökleri 1, 2 ve 3 olur; baş katsayı a unutulmadan polinom tek satırda yazılır.",
+        "Soru: Baş katsayısı 2 olan üçüncü dereceden bir P(x) polinomu için P(1) = P(2) = P(−1) = 5 olduğuna göre P(3) değeri kaçtır?"
+      ],
+      [
+        "1) Polinom kurulumu: P(x) = 2(x − 1)(x − 2)(x + 1) + 5",
+        "2) Kontrol: x = 1, x = 2 veya x = −1 yazılınca çarpım sıfırlanır ve sonuç 5 çıkar",
+        "3) İstenen değer x = 3: P(3) = 2(3 − 1)(3 − 2)(3 + 1) + 5",
+        "4) Hesap: P(3) = 2 · 2 · 1 · 4 + 5 = 16 + 5 = 21"
+      ]
+    ],
+    [
+      "yuksek-kuvvet-kalan",
+      "4. Çözümlü Örnek 3: xⁿ − a Tipi Bölmede Yerine Koyma Yöntemi",
+      [
+        "Bölen (x² + 1) veya (x³ − 2) gibi reel kökü olmayan ya da yüksek dereceli bir ifade olduğunda x'in kendisini bulmaya çalışmak yerine, böleni sıfır yapan x² veya x³ ifadesini polinomda yerine koyarak derece düşürülür.",
+        "Soru: P(x) = x⁶ − 2x⁴ + 3x² − x + 4 polinomunun (x² − 2) ile bölümünden kalan nedir?"
+      ],
+      [
+        "1) Böleni sıfıra eşitle: x² − 2 = 0 ⇒ x² = 2 (x = √2 yazmaya gerek yok)",
+        "2) Polinomu x² cinsinden düzenle: (x²)³ − 2(x²)² + 3(x²) − x + 4",
+        "3) x² yerine 2 koy: (2)³ − 2(2)² + 3(2) − x + 4",
+        "4) İşlem: 8 − 8 + 6 − x + 4 = 10 − x (Kalanın derecesi 1 < 2, şart sağlandı)"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Polinom Sorularında En Sık Yapılan 3 Hata",
+      [
+        "Birinci hata, polinom kurarken baş katsayıyı (a) yazmayı unutup doğrudan a = 1 varsaymaktır. Soru kökünde 'baş katsayısı 1' veya 'monik polinom' denmiyorsa mutlaka önüne a katsayısı ekleyin.",
+        "İkinci hata, P(x − 2) polinomunun (x − 3) ile bölümünden kalanı sorarken x = 3'ü P(3) diye yazmaktır; doğrusu x yerine 3 koyup P(3 − 2) = P(1) değerini aramaktır. Üçüncü hata ise derece işlemlerinde iki eşit dereceli polinom toplanırken baş katsayıların birbirini götürüp dereceyi düşürebileceğini unutmak olur. Karmaşık polinom kurma ve kalan sorularında adımlarınızı MatAI ile doğrulayarak işlem hatası riskini sıfıra yaklaştırabilirsiniz."
+      ],
+      [
+        "Kontrol 1: Baş katsayı verilmediyse polinomun başına mutlaka a çarpanı koy.",
+        "Kontrol 2: Kalan bulurken x değerini sorulan polinomun içinde yerine yaz.",
+        "Kontrol 3: Kalanın derecesi daima bölenin derecesinden kesin küçük olmalı."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-parabol-tepe-noktasi-ve-grafik-cozum-rehberi",
+    "title": "AYT Parabol ve Tepe Noktası",
+    "text": "İkinci dereceden polinomların grafik ve alan özelliklerini inceleyin"
+  }
+}

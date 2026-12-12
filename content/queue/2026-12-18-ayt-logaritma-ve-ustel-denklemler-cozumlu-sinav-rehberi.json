@@ -1,0 +1,88 @@
+{
+  "slug": "ayt-logaritma-ve-ustel-denklemler-cozumlu-sinav-rehberi",
+  "shortTitle": "AYT Logaritma ve Üstel Denklemler",
+  "category": "Logaritma ve AYT Matematik",
+  "symbol": "log",
+  "formula": "logₐ(b) = c ⇔ aᶜ = b",
+  "publishAfter": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "title": "AYT Logaritma ve Üstel Denklemler: Tanım Kümesi ve Çözüm Rehberi",
+  "description": "AYT Matematik logaritma özelliklerini, taban değiştirme kuralını, üstel ve logaritmik denklemlerde tanım kümesi kontrolünü çözümlü örneklerle öğrenin.",
+  "summary": "Logaritma sorularında işlem bittikten sonra bulunan her kökü mutlaka tanım kümesi şartlarında (taban > 0, taban ≠ 1 ve içi > 0) test edin; farklı tabanlı ifadelerde ise taban değiştirme kuralıyla ortak tabana geçerek denklemi basitleştirin.",
+  "intro": [
+    "Logaritma ve üstel fonksiyonlar, AYT Matematik sınavında düzenli soru getiren ve kuralları iyi oturtulduğunda en yüksek net garantisi sunan konulardan biridir. Buna rağmen sınavda öğrencilerin en çok puan kaybettiği nokta, ikinci dereceden denklemden çıkan negatif veya tanım dışı kökü elemeden çözüm kümesine eklemektir.",
+    "Bu rehberde logaritmanın en geniş tanım kümesi şartlarını, taban değiştirme taktiklerini ve ÖSYM tarzı üstel-logaritmik denklem çözümlerini adım adım örneklerle özetliyoruz."
+  ],
+  "sections": [
+    [
+      "tanim-kumesi",
+      "1. Altın Kural: Her Logaritma Sorusunda Önce Tanım Kümesini Yazın",
+      [
+        "f(x) = logₐ(x) ifadesinin gerçek sayılarda tanımlı olabilmesi için üç şartın aynı anda sağlanması zorunludur: taban sıfırdan büyük olmalı (a > 0), taban 1'e eşit olmamalı (a ≠ 1) ve logaritmanın içi kesinlikle sıfırdan büyük olmalıdır (x > 0).",
+        "ÖSYM, neredeyse her yıl yalnızca bu üç eşitsizliğin kesişimini soran veya denklem köklerinden birinin tanım kümesi dışında kaldığı soruları seçer. Bulduğunuz kökleri orijinal denklemde yerine koyup üç şartı test etmeden asla şık işaretlemeyin."
+      ],
+      [
+        "log_g(x) (h(x)) tanımlı ⇔ g(x) > 0,  g(x) ≠ 1  ve  h(x) > 0",
+        "Örnek: log_(x−2)(10 − x) için x > 2, x ≠ 3 ve x < 10 ⇒ (2, 10) − {3}"
+      ]
+    ],
+    [
+      "temel-ozellikler",
+      "2. Çarpım, Bölüm, Kuvvet ve Taban Değiştirme Kuralları",
+      [
+        "Aynı tabandaki logaritmaların toplamı içlerin çarpımına, farkı ise içlerin bölümüne dönüşür. Tabanın kuvveti başa payda olarak, için kuvveti ise başa pay olarak iner. Farklı tabanlar gördüğünüzde ise taban değiştirme formülü veya çarpımda zincirleme sadeleştirme kuralı soruyu birkaç saniyede çözer.",
+        "Özellikle logₐ(b) · log_b(c) = logₐ(c) zincir kuralı ve 1 / logₐ(b) = log_b(a) ters çevirme özdeşliği AYT sınavında en sık kullanılan iki pratik araçtır."
+      ],
+      [
+        "logₐ(x · y) = logₐ(x) + logₐ(y)  ve  logₐ(x / y) = logₐ(x) − logₐ(y)",
+        "log_(aᵐ)(bⁿ) = (n / m) · logₐ(b)",
+        "1 / logₐ(b) = log_b(a)  ve  logₐ(b) · log_b(c) = logₐ(c)"
+      ]
+    ],
+    [
+      "log-denklemler",
+      "3. Logaritmik ve Üstel Denklemlerde Çözümlü Örnek",
+      [
+        "İki logaritmanın toplamını içeren bir denklemde önce tek logaritma altında birleştirip üstel biçime geçin. Ardından elde edilen ikinci dereceden denklemin köklerini bulun ve orijinal denklemin tanım kümesine göre geçersiz kökü eleyin.",
+        "Örnek: log₂(x) + log₂(x − 2) = 3 denkleminin çözüm kümesini bulalım:"
+      ],
+      [
+        "Tanım kümesi: x > 0 ve x − 2 > 0 ⇒ x > 2",
+        "log₂(x(x − 2)) = 3 ⇒ x(x − 2) = 2³ = 8",
+        "x² − 2x − 8 = 0 ⇒ (x − 4)(x + 2) = 0 ⇒ x = 4 veya x = −2",
+        "x > 2 şartından x = −2 elenir ⇒ Çözüm Kümesi = {4}"
+      ]
+    ],
+    [
+      "esitsizlik-ve-taktik",
+      "4. Logaritmik Eşitsizliklerde Tabanın Yön Değiştirme Tuzağı",
+      [
+        "Logaritmik bir eşitsizlikten üstel ifadeye geçerken tabanın 1'den büyük mü yoksa 0 ile 1 arasında mı olduğuna mutlaka dikkat edin. Taban 1'den büyükse (örneğin taban 2 veya 10) eşitsizlik yönü korunur; taban 0 ile 1 arasındaysa (örneğin 1/2 veya 1/3) eşitsizlik yönü mutlaka ters döner.",
+        "Ayrıca eşitsizliğin üst sınırını bulduktan sonra logaritmanın içinin sıfırdan büyük olma (alt sınır) şartını eklemeyi unutmayın. Kendi denemelerinizde kaçırdığınız logaritma sorularını MatAI ile adım adım inceleyerek hangi eşitsizlik veya tanım kümesi adımında hata yaptığınızı hızla görebilirsiniz."
+      ],
+      [
+        "a > 1 ise: logₐ(x) < k ⇔ 0 < x < aᵏ (yön değişmez)",
+        "0 < a < 1 ise: logₐ(x) < k ⇔ x > aᵏ (yön ters döner)"
+      ]
+    ],
+    [
+      "ustel-donusum-ornegi",
+      "5. Değişken Değiştirmeli Üstel Denklemler ve Ters Fonksiyon İlişkisi",
+      [
+        "ÖSYM'nin sık sorduğu bir diğer soru tipi 4ˣ − 5·2ˣ + 4 = 0 biçimindeki ikinci dereceye dönüşen üstel denklemlerdir. Burada 2ˣ = t dönüşümü yapıldığında t > 0 şartı otomatik olarak gelir; t² − 5t + 4 = 0 denkleminden t = 4 ve t = 1 bulunur, buradan da x = 2 ve x = 0 kökleri elde edilir.",
+        "Üstel fonksiyon ile logaritma fonksiyonunun birbirinin tersi olduğunu (y = aˣ ⇔ x = logₐ(y)) hatırlamak, ters fonksiyon bulma ve grafik simetrisi (y = x doğrusuna göre simetri) sorularını da ek formül ezberlemeden çözmenizi sağlar. Ayrıca logaritma grafiklerinde dikey asimptotun her zaman logaritmanın içini sıfır yapan x doğrusu olduğunu bilmek, grafikten denklem yazma sorularını saniyeler içinde bitirmenize yardımcı olur."
+      ],
+      [
+        "4ˣ − 5·2ˣ + 4 = 0 için t = 2ˣ (t > 0)",
+        "t² − 5t + 4 = 0 ⇒ (t − 4)(t − 1) = 0 ⇒ t = 4 veya t = 1",
+        "2ˣ = 4 ⇒ x = 2  ;  2ˣ = 1 ⇒ x = 0 ⇒ Çözüm Kümesi = {0, 2}"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-limit-ve-sureklilik-belirsizlik-cozum-rehberi",
+    "title": "AYT Limit ve Süreklilik Rehberi",
+    "text": "AYT matematikte limit ve süreklilik soru kalıplarına geçin"
+  }
+}

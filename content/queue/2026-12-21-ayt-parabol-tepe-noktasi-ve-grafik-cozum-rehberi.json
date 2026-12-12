@@ -1,0 +1,95 @@
+{
+  "slug": "ayt-parabol-tepe-noktasi-ve-grafik-cozum-rehberi",
+  "shortTitle": "AYT Parabol ve Tepe Noktası",
+  "category": "AYT Matematik",
+  "symbol": "T(r,k)",
+  "formula": "f(x) = a(x − r)² + k",
+  "publishAfter": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "title": "AYT Parabol ve İkinci Dereceden Fonksiyonlar: Tepe Noktası ve Alan",
+  "description": "AYT Matematik parabol sorularında tepe noktası, simetri ekseni, kapalı aralıkta en büyük-en küçük değer, üçgen alanı ve doğru-parabol teğetliğini çözümlü örneklerle öğrenin.",
+  "summary": "İkinci dereceden f(x) = ax² + bx + c parabolünün tepe noktası T(r, k) olmak üzere simetri ekseni x = r = −b / (2a) doğrusudur. Kapalı aralıkta en büyük veya en küçük değer aranırken r değerinin aralığa düşüp düşmediği mutlaka kontrol edilmelidir.",
+  "intro": [
+    "Parabol, AYT Matematik sınavında hem tek başına soru çıkaran hem de türev, integral ve ikinci dereceden eşitsizlik konularının temelini oluşturan kilit bir konudur. Grafik üzerinde verilen birkaç noktadan parabol denklemini hızla yazabilen öğrenciler, geometriyle birleştirilmiş alan sorularında ciddi zaman kazanır.",
+    "Bu rehberde parabolün tepe noktası ve simetri ekseni özelliklerini, sınırlı bir aralıkta en büyük-en küçük değer bulma yöntemini, parabol içi üçgen alanı hesaplamayı ve doğru ile parabolün teğetlik şartını ÖSYM tarzı çözümlü örneklerle anlatıyoruz."
+  ],
+  "sections": [
+    [
+      "denklem-ve-simetri",
+      "1. Parabol Denklemi Yazmanın 2 Hızlı Yolu ve Simetri Ekseni",
+      [
+        "Bir parabol sorusunda verilen bilgiye göre doğru denklem kalıbını seçmek işlem süresini yarıya indirir. Eğer parabolün tepe noktası T(r, k) verilmişse f(x) = a(x − r)² + k kalıbını, x eksenini kestiği x₁ ve x₂ kökleri verilmişse f(x) = a(x − x₁)(x − x₂) kalıbını kullanın.",
+        "Simetri ekseni x = r doğrusu parabolü iki eş parçaya böler. Bu özellik sayesinde r = (x₁ + x₂) / 2 bağıntısı yalnızca kökler için değil, aynı ordinata sahip her (p, y₀) ve (q, y₀) nokta çifti için r = (p + q) / 2 şeklinde geçerlidir."
+      ],
+      [
+        "Tepe noktası biliniyorsa: f(x) = a(x − r)² + k",
+        "x-ekseni kesim noktaları biliniyorsa: f(x) = a(x − x₁)(x − x₂)",
+        "Simetri özelliği: f(p) = f(q) ve p ≠ q ise r = (p + q) / 2",
+        "Kolların yönü: a > 0 ise kollar yukarı (minimum var), a < 0 ise kollar aşağı (maksimum var)"
+      ]
+    ],
+    [
+      "kapali-aralik-ornegi",
+      "2. Çözümlü Örnek 1: Kapalı Aralıkta En Büyük ve En Küçük Değer",
+      [
+        "Soru: f(x) = −x² + 6x − 5 fonksiyonunun [−1, 5] kapalı aralığında alabileceği en büyük ve en küçük değerlerin toplamı kaçtır?",
+        "Bu soruda ilk adım tepe noktasının apsisi r'yi bulup [−1, 5] aralığının içinde olup olmadığını kontrol etmektir. Eğer r aralığın içindeyse f(r) değeri ile uç noktalar f(−1) ve f(5) birlikte karşılaştırılır; r aralığın dışındaysa yalnızca uç noktalara bakılır."
+      ],
+      [
+        "1) Tepe noktası apsisi: r = −b / (2a) = −6 / (2 · (−1)) = 3",
+        "2) Kontrol: 3 ∈ [−1, 5] olduğu için tepe noktası aralığın içindedir",
+        "3) Tepe noktası değeri: f(3) = −9 + 18 − 5 = 4",
+        "4) Uç noktalar: f(−1) = −1 − 6 − 5 = −12 ve f(5) = −25 + 30 − 5 = 0",
+        "5) En büyük değer = 4, en küçük değer = −12 ⇒ Toplam = 4 + (−12) = −8"
+      ]
+    ],
+    [
+      "alan-sorusu",
+      "3. Çözümlü Örnek 2: Parabol Grafiğinde Üçgen Alanı Hesaplama",
+      [
+        "ÖSYM, parabolün eksenleri kestiği noktalar ile tepe noktası arasında oluşan üçgenlerin alanını sıkça sorar. Burada koordinatların işaretine dikkat ederek taban ve yükseklik uzunluklarını her zaman pozitif mutlak değer olarak almalısınız.",
+        "Soru: y = x² − 4x − 5 parabolünün x eksenini kestiği A ve B noktaları ile tepe noktası T'nin oluşturduğu ABT üçgeninin alanı kaç birimkaredir?"
+      ],
+      [
+        "1) x ekseni kesim noktaları: x² − 4x − 5 = (x − 5)(x + 1) = 0 ⇒ A(−1, 0) ve B(5, 0)",
+        "2) Üçgenin tabanı: |AB| = 5 − (−1) = 6 birim",
+        "3) Tepe noktası: r = −(−4) / 2 = 2 ; k = f(2) = 4 − 8 − 5 = −9 ⇒ T(2, −9)",
+        "4) Üçgenin yüksekliği: |k| = |−9| = 9 birim",
+        "5) Alan(ABT) = (Taban × Yükseklik) / 2 = (6 × 9) / 2 = 27 birimkare"
+      ]
+    ],
+    [
+      "dogru-parabol",
+      "4. Çözümlü Örnek 3: Doğru ile Parabolün Teğet Olma Durumu",
+      [
+        "Bir parabol ile bir doğrunun birbirine göre durumunu bulmak için iki denklem ortak çözülür (y değerleri birbirine eşitlenir). Elde edilen ikinci dereceden denklemin diskriminantı Δ > 0 ise iki farklı noktada kesişirler, Δ = 0 ise teğettirler, Δ < 0 ise kesişmezler.",
+        "Soru: y = x² + mx + 6 parabolü ile y = 2x + 2 doğrusu birbirine teğet olduğuna göre m'nin alabileceği değerler çarpımı kaçtır?"
+      ],
+      [
+        "1) Ortak çözüm: x² + mx + 6 = 2x + 2 ⇒ x² + (m − 2)x + 4 = 0",
+        "2) Teğetlik şartı Δ = 0: (m − 2)² − 4(1)(4) = 0",
+        "3) (m − 2)² = 16 ⇒ m − 2 = 4 veya m − 2 = −4",
+        "4) m = 6 veya m = −2 ⇒ Alabileceği değerler çarpımı = 6 · (−2) = −12"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Parabol Sorularında Hız Kazandıran Kontrol Listesi",
+      [
+        "Parabolde yapılan en yaygın hata, f(x) = ax² + bx + c ifadesinde b katsayısının işaretini tepe noktasına göre yorumlarken a'nın işaretini unutmaktır. Tepe noktası y ekseninin sağındaysa r = −b / (2a) > 0 olacağından a ve b zıt işaretlidir; solundaysa aynı işaretlidir.",
+        "Bir diğer önemli nokta, simetri eksenine eşit uzaklıktaki noktaların değerlerinin eşit olmasıdır. Örneğin f(1) = f(7) verilmişse denklem kurmadan doğrudan r = 4 yazabilirsiniz. Parametreli parabol ve alan sorularında takıldığınız adımları MatAI ile kontrol ederek grafikten denklem kurma refleksinizi güçlendirebilirsiniz."
+      ],
+      [
+        "Kontrol 1: r = −b / (2a) değerinin verilen kapalı aralıkta olup olmadığına bak.",
+        "Kontrol 2: Alan hesabında koordinat negatif olsa bile uzunluğu pozitif al.",
+        "Kontrol 3: Teğetlikte ortak denklemin diskriminantını sıfıra eşitle (Δ = 0)."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-matematik-parametreli-parabol-sorulari",
+    "title": "AYT Parametreli Parabol Soruları",
+    "text": "Katsayılarında parametre bulunan ileri düzey parabol sorularını inceleyin"
+  }
+}

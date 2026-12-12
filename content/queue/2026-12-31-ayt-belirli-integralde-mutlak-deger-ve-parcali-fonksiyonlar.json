@@ -1,0 +1,97 @@
+{
+  "slug": "ayt-belirli-integralde-mutlak-deger-ve-parcali-fonksiyonlar",
+  "shortTitle": "AYT İntegralde Mutlak Değer",
+  "category": "İntegral ve AYT Matematik",
+  "symbol": "∫|f|",
+  "formula": "∫ₐᵇ = ∫ₐᶜ + ∫ᶜᵇ",
+  "publishAfter": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "title": "AYT Belirli İntegralde Parçalı ve Mutlak Değerli Fonksiyonlar",
+  "description": "AYT Matematik belirli integralde mutlak değerli ve parçalı fonksiyonların kritik noktalara göre parçalanması, işaret tablosu ve alan yorumunu çözümlü örneklerle öğrenin.",
+  "summary": "Belirli integralde mutlak değerli veya parçalı bir fonksiyon verildiyse, önce integral sınırları (a, b) içine düşen tüm kritik noktalar bulunur. İntegral bu kritik noktalardan alt aralıklara bölünür; her aralıkta fonksiyonun işareti veya ilgili parçası yazılarak integral ayrı ayrı hesaplanır.",
+  "intro": [
+    "AYT Matematik sınavında belirli integralin en güvenilir soru kalıplarından biri mutlak değerli ve parçalı fonksiyonların integralidir. Konunun mantığı aslında TYT mutlak değer bilgisi ile temel polinom integralinin birleşimidir; ancak integral sınırları dışındaki kökleri gereksiz yere parçalamak veya işaret değişimini atlamak sık yapılan hatalardır.",
+    "Bu rehberde birinci ve ikinci dereceden mutlak değerli integralleri kritik noktalarına göre parçalamayı, doğrusal mutlak değer integrallerini üçgen alanıyla saniyeler içinde doğrulamayı ve parçalı fonksiyon integrallerini çözümlü örneklerle ele alıyoruz."
+  ],
+  "sections": [
+    [
+      "kritik-nokta-parcalama",
+      "1. Kritik Nokta Kuralı: İntegral Ne Zaman Parçalanır?",
+      [
+        "Belirli integralin toplamsallık özelliği gereği a < c < b olmak üzere ∫ₐᵇ f(x)dx = ∫ₐᶜ f(x)dx + ∫ᶜᵇ f(x)dx yazılabilir. Mutlak değerli ∫ₐᵇ |g(x)|dx sorusunda g(x) = 0 denkleminin kökleri kritik noktalardır. Ancak yalnızca (a, b) açık aralığının içine düşen kökler integrali böler; sınırların dışında kalan kökler işareti bu aralıkta değiştirmez.",
+        "Parçalı fonksiyonlarda ise fonksiyonun kural değiştirdiği sınır noktası (örneğin x = 2) integral aralığının içindeyse integral o noktadan ikiye bölünür; dışındaysa yalnızca ilgili tek kural üzerinden integral alınır."
+      ],
+      [
+        "Adım 1: Mutlak değerin içini sıfır yapan kökleri (veya parçalı sınırını) bul",
+        "Adım 2: Yalnızca integral sınırları (a, b) içinde kalan kritik noktaları seç",
+        "Adım 3: Her alt aralıkta g(x) > 0 ise aynen, g(x) < 0 ise önüne (−) alarak çıkar",
+        "Adım 4: Her parçanın belirli integralini hesapla ve sonuçları topla (mutlak değer integrali daima ≥ 0!)"
+      ]
+    ],
+    [
+      "dogrusal-mutlak-ornek",
+      "2. Çözümlü Örnek 1: Doğrusal Mutlak Değer İntegrali ve Alan Kontrolü",
+      [
+        "Soru: ∫₀⁴ |x − 2| dx belirli integralinin değeri kaçtır?",
+        "Kritik nokta x − 2 = 0 ⇒ x = 2 olup (0, 4) aralığının içindedir. İntegrali 0'dan 2'ye ve 2'den 4'e diye ikiye böleriz. Ayrıca y = |x − 2| grafiği x ekseniyle iki dik üçgen oluşturduğu için sonucu geometriyle anında doğrulayabiliriz."
+      ],
+      [
+        "1) Kritik nokta: x = 2 ∈ (0, 4)",
+        "2) [0, 2] aralığında x − 2 ≤ 0 ⇒ |x − 2| = 2 − x ; [2, 4] aralığında x − 2 ≥ 0 ⇒ |x − 2| = x − 2",
+        "3) İlk parça: ∫₀² (2 − x) dx = [2x − x²/2]₀² = (4 − 2) − 0 = 2",
+        "4) İkinci parça: ∫₂⁴ (x − 2) dx = [x²/2 − 2x]₂⁴ = (8 − 8) − (2 − 4) = 2",
+        "5) Toplam = 2 + 2 = 4 (Alan kontrolü: İki adet tabanı 2, yüksekliği 2 dik üçgen ⇒ 2 · (2·2/2) = 4)"
+      ]
+    ],
+    [
+      "ikinci-derece-mutlak",
+      "3. Çözümlü Örnek 2: İkinci Dereceden Mutlak Değerli İntegral",
+      [
+        "İkinci dereceden ifadelerde birden fazla kritik nokta aralığın içine düşebilir. İşaret tablosu çizmek bu sorularda hata yapmayı tamamen engeller.",
+        "Soru: ∫₋₁³ |x² − 2x| dx belirli integralinin sonucu kaçtır?"
+      ],
+      [
+        "1) Kökler: x(x − 2) = 0 ⇒ x = 0 ve x = 2 (ikisi de (−1, 3) içinde)",
+        "2) İşaret tablosu: [−1, 0] → (+), [0, 2] → (−), [2, 3] → (+)",
+        "3) İlkel fonksiyon: F(x) = ∫(x² − 2x)dx = x³/3 − x²",
+        "4) [−1, 0]: F(0) − F(−1) = 0 − (−1/3 − 1) = 4/3",
+        "5) [0, 2] negatif bölge: −[F(2) − F(0)] = −[(8/3 − 4) − 0] = 4/3",
+        "6) [2, 3]: F(3) − F(2) = (9 − 9) − (8/3 − 4) = 4/3 ⇒ Toplam = 4/3 + 4/3 + 4/3 = 4"
+      ]
+    ],
+    [
+      "parcali-fonksiyon-ornek",
+      "4. Çözümlü Örnek 3: Parçalı Fonksiyonun Belirli İntegrali",
+      [
+        "Parçalı tanımlı fonksiyonlarda integralin süreksiz bir sıçrama noktasından geçmesi integralin varlığını bozmaz; tek yapmanız gereken sınır noktasında integrali iki parçaya ayırıp her aralıkta geçerli olan kuralı kullanmaktır.",
+        "Soru: x < 2 için f(x) = 2x + 1 ve x ≥ 2 için f(x) = 3x² olarak tanımlanan f fonksiyonu için ∫₀³ f(x) dx değeri kaçtır?"
+      ],
+      [
+        "1) Kural değişim noktası x = 2 ∈ (0, 3) ⇒ İntegrali 2'den parçala",
+        "2) ∫₀³ f(x) dx = ∫₀² (2x + 1) dx + ∫₂³ 3x² dx",
+        "3) İlk parça: [x² + x]₀² = (4 + 2) − 0 = 6",
+        "4) İkinci parça: [x³]₂³ = 27 − 8 = 19",
+        "5) Sonuç: 6 + 19 = 25"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Belirli İntegralde Sık Yapılan 3 Hata ve Hızlı Kontrol",
+      [
+        "Birinci hata, ∫ₐᵇ |f(x)| dx sonucunun negatif çıkmasına rağmen hatayı fark etmemektir. Alt sınır üst sınırdan küçük (a < b) olduğu sürece mutlak değerli bir ifadenin belirli integrali geometrik olarak pozitif alan toplamı verir ve kesinlikle sıfırdan küçük olamaz.",
+        "İkinci hata, [F(x)]ₐᵇ hesabında alt sınırı çıkarırken parantez koymamaktır; özellikle alt sınır negatifse −(−...) işaret dönüşümü çok sık karıştırılır. Üçüncü hata ise integral içinde değişken değiştirme (örneğin f(2x − 1)) varken parçalı sınırını yeni değişkene göre uyarlamamaktır. Parçalı ve mutlak değerli integral çözümlerinde alt sınır ve işaret adımlarınızı MatAI ile doğrulayarak AYT'de garanti net toplayabilirsiniz."
+      ],
+      [
+        "Kontrol 1: a < b iken ∫ₐᵇ |f(x)| dx sonucu mutlaka ≥ 0 olmalıdır.",
+        "Kontrol 2: Doğrusal mutlak değer integrallerini üçgen/yamuk alanıyla 5 saniyede doğrula.",
+        "Kontrol 3: F(b) − F(a) yazarken F(a) değerini daima parantez içine al."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+    "title": "AYT İntegral Sınav Taktikleri",
+    "text": "Değişken değiştirme ve standart belirli integral taktiklerine göz atın"
+  }
+}

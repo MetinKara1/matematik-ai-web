@@ -1,0 +1,95 @@
+{
+  "slug": "tyt-geometri-ucgende-benzerlik-ve-alan-orani-rehberi",
+  "shortTitle": "TYT Üçgende Benzerlik ve Alan Oranı",
+  "category": "TYT Geometri",
+  "symbol": "△~",
+  "formula": "Alan₁ / Alan₂ = k²",
+  "publishAfter": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "title": "TYT Geometri Üçgende Benzerlik ve Alan Oranı Çözüm Taktikleri",
+  "description": "TYT ve AYT Geometri üçgende benzerlik konusunda Thales, kelebek benzerliği, açı-açı (α-β-90°) taşıma ve k² alan oranı sorularını çözümlü örneklerle öğrenin.",
+  "summary": "İki benzer üçgende benzerlik oranı k ise çevreler, yükseklikler ve açıortaylar oranı k'ye; alanların oranı ise k²'ye eşittir. Paralellik varsa Thales veya kelebek benzerliği, birden fazla dik açı varsa α + β = 90° açı taşıması aramak TYT geometri sorularının çoğunu çözer.",
+  "intro": [
+    "Üçgende benzerlik, TYT ve AYT Geometri sınavlarının en çok kullanılan aracıdır; yalnızca üçgenlerde değil, dörtgenler, çember, katı cisimler ve analitik geometri sorularının neredeyse yarısında gizli benzerlik bulunur. Öğrencilerin çoğu benzerlik kurallarını bilse de şekil üzerinde hangi iki üçgenin benzer olduğunu görmekte zorlanır.",
+    "Bu rehberde temel orantı (Thales) ile k² alan paylaşımını, kelebek (kum saati) benzerliğini, dik üçgenlerde α − β − 90° açı taşıma taktiğini ve sınavda en sık yapılan oran kurma hatalarını çözümlü örneklerle inceliyoruz."
+  ],
+  "sections": [
+    [
+      "benzerlik-kaliplari",
+      "1. Şekle Bakar Bakmaz Hangi Benzerliği Aramalısınız?",
+      [
+        "Geometri sorusunda şekle rastgele bakmak yerine üç somut ipucu arayın: (1) Paralel iki doğru parçası (DE ∥ BC) varsa Temel Orantı (Thales) veya Kelebek benzerliği vardır. (2) Şekilde iki veya daha fazla 90° dik açı görüyorsanız açılara α ve β isimleri vererek Açı-Açı (AA) benzerliği kurun.",
+        "(3) Paralellik ve dik açı yoksa ortak bir açı ile bu açıyı oluşturan kenarların orantılı olup olmadığına (Kenar-Açı-Kenar) bakın. Benzer üçgenler belirlendikten sonra oran yazarken her zaman aynı açının karşısındaki kenarları alt alta getirin."
+      ],
+      [
+        "Paralellik (üçgen içi): Temel Orantı (Thales) ⇒ |AD| / |AB| = |AE| / |AC| = |DE| / |BC|",
+        "Paralellik (çapraz): Kelebek (Kum Saati) ⇒ üst kenarlar / alt kenarlar = k",
+        "Çoklu dik açı: α + β = 90° yaz ⇒ Açı-Açı (AA) benzerliği",
+        "Alan oranı kuralı: Benzerlik oranı k ise Alan₁ / Alan₂ = k²"
+      ]
+    ],
+    [
+      "thales-alan-ornegi",
+      "2. Çözümlü Örnek 1: Temel Orantı ve k² ile Alan Parçalama",
+      [
+        "Soru: ABC üçgeninde D ∈ AB ve E ∈ AC olmak üzere DE ∥ BC'dir. |AD| = 4 cm ve |DB| = 6 cm olduğuna göre Alan(ADE) / Alan(DBCE) oranı kaçtır?",
+        "Burada en sık yapılan hata benzerlik oranını 4/6 almak olur. Oysa küçük üçgen ADE ile büyük üçgen ABC benzerdir; dolayısıyla büyük üçgenin kenarı |AB| = 4 + 6 = 10 cm alınmalıdır."
+      ],
+      [
+        "1) Benzerlik oranı: k = |AD| / |AB| = 4 / (4 + 6) = 4 / 10 = 2 / 5",
+        "2) Alan oranı: Alan(ADE) / Alan(ABC) = k² = (2 / 5)² = 4 / 25",
+        "3) Alan dağılımı: Alan(ADE) = 4S ve Alan(ABC) = 25S diyelim",
+        "4) Alttaki yamuğun alanı: Alan(DBCE) = 25S − 4S = 21S",
+        "5) İstenen oran: Alan(ADE) / Alan(DBCE) = 4S / 21S = 4 / 21"
+      ]
+    ],
+    [
+      "kelebek-ornegi",
+      "3. Çözümlü Örnek 2: Kelebek (Kum Saati) Benzerliği",
+      [
+        "Özellikle yamuk, paralelkenar ve yeni nesil katlama sorularında iki paralel kenar arasında çapraz çizgiler oluştuğunda kelebek benzerliği devreye girer. Z kuralı (iç ters açılar) sayesinde karşılıklı açılar eşit olur.",
+        "Soru: AB ∥ CD olmak üzere [AC] ve [BD] doğru parçaları E noktasında kesişmektedir. |AB| = 6 cm, |CD| = 9 cm ve |AE| = 4 cm ise |EC| uzunluğu ile Alan(ABE) / Alan(CDE) oranı kaçtır?"
+      ],
+      [
+        "1) Benzerlik oranı: k = |AB| / |CD| = 6 / 9 = 2 / 3",
+        "2) Aynı doğru üzerindeki parçalar orantılıdır: |AE| / |EC| = 2 / 3",
+        "3) 4 / |EC| = 2 / 3 ⇒ 2 · |EC| = 12 ⇒ |EC| = 6 cm",
+        "4) Alan oranı: Alan(ABE) / Alan(CDE) = k² = (2 / 3)² = 4 / 9"
+      ]
+    ],
+    [
+      "aci-tasima-ornegi",
+      "4. Çözümlü Örnek 3: Dik Üçgende α − β − 90° Açı Taşıma Tekniği",
+      [
+        "Soru: ABC dik üçgeninde m(B) = 90°'dir. [AC] kenarı üzerinde D, [BC] kenarı üzerinde E noktası alınıyor ve DE ⊥ AC çiziliyor. |CD| = 4 cm, |CE| = 5 cm ve |BC| = 12 cm olduğuna göre |AC| ve |AB| uzunlukları kaç cm'dir?",
+        "İki dik üçgenin (EDC ve ABC) C köşesi ortak olduğundan m(C) = α diyelim. O halde her iki dik üçgende de üçüncü açılar (m(DEC) ve m(A)) β = 90° − α olur. Böylece EDC ~ ABC benzerliği kesinleşir."
+      ],
+      [
+        "1) EDC dik üçgeninde 3-4-5 üçgeni: |CD| = 4, |CE| = 5 ⇒ |DE| = 3 cm",
+        "2) Açı eşleştirme: β'nın karşısı |CD| = 4 (küçükte) ve |BC| = 12 (büyükte)",
+        "3) Benzerlik oranı: k = 4 / 12 = 1 / 3",
+        "4) 90° karşısı: |CE| / |AC| = 1 / 3 ⇒ 5 / |AC| = 1 / 3 ⇒ |AC| = 15 cm",
+        "5) α karşısı: |DE| / |AB| = 1 / 3 ⇒ 3 / |AB| = 1 / 3 ⇒ |AB| = 9 cm (9-12-15 doğrulandı)"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Benzerlik Sorularında Puan Kaybettiren 3 Hata",
+      [
+        "Birinci hata, Thales benzerliğinde paralel kenarların oranını (|DE| / |BC|) yan parçaların oranına (|AD| / |DB|) eşitlemektir. Yan parçalar kendi arasında |AD| / |DB| = |AE| / |EC| oranını verir; ancak paralel tabanlar işin içine girdiğinde daima parça / bütün (|AD| / |AB|) oranı kullanılır.",
+        "İkinci hata, alan sorusunda benzerlik oranı k'yi karesini almadan doğrudan alan oranı gibi kullanmaktır. Üçüncü hata ise yükseklikleri eşit (tepe noktaları ortak) iki üçgenin alan oranının tabanlar oranına eşit olduğunu (k² değil k) karıştırmaktır. Şekilli geometri sorularında açıları doğru eşleştirip eşleştirmediğinizi MatAI üzerinden kontrol ederek benzerlik görme hızınızı kısa sürede geliştirebilirsiniz."
+      ],
+      [
+        "Kontrol 1: Paralel taban oranı her zaman |AD| / |AB| (parça / bütün) şeklindedir.",
+        "Kontrol 2: Benzer üçgenlerde alan oranı k², tepe noktası ortak üçgenlerde taban oranı (k) kullanılır.",
+        "Kontrol 3: Oran yazarken daima aynı açının karşısındaki kenarları eşleştir."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "tyt-problemler-hizli-denklem-kurma-ve-sinav-taktikleri",
+    "title": "TYT Problemler Sınav Taktikleri",
+    "text": "Geometri yanında TYT'nin en yüksek ağırlıklı bölümü problemler rehberini inceleyin"
+  }
+}

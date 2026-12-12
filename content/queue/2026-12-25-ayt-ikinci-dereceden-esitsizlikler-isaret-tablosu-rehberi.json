@@ -1,0 +1,94 @@
+{
+  "slug": "ayt-ikinci-dereceden-esitsizlikler-isaret-tablosu-rehberi",
+  "shortTitle": "AYT Eşitsizlikler ve İşaret Tablosu",
+  "category": "AYT Matematik",
+  "symbol": "Δ",
+  "formula": "a > 0, Δ < 0 ⇒ ax²+bx+c > 0",
+  "publishAfter": "2026-12-25",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "title": "AYT İkinci Dereceden Eşitsizlikler ve İşaret Tablosu Çözüm Rehberi",
+  "description": "AYT Matematik ikinci dereceden eşitsizliklerde işaret tablosu kurma, çift katlı kök, payda kökü, sistemler ve daima pozitif olma şartını çözümlü örneklerle öğrenin.",
+  "summary": "İkinci dereceden ve kesirli eşitsizliklerde önce bir taraf sıfır yapılır, pay ve paydanın tüm kökleri bulunup tek katlı veya çift katlı olarak işaretlenir. Çift katlı köklerde işaret değişmez ve paydanın kökleri eşitsizlikte eşitlik olsa bile çözüm kümesine asla dahil edilmez.",
+  "intro": [
+    "İkinci dereceden eşitsizlikler ve eşitsizlik sistemleri, AYT Matematik sınavında her yıl düzenli soru gelen ve doğru tablo alışkanlığıyla neredeyse sıfır hata ile çözülebilen bir konudur. Buna rağmen öğrencilerin büyük kısmı çift katlı kökleri ve payda köklerini dahil etme hatası yüzünden kolay netleri kaybeder.",
+    "Bu rehberde kesirli ve çift katlı köklü eşitsizliklerin işaret tablosunu kurmayı, iki satırlı eşitsizlik sistemlerinde kesişim almayı ve bir parabolün tüm reel sayılarda daima pozitif olma şartını adım adım çözümlü örneklerle anlatıyoruz."
+  ],
+  "sections": [
+    [
+      "isaret-tablosu-kurallari",
+      "1. Hatasız İşaret Tablosu İçin 5 Altın Kural",
+      [
+        "İşaret tablosuna geçmeden önce eşitsizliğin bir tarafı mutlaka sıfır yapılmalı ve tüm ifadeler çarpanlara ayrılmış biçimde yazılmalıdır. Eşitsizliklerde içler-dışlar çarpımı yapmak kesinlikle yasaktır; çünkü paydadaki ifadenin pozitif mi negatif mi olduğu bilinmediğinden eşitsizlik yön değiştirebilir.",
+        "Kökler küçükten büyüğe sayı doğrusuna dizildikten sonra en sağdaki aralığa tüm çarpanların en büyük dereceli terimlerinin baş katsayıları çarpımının işareti yazılır. Sağdan sola ilerlerken tek katlı kökte işaret değişir, çift katlı kökte işaret aynı kalır."
+      ],
+      [
+        "1) Bir tarafı sıfır yap; asla bilinmeyenle içler-dışlar çarpımı yapma",
+        "2) Pay ve paydanın köklerini ayrı ayrı bul, çift katlı kökleri (çift üs) iki çizgiyle işaretle",
+        "3) Paydanın köklerini daima içi boş yuvarlak (dahil değil) yap",
+        "4) En sağdan baş katsayıların çarpım işaretiyle başla; tek kökte değiştir, çift kökte koru",
+        "5) Eşitlik (≤ veya ≥) varsa, çözüm aralığı dışında kalan içi dolu çift katlı kökleri eklemeyi unutma"
+      ]
+    ],
+    [
+      "kesirli-cift-katli",
+      "2. Çözümlü Örnek 1: Çift Katlı ve Payda Köklü Kesirli Eşitsizlik",
+      [
+        "Soru: [(x − 2)² · (x + 3)] / (x − 5) ≤ 0 eşitsizliğinin çözüm kümesini bulunuz. Ayrıca aynı ifadenin ≥ 0 olması durumunda x = 2 noktasının neden kritik olduğunu inceleyelim.",
+        "Burada payın kökleri x = 2 (çift katlı) ve x = −3 (tek katlı); paydanın kökü x = 5 (tek katlı, tanımsız) olur. En yüksek dereceli terimlerin katsayıları (+)(+)/(+) = (+) olduğundan tabloya en sağdan (+) ile başlarız."
+      ],
+      [
+        "Kökler: x = −3 (tek, dolu), x = 2 (çift, dolu), x = 5 (tek, boş)",
+        "Tablo işaretleri: (−∞, −3) → (+), (−3, 2) → (−), (2, 5) → (−), (5, +∞) → (+)",
+        "≤ 0 için negatif bölgeler: [−3, 5) (x = 2 zaten bu aralığın içinde, x = 5 dahil değil)",
+        "Kritik fark: Eğer soru ≥ 0 olsaydı cevap (−∞, −3] ∪ (5, +∞) ∪ {2} olurdu!"
+      ]
+    ],
+    [
+      "esitsizlik-sistemi",
+      "3. Çözümlü Örnek 2: İki Satırlı Eşitsizlik Sistemi Çözümü",
+      [
+        "Eşitsizlik sistemlerinde her eşitsizliğin kökleri aynı sayı doğrusuna yerleştirilir, ancak her eşitsizlik kendi satırında incelenir. İstenen bölgeler tarandıktan sonra iki satırın aynı anda tarandığı ortak aralık (kesişim) alınır.",
+        "Soru: x² − 4x ≤ 0 ve x² − 9 > 0 eşitsizlik sistemini sağlayan tam sayı değerlerini bulunuz."
+      ],
+      [
+        "1. Eşitsizlik: x(x − 4) ≤ 0 ⇒ Kökler 0 ve 4 ⇒ Çözüm: [0, 4]",
+        "2. Eşitsizlik: (x − 3)(x + 3) > 0 ⇒ Kökler −3 ve 3 ⇒ Çözüm: (−∞, −3) ∪ (3, +∞)",
+        "Ortak kesişim: [0, 4] ∩ [(−∞, −3) ∪ (3, +∞)] = (3, 4]",
+        "Bu aralıktaki tek tam sayı değeri x = 4'tür"
+      ]
+    ],
+    [
+      "daima-pozitif",
+      "4. Çözümlü Örnek 3: Her x Reel Sayısı İçin Daima Pozitif Olma Şartı",
+      [
+        "Bir ax² + bx + c ifadesinin tüm reel sayılar için daima sıfırdan büyük (> 0) olabilmesi için parabolün kolları yukarı bakmalı (a > 0) ve x eksenini hiç kesmemelidir (Δ < 0). Eğer soru ≥ 0 ise x eksenine teğet olma durumu da kabul edileceği için Δ ≤ 0 alınır.",
+        "Soru: (m − 1)x² − 4x + 2 > 0 eşitsizliği her x ∈ ℝ için sağlandığına göre m'nin alabileceği en küçük tam sayı değeri kaçtır?"
+      ],
+      [
+        "1) Baş katsayı şartı: m − 1 > 0 ⇒ m > 1",
+        "2) Diskriminant şartı: Δ = (−4)² − 4(m − 1)(2) < 0",
+        "3) İşlem: 16 − 8m + 8 < 0 ⇒ 24 < 8m ⇒ m > 3",
+        "4) İki şartın kesişimi m > 3 ⇒ En küçük tam sayı m = 4'tür"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Eşitsizliklerde Sık Yapılan 3 Hata ve Kontrol Listesi",
+      [
+        "İlk hata, 2ˣ veya x² + 5 gibi daima pozitif olan çarpanların kökü olmadığını fark etmeyip tabloyu karmaşıklaştırmaktır. Reel kökü olmayan ve daima pozitif olan ifadeler işareti değiştirmez; yalnızca baş katsayı işaretini etkilemiyorsa sadeleştirilebilir.",
+        "İkinci hata, mutlak değerli |x − 1| gibi çarpanları tek katlı kök sanmaktır; mutlak değerin içini sıfır yapan kökler (üzerinde tek kuvvet olsa bile) işaret değiştirmediği için çift katlı kök gibi davranır. Üçüncü hata ise |x| veya çift katlı kökün paydada olması durumunda çözüm kümesinden çıkarılmamasıdır. Eşitsizlik sistemlerinde oluşturduğunuz işaret tablolarını MatAI ile kontrol ederek köklü ve mutlak değerli kalıplarda hata payınızı sıfırlayabilirsiniz."
+      ],
+      [
+        "Kontrol 1: |x − a| çarpanının kökü x = a daima çift katlı gibi davranır.",
+        "Kontrol 2: Daima pozitif (3ˣ, x² + 4) ifadelerin reel kökü yoktur, tabloya yazılmaz.",
+        "Kontrol 3: Çözüm kümesinin sınır noktalarını orijinal eşitsizlikte yerine koyup doğrula."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-artan-azalan-fonksiyonlar-ekstremum-rehberi",
+    "title": "AYT Artan Azalan Fonksiyonlar",
+    "text": "İşaret tablosu becerinizi birinci türev ve ekstremum sorularında kullanın"
+  }
+}

@@ -8,7 +8,11 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/build-ai-content.mjs && node scripts/build-content-inventory.mjs matematikai",
+    "build": "node scripts/web-publisher.mjs sync && next build && node scripts/build-ai-content.mjs && node scripts/build-content-inventory.mjs matematikai",
+    "content:status": "node scripts/web-publisher.mjs status",
+    "content:lint": "node scripts/web-publisher.mjs lint",
+    "content:sync": "node scripts/web-publisher.mjs sync",
+    "content:publish": "node scripts/web-publisher.mjs publish",
     "build:cloudflare": "opennextjs-cloudflare build",
     "start": "next start",
     "lint": "eslint .",

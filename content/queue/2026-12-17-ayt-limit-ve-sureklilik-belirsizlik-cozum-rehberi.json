@@ -1,0 +1,88 @@
+{
+  "slug": "ayt-limit-ve-sureklilik-belirsizlik-cozum-rehberi",
+  "shortTitle": "AYT Limit ve Süreklilik Rehberi",
+  "category": "Limit ve Süreklilik",
+  "symbol": "lim",
+  "formula": "lim(x→a⁻) = lim(x→a⁺) = f(a)",
+  "publishAfter": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "title": "AYT Limit ve Süreklilik: 0/0 Belirsizliği ve Grafik Okuma Rehberi",
+  "description": "AYT Matematik limit ve süreklilik sorularında 0/0 belirsizliği, çarpanlara ayırma, eşlenik çarpımı, parçalı fonksiyon sürekliliği ve grafikten sağ-sol limit okuma.",
+  "summary": "Bir fonksiyonun x = a noktasında sürekli olması için sağ limit, sol limit ve f(a) değeri birbirine eşit olmalıdır. 0/0 belirsizliği çıktığında ise ifadeyi çarpanlara ayırarak, köklü ifadede eşlenikle çarparak veya sadeleştirerek belirsizliği ortadan kaldırın.",
+  "intro": [
+    "Limit ve süreklilik, AYT Matematik sınavında her yıl düzenli olarak 2 soruyla karşımıza çıkan ve türev konusunun doğrudan temelini oluşturan bölümdür. Bu konuda öğrencilerin en çok puan kaybettiği iki alan vardır: bileşke fonksiyonlarda grafikten sağ-sol limit okumak ve 0/0 belirsizliğinde doğru sadeleştirme tekniğini seçmek.",
+    "Bu rehberde hem parçalı fonksiyonlarda süreklilik koşulunu hem de köklü ve rasyonel 0/0 belirsizliklerini ÖSYM tarzı çözümlü örneklerle netleştiriyoruz."
+  ],
+  "sections": [
+    [
+      "limit-sureklilik-farki",
+      "1. Limitin Varlığı ile Süreklilik Arasındaki Kritik Fark",
+      [
+        "Bir fonksiyonun x = a noktasında limitinin olması için yalnızca sağdan limit ile soldan limitin eşit ve sonlu bir L sayısına eşit olması yeterlidir; fonksiyonun o noktada tanımlı olması bile gerekmez. Grafikte içi boş bir nokta (delik) varsa limit vardır ama süreklilik yoktur.",
+        "Süreklilik ise üç şartın aynı anda sağlanmasını ister: sol limit, sağ limit ve fonksiyonun o noktadaki gerçek değeri f(a) birbirine eşit olmalıdır. Parçalı fonksiyonlarda kritik nokta dışındaki tüm noktalarda polinom parçaları zaten sürekli olduğundan, incelemeyi yalnızca kritik noktalarda (ve paydayı sıfır yapan değerlerde) yapmak yeterlidir."
+      ],
+      [
+        "Limit şartı: lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = L",
+        "Süreklilik şartı: lim(x→a⁻) f(x) = lim(x→a⁺) f(x) = f(a)"
+      ]
+    ],
+    [
+      "sifir-bolu-sifir",
+      "2. 0/0 Belirsizliğinde Çarpanlara Ayırma ve Eşlenik Yöntemi",
+      [
+        "Limit hesaplarken ilk adım daima x yerine a yazmaktır. Sonuç belirli bir gerçek sayı çıkarsa işlem biter. Ancak 0/0 belirsizliği elde ederseniz, pay ve paydada (x − a) ortak çarpanı gizlidir; bu çarpanı sadeleştirmeden sonuç bulunamaz.",
+        "Polinom ifadelerde çarpanlara ayırma (iki kare farkı, küp farkı), kareköklü ifadelerde ise köklü kısmın eşleniği ile pay ve paydayı çarpmak en temiz yöntemdir:"
+      ],
+      [
+        "Örnek (Eşlenik): lim(x→4) (√x − 2) / (x − 4)",
+        "Pay ve paydayı (√x + 2) ile çarpalım:",
+        "= lim(x→4) (x − 4) / [(x − 4)(√x + 2)]",
+        "= lim(x→4) 1 / (√x + 2) = 1 / (2 + 2) = 1/4"
+      ]
+    ],
+    [
+      "bileske-grafik",
+      "3. Bileşke Fonksiyonlarda Grafikle Sağ-Sol Limit Okuma",
+      [
+        "lim(x→2⁺) f(g(x)) gibi bileşke limit sorularında öğrencilerin yaptığı en büyük hata, içteki g(2⁺) değerinin yönünü (üstten mi alttan mı yaklaştığını) kaybetmektir. Örneğin x değerleri 2'ye sağdan yaklaşırken g(x) grafiği 3'e aşağıdan yaklaşıyorsa, dıştaki fonksiyon için f(3⁻) değerini okumanız gerekir.",
+        "Eğer g(x) o aralıkta sabit bir c değerini alıyorsa yaklaşma yönü kalmaz ve sonuç doğrudan fonksiyon değeri olan f(c) olur. Grafik üzerinde küçük oklarla yaklaşma yönünü çizmek hata oranını sıfıra yakın indirir."
+      ],
+      [
+        "g(x) değeri L'ye yukarıdan yaklaşıyorsa → f(L⁺) oku",
+        "g(x) değeri L'ye aşağıdan yaklaşıyorsa → f(L⁻) oku",
+        "g(x) sabit c ise → doğrudan f(c) değerini al"
+      ]
+    ],
+    [
+      "parcali-ornek",
+      "4. Parçalı Fonksiyonda Süreklilik Örneği ve Hızlı Kontrol",
+      [
+        "Sınavlarda sıkça 'f(x) fonksiyonu tüm gerçek sayılarda sürekli olduğuna göre a + b toplamı kaçtır?' kalıbı sorulur. Bu sorularda kritik noktadaki sol limit, sağ limit ve tanımlı değer eşitlenerek iki bilinmeyenli basit bir denklem sistemi kurulur.",
+        "Ayrıca kesirli bir ifadenin 'her x gerçek sayısı için sürekli' olması isteniyorsa, paydasının hiçbir gerçek kökü olmamalıdır; ikinci dereceden bir payda için bu koşul doğrudan diskriminant Δ < 0 anlamına gelir."
+      ],
+      [
+        "Kesirli fonksiyon f(x) = P(x) / (x² − 4x + k) her x ∈ R için sürekli ise:",
+        "Paydanın gerçek kökü olmamalı ⇒ Δ = b² − 4ac < 0",
+        "16 − 4k < 0 ⇒ k > 4"
+      ]
+    ],
+    [
+      "mutlak-deger-limit",
+      "5. Mutlak Değerli İfadelerde Sağ-Sol Limit ve Sınav Kontrolü",
+      [
+        "Mutlak değerin içini sıfır yapan nokta kritik noktadır; bu noktada mutlak değer dışarı çıkarken sağdan yaklaşmada pozitif, soldan yaklaşmada negatif işaret alır. Bu yüzden lim(x→3) |x − 3| / (x − 3) gibi bir ifadede sağ limit +1, sol limit ise −1 çıkar ve bu noktada limit yoktur.",
+        "Sınavda süreklilik sorusu çözerken son bir kontrol yapın: kritik noktada fonksiyon tanımlı mı, sağ ve sol limitler birbirine eşit mi ve bulunan değer f(a) ile örtüşüyor mu? Takıldığınız limit ve grafik sorularını MatAI ile adım adım inceleyerek sağ-sol yaklaşma yönlerini hızla ve kalıcı olarak pekiştirebilirsiniz."
+      ],
+      [
+        "lim(x→3⁺) |x − 3| / (x − 3) = +1",
+        "lim(x→3⁻) |x − 3| / (x − 3) = −1 ⇒ Sağ ≠ Sol olduğundan limit yoktur"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "limit-nedir",
+    "title": "Limit Nedir?",
+    "text": "Limit kavramının temel sezgisel mantığını tekrar edin"
+  }
+}

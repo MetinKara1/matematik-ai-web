@@ -1,0 +1,95 @@
+{
+  "slug": "ayt-turev-geometrik-yorumu-teget-denklemi-rehberi",
+  "shortTitle": "AYT Türev Geometrik Yorumu",
+  "category": "Türev ve AYT Matematik",
+  "symbol": "f'(x₀)",
+  "formula": "y − y₀ = f'(x₀)(x − x₀)",
+  "publishAfter": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "title": "AYT Türev Geometrik Yorumu: Teğet Denklemi ve Eğim Çözüm Rehberi",
+  "description": "AYT Matematik türevin geometrik yorumunda teğet ve normal denklemi kurma, dışarıdaki noktadan teğet çizme ve en yakın nokta sorularını çözümlü örneklerle öğrenin.",
+  "summary": "Bir fonksiyonun x₀ apsisli noktasındaki birinci türev değeri f'(x₀), o noktadan çizilen teğet doğrusunun eğimine eşittir. Teğet denklemi için önce değme noktası (x₀, f(x₀)) ile eğim f'(x₀) bulunur, ardından y − y₀ = m(x − x₀) kalıbına yerleştirilir.",
+  "intro": [
+    "AYT Matematik sınavında türev ünitesinin neredeyse her yıl doğrudan soru çıkaran başlığı türevin geometrik yorumudur. ÖSYM bu konuda yalnızca mekanik türev alma hızını değil, analitik geometri bilgisiyle türev kavramını birleştirme becerisini ölçer.",
+    "Bu rehberde eğri üzerindeki bir noktadan teğet ve normal denklemi kurmayı, eğri dışındaki bir noktadan çizilen teğetleri bulmayı, bir doğruya en yakın nokta sorularını ve sınavda öğrencilerin en çok puan kaybettiği grafik yorumlama tuzaklarını adım adım inceliyoruz."
+  ],
+  "sections": [
+    [
+      "temel-mantik",
+      "1. Türev ile Eğim İlişkisi: Teğet ve Normal Denklemi Nasıl Kurulur?",
+      [
+        "Türevin geometrik yorumunda tek bir temel kural vardır: y = f(x) eğrisine x = x₀ apsisli noktasından çizilen teğet doğrusunun eğimi m_T = f'(x₀) değerine eşittir. Eğri üzerindeki değme noktası A(x₀, y₀) hem eğri denklemini hem de teğet doğrusunun denklemini aynı anda sağlar.",
+        "Normal doğrusu ise değme noktasında teğet doğrusuna dik olan doğrudur. İki dik doğrunun eğimleri çarpımı −1 olduğu için, f'(x₀) ≠ 0 olmak üzere normalin eğimi m_N = −1 / f'(x₀) olur. Sınavda teğet x eksenine paralel ise f'(x₀) = 0, x eksenine dik ise türev tanımsızdır."
+      ],
+      [
+        "Değme noktası: A(x₀, f(x₀)) hem eğriyi hem teğeti sağlar",
+        "Teğet eğimi: m_T = f'(x₀) = tan(α)",
+        "Teğet denklemi: y − f(x₀) = f'(x₀) · (x − x₀)",
+        "Normal denklemi: y − f(x₀) = [−1 / f'(x₀)] · (x − x₀)"
+      ]
+    ],
+    [
+      "ornek-teget-normal",
+      "2. Çözümlü Örnek 1: Eğri Üzerindeki Noktadan Teğet ve Normal Denklemi",
+      [
+        "Soru: f(x) = x³ − 3x² + 4x + 1 eğrisine x = 2 apsisli noktasından çizilen teğet ve normal doğrularının denklemlerini bulunuz.",
+        "İlk adımda x = 2 değerini fonksiyonun kendisinde yerine koyarak değme noktasının ordinatını buluruz. İkinci adımda türev alıp x = 2 yazarak teğet eğimini hesaplarız. Son adımda eğimi ve noktası bilinen doğru denklemine yerleştiririz."
+      ],
+      [
+        "1) Değme noktası: f(2) = 2³ − 3(2²) + 4(2) + 1 = 8 − 12 + 8 + 1 = 5 ⇒ A(2, 5)",
+        "2) Türev fonksiyonu: f'(x) = 3x² − 6x + 4",
+        "3) Teğet eğimi: m_T = f'(2) = 3(4) − 6(2) + 4 = 4",
+        "4) Teğet denklemi: y − 5 = 4(x − 2) ⇒ y = 4x − 3",
+        "5) Normal eğimi m_N = −1/4 ⇒ y − 5 = (−1/4)(x − 2) ⇒ x + 4y − 22 = 0"
+      ]
+    ],
+    [
+      "disaridan-teget",
+      "3. Çözümlü Örnek 2: Eğri Dışındaki Bir Noktadan Çizilen Teğetler",
+      [
+        "Öğrencilerin en sık hata yaptığı kalıp, verilen noktanın eğri üzerinde olup olmadığını kontrol etmeden doğrudan f'(x₀) hesaplamaya çalışmaktır. Verilen P(x₁, y₁) noktası eğri üzerinde değilse, eğri üzerindeki bilinmeyen değme noktasına T(a, f(a)) adı verilir.",
+        "Soru: f(x) = x² + 4 parabolüne orijinden (0, 0) çizilen teğet doğrularının değme noktalarını ve denklemlerini bulunuz. Burada (0, 0) noktası parabol üzerinde değildir (0 ≠ 0² + 4). Bu yüzden değme noktası T(a, a² + 4) seçilir ve iki noktadan eğim ile türev eğimi eşitlenir."
+      ],
+      [
+        "Değme noktası: T(a, a² + 4) ve dış nokta O(0, 0)",
+        "Türevden eğim: m_T = f'(a) = 2a",
+        "İki noktadan eğim: m_T = [(a² + 4) − 0] / (a − 0) = (a² + 4) / a",
+        "Eşitleme: (a² + 4) / a = 2a ⇒ a² + 4 = 2a² ⇒ a² = 4 ⇒ a = 2 veya a = −2",
+        "Değme noktaları (2, 8) ve (−2, 8); teğet denklemleri y = 4x ve y = −4x olur"
+      ]
+    ],
+    [
+      "en-yakin-nokta",
+      "4. Çözümlü Örnek 3: Bir Eğrinin Doğruya En Yakın Noktasını Bulma",
+      [
+        "Bir y = f(x) eğrisinin kendisini kesmeyen bir d doğrusuna en yakın noktası, eğriye o doğruya paralel olarak çizilen teğetin değme noktasıdır. Paralel doğruların eğimleri eşit olduğundan, doğrunun eğimini m alıp f'(x) = m denklemini çözmek yeterlidir.",
+        "Soru: f(x) = x² − 2x + 5 parabolünün y = 4x − 7 doğrusuna en yakın noktasının koordinatlarını ve bu en kısa uzaklığı bulunuz."
+      ],
+      [
+        "Doğrunun eğimi: y = 4x − 7 ⇒ m = 4",
+        "Paralel teğet şartı: f'(x) = 2x − 2 = 4 ⇒ 2x = 6 ⇒ x = 3",
+        "En yakın nokta: f(3) = 9 − 6 + 5 = 8 ⇒ K(3, 8)",
+        "Noktanın 4x − y − 7 = 0 doğrusuna uzaklığı: |4(3) − 8 − 7| / √(4² + (−1)²) = 3 / √17"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. ÖSYM Grafik Sorularında En Sık Yapılan 3 Hata",
+      [
+        "İlk hata, grafikte teğet doğrusunun x ekseniyle yaptığı açıyı dar açı sanıp eğimin işaretini yanlış almaktır. Doğru sola yatıksa (geniş açı yapıyorsa) eğim kesinlikle negatiftir; eksenleri kestiği noktaların uzunluk oranının önüne eksi işareti konmalıdır.",
+        "İkinci hata, bileşke fonksiyonlu teğet sorularında zincir kuralını unutmaktır. Örneğin g(x) = f(x² − 1) fonksiyonunun x = 2 noktasındaki teğet eğimi g'(2) = f'(3) · 4 olarak hesaplanmalıdır. Üçüncü hata ise iki eğrinin birbirine teğet olduğu noktada hem f(x₀) = g(x₀) hem de f'(x₀) = g'(x₀) şartlarının birlikte sağlanması gerektiğini atlamaktır. Çözdüğünüz grafik sorularında eğim ve zincir kuralı adımlarını MatAI üzerinden kontrol ederek benzer kalıplarda hız kazanabilirsiniz."
+      ],
+      [
+        "Kontrol 1: Verilen nokta eğri üzerinde mi, yoksa dışarıda mı? Önce yerine koy.",
+        "Kontrol 2: Teğet doğrusu sola yatıksa f'(x₀) < 0, sağa yatıksa f'(x₀) > 0 olmalı.",
+        "Kontrol 3: İki eğri teğetse f(x₀) = g(x₀) ve f'(x₀) = g'(x₀) eşitliklerini birlikte kur."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-turev-maksimum-minimum-problemleri-cozumlu-rehber",
+    "title": "AYT Türev Max-Min Problemleri",
+    "text": "Geometrik yorumdan sonra türevle alan ve kâr optimizasyonu sorularını çözün"
+  }
+}

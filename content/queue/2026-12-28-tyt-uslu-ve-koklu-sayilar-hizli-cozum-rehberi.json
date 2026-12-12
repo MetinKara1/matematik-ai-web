@@ -1,0 +1,93 @@
+{
+  "slug": "tyt-uslu-ve-koklu-sayilar-hizli-cozum-rehberi",
+  "shortTitle": "TYT Üslü ve Köklü Sayılar",
+  "category": "TYT Matematik",
+  "symbol": "aⁿ",
+  "formula": "√(a ± 2√b) = √x ± √y",
+  "publishAfter": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "title": "TYT Üslü ve Köklü Sayılar: Hızlı Sadeleştirme ve Sınav Hataları",
+  "description": "TYT Matematik üslü ve köklü sayılarda en küçük üs parantezi, aᵇ = 1 denkleminin üç durumu, eşlenikle payda rasyonelleştirme ve iç içe kök kısa yollarını örneklerle öğrenin.",
+  "summary": "TYT üslü sayılarda toplama-çıkarma daima en küçük üs parantezine alınarak, üslü denklemlerde aᵇ = 1 kalıbı ise üç ayrı durum kontrol edilerek çözülür. Köklü sayılarda çift dereceli kök dışına çıkışta mutlak değer unutulmamalı, paydada kök varsa eşlenikle çarpılmalıdır.",
+  "intro": [
+    "Üslü ve köklü sayılar, TYT Matematik sınavında her yıl garanti soru getiren ve diğer tüm konuların (logaritma, dizi, geometri, problemler) işlem altyapısını oluşturan temel başlıklardır. Sınavda bu soruları yanlış yapan öğrencilerin çoğu kuralı bilmediği için değil, işaret ve parantez dikkatsizliği yüzünden puan kaybeder.",
+    "Bu rehberde üslü ifadelerde en küçük kuvvet parantezine alma tekniğini, tabanı ve üssü bilinmeyenli üslü denklemlerin üç kritik durumunu, köklü sayılarda eşlenik sadeleştirmeyi ve √(a ± 2√b) kalıbını çözümlü örneklerle inceliyoruz."
+  ],
+  "sections": [
+    [
+      "uslu-ortak-parantez",
+      "1. Çözümlü Örnek 1: Üslü Toplama ve Çıkarmada En Küçük Üs Parantezi",
+      [
+        "Üslü sayılarda çarpma yapılırken tabanlar aynıysa üsler toplanır; ancak toplama-çıkarma yapılırken üsler kesinlikle toplanmaz. Kesirli bir üslü ifadeyi en hızlı sadeleştirmenin yolu, pay ve paydadaki terimleri ayrı ayrı en küçük kuvvetin ortak parantezine almaktır.",
+        "Soru: (2¹² + 2¹¹ + 2¹⁰) / (2⁹ + 2⁸) işleminin sonucu kaçtır? Bu kalıpta her terimi ayrı ayrı açmak yerine payı 2¹⁰, paydayı ise 2⁸ parantezine aldığınızda hem büyük kuvvetler sadeleşir hem de parantez içinde yalnızca küçük tam sayılar kalır."
+      ],
+      [
+        "1) Payda en küçük kuvvet 2¹⁰: 2¹⁰(2² + 2¹ + 1) = 2¹⁰(4 + 2 + 1) = 2¹⁰ · 7",
+        "2) Paydada en küçük kuvvet 2⁸: 2⁸(2¹ + 1) = 2⁸ · 3",
+        "3) Oran: (2¹⁰ · 7) / (2⁸ · 3) = 2¹⁰⁻⁸ · (7 / 3)",
+        "4) Sonuç: 4 · (7 / 3) = 28 / 3"
+      ]
+    ],
+    [
+      "uslu-denklem-uc-durum",
+      "2. Çözümlü Örnek 2: (Taban)^(Üs) = 1 Denkleminin 3 Kritik Durumu",
+      [
+        "Sınavlarda en çok kök unutturan kalıp f(x)^g(x) = 1 denklemidir. Bu eşitliği sağlayan tüm reel kökleri eksiksiz bulmak için üç olasılığı sırayla test etmek şarttır: (1) Üs sıfır ve taban sıfırdan farklı, (2) Taban 1, (3) Taban −1 ve üs çift tam sayı.",
+        "Soru: (x − 3)^(x² − 4) = 1 denklemini sağlayan farklı x reel sayılarının toplamı kaçtır?"
+      ],
+      [
+        "Durum 1 (Üs = 0, Taban ≠ 0): x² − 4 = 0 ⇒ x = 2 ve x = −2 (tabanlar −1 ve −5 ≠ 0, ikisi de geçerli)",
+        "Durum 2 (Taban = 1): x − 3 = 1 ⇒ x = 4 (4 için 1¹² = 1, geçerli)",
+        "Durum 3 (Taban = −1, Üs çift): x − 3 = −1 ⇒ x = 2 (üs 2² − 4 = 0 çift, zaten Durum 1'de alındı)",
+        "Farklı kökler kümesi: {−2, 2, 4} ⇒ Kökler toplamı = −2 + 2 + 4 = 4"
+      ]
+    ],
+    [
+      "koklu-eslenik-ve-kural",
+      "3. Çözümlü Örnek 3: İç İçe Kök Kuralı ve Eşlenikle Payda Rasyonelleştirme",
+      [
+        "Köklü ifadelerde √(a ± 2√b) kalıbını gördüğünüzde, çarpımları b ve toplamları a olan x ≥ y iki pozitif sayı bulunursa ifade doğrudan √x ± √y olarak dışarı çıkar. İçeride 2 katsayısı yoksa önce karekökün önüne 2 getirilmelidir.",
+        "Soru: √(7 + 2√10) + 6 / (√5 − √2) işleminin sonucu kaçtır?"
+      ],
+      [
+        "1) İlk terim: Çarpımı 10, toplamı 7 olan sayılar 5 ve 2 ⇒ √(7 + 2√10) = √5 + √2",
+        "2) İkinci terim eşleniği (√5 + √2) ile çarpılır: 6(√5 + √2) / [(√5)² − (√2)²]",
+        "3) Payda 5 − 2 = 3 olur: 6(√5 + √2) / 3 = 2√5 + 2√2",
+        "4) Toplam: (√5 + √2) + (2√5 + 2√2) = 3√5 + 3√2"
+      ]
+    ],
+    [
+      "negatif-parantez-cift-kok",
+      "4. İşaret Tuzakları: (−2)⁴ ile −2⁴ Farkı ve Çift Dereceli Kök",
+      [
+        "TYT'de en fazla dikkatsizlik hatası üslü sayıların parantezinde ve çift dereceli kök çıkışında yapılır. (−2)⁴ = +16 iken −2⁴ = −16 değerine eşittir; çünkü ikinci yazılımda 4 kuvveti yalnızca 2'ye aittir, eksi işaretine etki etmez.",
+        "Benzer şekilde karekök içindeki bir tam kare dışarı çıkarken √(x²) = x yazmak büyük hatadır; doğrusu çift dereceli köklerde ²ⁿ√(x²ⁿ) = |x|, tek dereceli köklerde ise ²ⁿ⁺¹√(x²ⁿ⁺¹) = x şeklindedir. Örneğin x < 0 için √(x²) = −x olur."
+      ],
+      [
+        "Parantez farkı: (−3)² = +9 ; −3² = −9 ; (−3)³ = −27",
+        "Çift dereceli kök: √(x²) = |x| (x < 0 ise −x olarak çıkar)",
+        "Tek dereceli kök: ³√(x³) = x (işareti aynen korunur)",
+        "Kök toplama: √9 + √16 = 3 + 4 = 7 ≠ √25 (kök içi ayrı ayrı toplanmaz!)"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. Hızlı Çözüm İçin Sınav Kontrol Listesi",
+      [
+        "Üslü sayılarda tabanlar 4, 8, 9, 25, 27 gibi bileşik sayılarsa ilk hamle her zaman tüm tabanları asal sayıların (2, 3, 5) kuvvetine çevirmektir. Bu tek hamle kesir içindeki neredeyse tüm terimlerin sadeleşmesini sağlar.",
+        "Köklü denklemlerde ise her iki tarafın karesini aldığınızda 'yalancı kök' üreyebilir. Bu nedenle kare alarak bulduğunuz her x değerini mutlaka başlangıçtaki köklü denklemde yerine koyup sağladığını doğrulayın. İşaret ve eşlenik adımlarında tereddüt ettiğiniz soruları MatAI ile kontrol ederek temel işlem hızınızı güvenle artırabilirsiniz."
+      ],
+      [
+        "Kontrol 1: Bileşik tabanları (4, 8, 9, 27) ilk adımda asal tabana çevir.",
+        "Kontrol 2: Çift dereceli kökten çıkarırken daima mutlak değer |...| kullan.",
+        "Kontrol 3: Kare alarak çözdüğün köklü denklemin köklerini orijinal denklemde test et."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "tyt-mutlak-deger-denklem-ve-esitsizlik-rehberi",
+    "title": "TYT Mutlak Değer Rehberi",
+    "text": "Çift dereceli köklerle doğrudan bağlantılı mutlak değer sorularını inceleyin"
+  }
+}

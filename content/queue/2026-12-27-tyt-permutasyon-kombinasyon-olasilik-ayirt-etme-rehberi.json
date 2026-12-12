@@ -1,0 +1,93 @@
+{
+  "slug": "tyt-permutasyon-kombinasyon-olasilik-ayirt-etme-rehberi",
+  "shortTitle": "TYT Permütasyon Kombinasyon Olasılık",
+  "category": "TYT Matematik",
+  "symbol": "P/C",
+  "formula": "P(A) = s(A) / s(E)",
+  "publishAfter": "2026-12-27",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "title": "TYT Permütasyon, Kombinasyon ve Olasılık: Ayırt Etme ve Çözüm Rehberi",
+  "description": "TYT ve AYT Matematik permütasyon, kombinasyon ve olasılık sorularını birbirinden ayırt etme, yan yana dizilim ve tümleyen olasılık yöntemini çözümlü örneklerle öğrenin.",
+  "summary": "Soru metninde seçilen elemanların kendi arasındaki sırası sonucu değiştiriyorsa permütasyon (sıralama), değiştirmiyorsa kombinasyon (seçme) kullanılır. Olasılık sorularında 'en az biri' ifadesini gördüğünüz anda istenmeyen durumu hesaplayıp 1'den çıkarmak en hızlı ve en hatasız yoldur.",
+  "intro": [
+    "Permütasyon, kombinasyon ve olasılık (PKO), hem TYT hem de AYT sınavlarında adayların en çok çekindiği ama mantığı kavrandığında rakiplerle arayı açan konulardır. Öğrencilerin yaşadığı temel zorluk formülleri unutmak değil, bir problemde sıralama mı yoksa yalnızca seçme mi yapılması gerektiğine karar verememektir.",
+    "Bu rehberde permütasyon ile kombinasyonu tek bir test sorusuyla nasıl ayırt edeceğinizi, yan yana olma sorularında bloklama tekniğini ve 'en az biri' kalıplarında tümleyen olasılık hesabını çözümlü örneklerle anlatıyoruz."
+  ],
+  "sections": [
+    [
+      "ayirt-etme-testi",
+      "1. Permütasyon mu Kombinasyon mu? Tek Soruluk Ayırt Etme Testi",
+      [
+        "Bir sayma sorusunu okuduğunuzda kendinize şu tek soruyu sorun: 'Seçtiğim iki kişinin veya nesnenin yerini değiştirirsem yeni bir durum oluşur mu?' Cevap EVET ise sıralama önemlidir ve permütasyon P(n, r) kullanılır; cevap HAYIR ise yalnızca grup seçimi vardır ve kombinasyon C(n, r) kullanılır.",
+        "Örneğin 6 kişi arasından 3 kişilik bir gezi komitesi seçerken Ali-Ayşe-Can grubu ile Can-Ali-Ayşe grubu aynı komitedir (kombinasyon). Ancak aynı 6 kişiden bir başkan, bir başkan yardımcısı ve bir sekreter seçilirse Ali'nin başkan olması ile sekreter olması farklı durumlardır (permütasyon)."
+      ],
+      [
+        "Kombinasyon (Seçme): Sıra önemsiz ⇒ C(6, 3) = (6 · 5 · 4) / (3 · 2 · 1) = 20",
+        "Permütasyon (Sıralama): Sıra önemli ⇒ P(6, 3) = 6 · 5 · 4 = 120",
+        "Önemli kural: Önce seç (kombinasyon), sonra gerekiyorsa sırala (faktöriyel)",
+        "Toplama vs Çarpma: İşlem bitmediyse ÇARP (ve), alternatif durum varsa TOPLA (veya)"
+      ]
+    ],
+    [
+      "yan-yana-dizilim",
+      "2. Çözümlü Örnek 1: Yan Yana Olma Sorularında Bloklama Yöntemi",
+      [
+        "Belirli elemanların yan yana bulunması istendiğinde bu elemanlar birbirine bağlanarak tek bir paket (blok) kabul edilir. Önce bloklar ve kalan tekil elemanlar birlikte sıralanır, ardından bağlı bloğun kendi içindeki yer değiştirmeleriyle çarpılır.",
+        "Soru: 3 kız ve 4 erkek öğrenci, kız öğrenciler her zaman yan yana olmak şartıyla düz bir sıraya kaç farklı şekilde oturabilir?"
+      ],
+      [
+        "1) 3 kız öğrenciyi birbirine bağla ⇒ 1 blok (K₁K₂K₃)",
+        "2) Sıralanacak toplam parça sayısı: 1 kız bloğu + 4 erkek = 5 parça",
+        "3) Bu 5 parçanın sıralanışı: 5! = 120",
+        "4) Kızların kendi blokları içinde yer değiştirmesi: 3! = 6",
+        "5) Toplam dizilim: 5! · 3! = 120 · 6 = 720 farklı şekilde"
+      ]
+    ],
+    [
+      "tumleyen-olasilik",
+      "3. Çözümlü Örnek 2: 'En Az Biri' Olasılık Sorularında Tümleyen Yöntemi",
+      [
+        "Olasılık sorularında 'en az biri kırmızı', 'en az ikisi sağlam' gibi ifadeler gördüğünüzde tek tek 1 kırmızı, 2 kırmızı diye durum toplamak yerine, istenmeyen olayın (hiç kırmızı olmaması) olasılığını bulup 1'den çıkarmak hem işlem süresini kısaltır hem hata riskini azaltır.",
+        "Soru: Bir torbada 4 kırmızı ve 3 mavi özdeş top vardır. Torbadan rastgele aynı anda 2 top çekildiğinde en az birinin kırmızı olma olasılığı kaçtır?"
+      ],
+      [
+        "1) Evrensel küme (7 toptan 2 top seçimi): s(E) = C(7, 2) = (7 · 6) / 2 = 21",
+        "2) İstenmeyen durum (ikisinin de mavi olması): C(3, 2) = 3",
+        "3) İstenmeyen olayın olasılığı: P(A') = 3 / 21 = 1 / 7",
+        "4) İstenen olasılık: P(A) = 1 − P(A') = 1 − 1/7 = 6/7"
+      ]
+    ],
+    [
+      "geometrik-kombinasyon",
+      "4. Çözümlü Örnek 3: Doğrusal Noktalarla Üçgen Oluşturma",
+      [
+        "ÖSYM, kombinasyon bilgisini geometriyle birleştirerek aynı doğru üzerinde bulunan noktalarla kaç üçgen veya doğru çizilebileceğini sorar. Burada mantık basittir: Tüm noktaların üçlü seçimi olan C(n, 3) sayısından, aynı doğru üzerinde olduğu için üçgen oluşturamayan noktaların üçlü seçimi çıkarılır.",
+        "Soru: Düzlemde herhangi üçü doğrusal olmayan 4 nokta ile d doğrusu üzerinde bulunan 5 nokta veriliyor (toplam 9 nokta). Köşeleri bu 9 noktadan seçilen kaç farklı üçgen çizilebilir?"
+      ],
+      [
+        "1) Hiç kısıt olmasaydı 9 noktadan üçlü seçim: C(9, 3) = (9 · 8 · 7) / 6 = 84",
+        "2) d doğrusu üzerindeki 5 nokta kendi arasında üçgen oluşturamaz: C(5, 3) = 10",
+        "3) Çizilebilecek üçgen sayısı: 84 − 10 = 74 farklı üçgen"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. PKO Sorularında En Sık Yapılan 3 Hata",
+      [
+        "Birinci hata, özdeş nesnelerin sıralanmasında tekrarlı permütasyonu unutmaktır. Örneğin 'MATEMATİK' kelimesinin harfleri sıralanırken tekrar eden harflerin faktöriyellerine (M için 2!, A için 2!, T için 2!) bölünmezse sonuç katlanarak yanlış çıkar.",
+        "İkinci hata, aynı anda çekilen toplarda veya seçilen gruplarda sıralama varmış gibi permütasyon kullanmaktır; 'aynı anda' ifadesi her zaman kombinasyon gerektirir. Üçüncü hata ise bağımsız olaylarda 've' bağlacı için çarpma yerine toplama yapmaktır. Sayma ve olasılık sorularında kurduğunuz durum ağaçlarını MatAI ile adım adım kontrol ederek eksik veya fazla saydığınız durumları anında tespit edebilirsiniz."
+      ],
+      [
+        "Kontrol 1: Yer değiştirince sonuç değişiyorsa Permütasyon, değişmiyorsa Kombinasyon.",
+        "Kontrol 2: 'En az biri' ifadesi varsa 1 − P(hiçbiri) formülünü uygula.",
+        "Kontrol 3: Tekrar eden özdeş elemanlarda mutlaka tekrarlı permütasyon bölmesini yap."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "deneysel-ve-teorik-olasilik-farki-ornekler",
+    "title": "Deneysel ve Teorik Olasılık Farkı",
+    "text": "Olasılık kavramının deneysel ve teorik farklarını örneklerle pekiştirin"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "trigonometrik-integraller-ve-yarim-aci-donusumleri-rehberi",
+  "shortTitle": "Trigonometrik İntegraller Rehberi",
+  "category": "İntegral ve Trigonometri",
+  "symbol": "∫",
+  "formula": "sin²x = (1 − cos2x)/2",
+  "publishAfter": "2026-12-15",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "title": "Trigonometrik İntegraller: Yarım Açı, u Dönüşümü ve Çözümlü Örnekler",
+  "description": "Trigonometrik integrallerde sinx, cosx, sin²x, cos²x ve çarpım ifadelerinin yarım açı formülleri ve değişken değiştirme ile adım adım çözüm rehberi.",
+  "summary": "Trigonometrik integralleri çözerken önce sinx veya cosx'in türev çifti (u dönüşümü) olup olmadığına bakın; çift kuvvetli sin²x veya cos²x ifadelerinde ise yarım açı indirgeme formüllerini kullanarak integrali doğrudan alınabilir hale getirin.",
+  "intro": [
+    "Trigonometrik integraller, hem üniversite düzeyindeki kalkülüs derslerinin hem de ileri düzey sınav hazırlıklarının en çok karıştırılan başlıklarından biridir. Öğrencilerin çoğu temel sinx ve cosx integrallerini bilmesine rağmen sin²x, cos³x veya sin(3x)·cos(3x) gibi ifadelerle karşılaştığında hangi özdeşliği kullanacağını seçmekte zorlanır.",
+    "Bu rehberde trigonometrik integralleri üç net stratejiye ayırıyoruz: doğrudan değişken değiştirme (u dönüşümü), çift kuvvetlerde yarım açı indirgemesi ve tek kuvvetlerde sin²x + cos²x = 1 ayrıştırması."
+  ],
+  "sections": [
+    [
+      "temel-kurallar",
+      "1. Temel Trigonometrik İntegral Kuralları ve İşaret Hatası Koruması",
+      [
+        "Trigonometrik integrallerde en sık yapılan hata, türev ile integralin eksi işaretini karıştırmaktır. Bunu sıfıra indirmek için tek bir altın kontrol kuralı kullanın: bulduğunuz sonucun türevini zihinden alın. cosx'in türevi −sinx olduğundan, sinx'in integrali mutlaka −cosx + C olmalıdır.",
+        "İçerideki açı ax + b biçiminde doğrusal bir ifadeyse, integral aldıktan sonra sonucu açının türevi olan a katsayısına bölmeyi asla unutmayın."
+      ],
+      [
+        "∫ sin(x) dx = −cos(x) + C",
+        "∫ cos(x) dx = sin(x) + C",
+        "∫ sin(ax) dx = −(1/a) cos(ax) + C",
+        "∫ sec²(x) dx = tan(x) + C"
+      ]
+    ],
+    [
+      "cift-kuvvetler",
+      "2. sin²x ve cos²x İntegralleri: Yarım Açı İndirgeme Formülü",
+      [
+        "sin²x veya cos²x ifadesinin yanında türevi (cosx veya sinx) bulunmadığı için doğrudan u dönüşümü yapılamaz. Bu durumda kosinüs yarım açı özdeşliğinden elde edilen derece düşürme formülleri integrali iki satırda çözer.",
+        "Örnek olarak ∫ sin²(x) dx integralini adım adım hesaplayalım:"
+      ],
+      [
+        "Özdeşlik: sin²(x) = (1 − cos(2x)) / 2  ve  cos²(x) = (1 + cos(2x)) / 2",
+        "∫ sin²(x) dx = ∫ (1/2 − (1/2)cos(2x)) dx",
+        "= x/2 − (1/4)sin(2x) + C"
+      ]
+    ],
+    [
+      "tek-kuvvetler",
+      "3. Tek Kuvvetli İfadelerde (sin³x, cos³x) Pisagor Ayrıştırması",
+      [
+        "sinx veya cosx'in kuvveti tek sayıysa (örneğin sin³x veya cos⁵x), bir çarpanı diferansiyel (du) için ayırıp kalan çift kuvveti sin²x + cos²x = 1 özdeşliğiyle diğer fonksiyona çevirmek her zaman çalışır.",
+        "Aşağıdaki örnekte ∫ cos³(x) dx integralini cos²(x) · cos(x) biçiminde parçalayarak çözelim:"
+      ],
+      [
+        "∫ cos³(x) dx = ∫ (1 − sin²(x)) · cos(x) dx",
+        "u = sin(x) ⇒ du = cos(x) dx",
+        "= ∫ (1 − u²) du = u − u³/3 + C = sin(x) − sin³(x)/3 + C"
+      ]
+    ],
+    [
+      "carpim-ve-saglama",
+      "4. Çarpım İfadeleri, Belirli İntegral ve Türevle Sağlama",
+      [
+        "∫ sin(x)·cos⁴(x) dx gibi çarpım integrallerinde kuvveti büyük olan ifadeye u demek (u = cosx, du = −sinx dx) işlemi tek adımda polinom integraline dönüştürür. Belirli integralde ise u dönüşümü yaptığınızda alt ve üst açı sınırlarını da (örneğin x = 0 → u = 1, x = π/2 → u = 0) hemen güncelleyin.",
+        "Çözümü bitirdikten sonra bulduğunuz ifadenin türevini alarak başlangıçtaki trigonometrik integrandı elde edip etmediğinizi mutlaka kontrol edin. Karmaşık trigonometrik sadeleştirmelerde takıldığınız adımı MatAI üzerinden kontrol ederek doğru özdeşliği hızla görebilirsiniz."
+      ],
+      [
+        "Örnek: ∫[0, π/2] sin(x)·cos²(x) dx",
+        "u = cos(x) ⇒ du = −sin(x) dx ; x=0 → u=1, x=π/2 → u=0",
+        "= −∫[1, 0] u² du = ∫[0, 1] u² du = [u³/3]₀¹ = 1/3"
+      ]
+    ],
+    [
+      "tanjant-ve-sekant",
+      "5. Tanjant, Kotanjant ve Kesirli Trigonometrik İntegraller",
+      [
+        "∫ tan(x) dx veya ∫ cot(x) dx gibi ifadeler ezberden unutulsa bile, tan(x) = sin(x)/cos(x) yazıp paydaya u demek sonucu saniyeler içinde çıkarır. Paydada cos(x) varken u = cos(x) alındığında du = −sin(x) dx gelir ve integral doğrudan −ln|cos(x)| + C olarak bulunur.",
+        "Benzer biçimde sin(2x) veya cos(2x) içeren kesirli sorularda önce yarım açı formülleriyle pay ve paydayı aynı açıya indirmek, ardından ortak çarpanları sadeleştirmek işlem süresini ciddi biçimde kısaltır. Her adımda diferansiyel işaretini (du içindeki eksi işaretini) ayrı satırda yazmak, sınav anındaki işaret hatalarını neredeyse tamamen ortadan kaldırır."
+      ],
+      [
+        "∫ tan(x) dx = ∫ (sin(x)/cos(x)) dx = −ln|cos(x)| + C",
+        "∫ cot(x) dx = ∫ (cos(x)/sin(x)) dx = ln|sin(x)| + C",
+        "Kontrol: (−ln|cos(x)|)' = −(−sin(x)/cos(x)) = tan(x)"
+      ]
+    ],
+    [
+      "ozet-karar-tablosu",
+      "6. Hızlı Yöntem Seçim Özeti (Sınav Anı Kontrolü)",
+      [
+        "Soru karşınıza çıktığında üç saniyede şu sırayı izleyin: önce içeride türev çifti (sinx ile cosx veya tanx ile sec²x) varsa doğrudan u dönüşümü uygulayın; yalnızca tek kuvvetli sin³x veya cos³x varsa bir tanesini du için ayırıp kalanını sin²x + cos²x = 1 ile dönüştürün; yalnızca çift kuvvetli sin²x veya cos²x varsa yarım açı derece düşürme formülünü kullanın. Bu üç kural trigonometrik integral sorularının büyük çoğunluğunu hatasız çözmenizi sağlar."
+      ],
+      [
+        "Türev çifti var → u dönüşümü",
+        "Tek kuvvet (sin³, cos³) → Pisagor ayrıştırması",
+        "Çift kuvvet (sin², cos²) → Yarım açı indirgemesi"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+    "title": "AYT İntegral Sınav Taktikleri",
+    "text": "Genel integral yöntem seçimi ve alan hesabı rehberine göz atın"
+  }
+}

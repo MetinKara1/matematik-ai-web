@@ -1,0 +1,86 @@
+{
+  "slug": "fotografla-matematik-sorusu-cozerken-dogru-sonuc-alma-rehberi",
+  "shortTitle": "Fotoğrafla Matematik Sorusu Çözme",
+  "category": "Yapay Zeka ve Matematik",
+  "symbol": "∑",
+  "formula": "Görsel → Adım Adım Çözüm",
+  "publishAfter": "2026-12-13",
+  "publishedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "title": "Fotoğrafla Matematik Sorusu Çözme: Doğru ve Adım Adım Sonuç Rehberi",
+  "description": "Fotoğrafla matematik sorusu çözerken kesir, üs, kök ve geometri şekillerinin doğru okunması, yapay zeka adımlarının doğrulanması ve sınavda öğrenme kalıcılığı rehberi.",
+  "summary": "Fotoğrafla matematik sorusu çözerken doğru sonuç almanın yolu soruyu tek başına, gölgesiz ve dik açıyla kırpmak; yapay zekanın okuduğu denklemi orijinal soruyla karşılaştırmak ve her çözüm adımını bağımsız olarak kontrol etmektir.",
+  "intro": [
+    "Fotoğrafla matematik sorusu çözme uygulamaları, özellikle TYT ve AYT hazırlığında takıldığınız bir sorunun çözüm yolunu saniyeler içinde görmenizi sağlar. Ancak pek çok öğrenci, fotoğrafı eğik açıyla çektiği veya sayfada birden fazla soruyu aynı kareye aldığı için yanlış okunan bir üs ya da eksi işareti yüzünden hatalı çözümlerle karşılaşır.",
+    "Bu rehberde, fotoğrafla soru çözdürürken OCR ve yapay zeka doğruluğunu en üst seviyeye çıkaracak çekim kurallarını, çözüm adımlarını nasıl doğrulayacağınızı ve bu araçları yalnızca kopya çekmek yerine gerçek sınav hızına dönüştürmenin yollarını paylaşıyoruz."
+  ],
+  "sections": [
+    [
+      "cekme-kurallari",
+      "1. Kesir, Üs ve Köklerin Hatasız Okunması İçin Fotoğraf Kuralları",
+      [
+        "Matematik ifadeleri düz metinden farklıdır: küçük bir 2 rakamı tabanda indeks, üstte kuvvet veya karekök derecesi olabilir. Sayfaya eğik açıyla bakıldığında kamera perspektifi bu dikey hizayı bozar ve yapay zeka x² ifadesini x2 olarak okuyabilir.",
+        "Kamerayı kağıda tam dik (90 derece) tutun, yalnızca tek bir soruyu ve varsa o sorunun şeklini/grafiğini içine alacak şekilde kırpın. Kendi el yazınızla yazdığınız sorularda artı (+) ile t harfini, eksi (−) ile kesir çizgisini ve x harfi ile çarpı (×) işaretini belirgin şekilde ayırın."
+      ],
+      [
+        "Tek karede yalnızca 1 soru bırakın (komşu soruları kırpın)",
+        "Flaş yerine yumuşak yan ışık kullanın; kağıt parlaklığını ve el gölgesini önleyin",
+        "Geometri ve grafik sorularında eksen değerleri ile açı sembollerinin tamamı net olsun"
+      ]
+    ],
+    [
+      "denklem-dogrulama",
+      "2. Çözümden Önce İlk 5 Saniyede Yapmanız Gereken Kontrol",
+      [
+        "Uygulama çözümü ürettiğinde doğrudan en alttaki cevaba bakmak yerine ilk satırdaki 'okunan soru / denklem' bölümünü kitapçığınızla karşılaştırın. Tek bir parantezin eksik okunması veya 3/4 yerine 3/14 algılanması sonraki tüm adımların doğru mantıkla ama yanlış sayılarla ilerlemesine neden olur.",
+        "Özellikle logaritma tabanı, integralin alt-üst sınırları, mutlak değer çizgileri ve trigonometrik kare ifadeleri (sin²x ile sin(x²) farkı) mutlaka gözle doğrulanmalıdır."
+      ],
+      [
+        "Kontrol et: Parantezler, eksi işaretleri, sınırlar, üsler ve kök dereceleri birebir aynı mı?"
+      ]
+    ],
+    [
+      "adim-kontrol",
+      "3. Yapay Zeka Çözüm Adımlarını Matematiksel Olarak Doğrulama",
+      [
+        "En güçlü yapay zeka modelleri bile uzun cebirsel sadeleştirmelerde veya çok adımlı geometri sorularında zaman zaman işlem hatası yapabilir. Bu yüzden bulduğunuz sonucu basit bir sağlamayla test etme alışkanlığı kazanmalısınız.",
+        "Denklem sorularında bulduğunuz kökü baştaki denklemde yerine koyun ve tanım kümesini (paydayı sıfır yapan veya kök içini negatif yapan değerleri) kontrol edin. İntegral sorularında sonucun türevini alarak baştaki ifadeyi verip vermediğine bakın; geometri sorularında ise açıların toplamı ve üçgen eşitsizliği gibi temel tutarlılık kurallarını denetleyin."
+      ],
+      [
+        "Denklem sağlaması: Bulunan x değeri orijinal eşitliği sağlıyor mu?",
+        "Türev/İntegral sağlaması: F'(x) = f(x) eşitliği tutuyor mu?"
+      ]
+    ],
+    [
+      "sinav-verimi",
+      "4. Fotoğrafla Çözümü Gerçek Sınav Başarısına Dönüştürme Yöntemi",
+      [
+        "Çözümü yalnızca ekrandan okuyup geçmek, beynin 'bunu anladım' yanılgısına düşmesine yol açar; benzer soru bir hafta sonra denemede çıktığında kalem oynamayabilir. Bunun yerine çözümü gördükten sonra ekranı kapatın ve aynı soruyu boş bir kağıda tek başınıza baştan çözün.",
+        "Takıldığınız adımın nedenini tek cümleyle kenara not edin (örneğin 'değişken değiştirmede sınırları güncellemedim' veya 'iki kare farkını göremedim'). MatAI'nin adım adım açıklamalarını bu şekilde aktif tekrar aracı olarak kullandığınızda hem hızınız hem de deneme netleriniz düzenli olarak artar."
+      ],
+      [
+        "1) Fotoğrafı çek ve okunan denklemi doğrula",
+        "2) Sadece takıldığın ilk adımı gör, devamını kendin dene",
+        "3) Çözüm bittikten sonra soruyu bakmadan temiz kağıda tekrar çöz"
+      ]
+    ],
+    [
+      "geometri-ve-grafik",
+      "5. Geometri, Fonksiyon Grafiği ve Paragraf Problemlerinde Ekstra İpuçları",
+      [
+        "Geometri ve fonksiyon grafiği içeren sorularda yalnızca şekli değil, şeklin hemen üstündeki veya yanındaki uzunluk ve açı metinlerini de eksiksiz şekilde kadraja alın. Pek çok öğrenci yalnızca üçgeni veya parabolü kırpıp üstteki '|AB| = |AC|' ya da 'f(x) tek fonksiyondur' bilgisini dışarıda bıraktığı için yapay zeka eksik veriyle çözüm üretir.",
+        "Uzun yeni nesil TYT paragraf problemlerinde ise sorunun altında kendi yaptığınız karalamalar varsa fotoğrafı çekmeden önce kurşun kalem izlerini hafifçe silmek veya sorunun temiz halini çekmek metin tanıma doğruluğunu ciddi biçimde artırır. Adım adım çözümde kullanılan her formülün neden seçildiğini sorgulayarak ilerlediğinizde, sınavda karşınıza çıkan farklı sayılarla aynı soru kalıbını saniyeler içinde tanıyabilirsiniz."
+      ],
+      [
+        "Şekille birlikte tüm metin ve verilenleri tek karede tutun",
+        "Soru üzerindeki yoğun karalamalar OCR okumasını bozabilir",
+        "Her çözüm sonrası aynı kalıptan en az 2 benzer soru çözerek yöntemi kalıcı hale getirin"
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "ayt-integral-sinav-taktikleri-ve-degisken-degistirme-rehberi",
+    "title": "AYT İntegral Sınav Taktikleri",
+    "text": "AYT integral sorularında yöntem seçimi ve değişken değiştirme örneklerini inceleyin"
+  }
+}

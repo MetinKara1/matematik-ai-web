@@ -1,0 +1,94 @@
+{
+  "slug": "ayt-trigonometri-toplam-fark-yarim-aci-rehberi",
+  "shortTitle": "AYT Trigonometri Toplam-Fark",
+  "category": "AYT Matematik",
+  "symbol": "sin(a+b)",
+  "formula": "cos 2x = 2cos²x − 1",
+  "publishAfter": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "title": "AYT Trigonometri Toplam-Fark ve Yarım Açı Formülleri Çözümlü Rehber",
+  "description": "AYT Matematik trigonometri toplam-fark ve yarım açı formüllerini şekilli açı soruları, sadeleştirme ve trigonometrik denklemler üzerinde çözümlü örneklerle öğrenin.",
+  "summary": "AYT trigonometri sorularının büyük bölümü toplam-fark ve yarım açı dönüşümlerine dayanır. Özellikle cos 2x için üç eşdeğer biçimden (cos²x − sin²x, 2cos²x − 1, 1 − 2sin²x) yandaki 1 sabitini yok edeni seçmek sadeleştirmeyi tek adımda bitirir.",
+  "intro": [
+    "AYT Matematik sınavında her yıl en az 3 ila 5 soru getiren trigonometri ünitesinin kalbi toplam-fark ve yarım açı formülleridir. Öğrencilerin çoğu formülleri ezberlese de, bir geometrik şeklin içindeki açıyı iki dik üçgen açısının toplamı veya farkı olarak yazarken ya da cos 2x'in hangi açılımını seçeceğine karar verirken zaman kaybeder.",
+    "Bu rehberde toplam-fark formüllerini şekilli sorulara nasıl uyarlayacağınızı, yarım açı sadeleştirmelerinde '1 yok etme' tekniğini ve yarım açı içeren trigonometrik denklemlerin çözüm adımlarını örneklerle açıklıyoruz."
+  ],
+  "sections": [
+    [
+      "temel-formuller",
+      "1. Ezber Yerine Desen: Toplam-Fark ve Yarım Açı Özeti",
+      [
+        "Toplam-fark formüllerini karıştırmamak için iki basit desen yeterlidir: sinüs paylaşımcıdır ve işareti korur (sin·cos ± cos·sin); kosinüs ise bencil davranır ve işareti tersine çevirir (cos·cos ∓ sin·sin). Tanjant toplamında pay toplamla, payda ise 1 eksi çarpımla ilerler.",
+        "Yarım açı formülleri aslında toplam formülünde iki açıyı eşit (a = b = x) seçmekten ibarettir. Sınavda en çok işinize yarayacak hamle, cos 2x ifadesinin üç farklı yazılımını duruma göre seçmektir: yanında +1 varsa 2cos²x − 1, yanında −1 veya 1 − cos 2x varsa 1 − 2sin²x seçilir."
+      ],
+      [
+        "sin(a ± b) = sin a · cos b ± cos a · sin b",
+        "cos(a ± b) = cos a · cos b ∓ sin a · sin b",
+        "tan(a ± b) = (tan a ± tan b) / (1 ∓ tan a · tan b)",
+        "sin 2x = 2 sin x · cos x ; cos 2x = cos²x − sin²x = 2cos²x − 1 = 1 − 2sin²x"
+      ]
+    ],
+    [
+      "sekilli-tanjant-ornegi",
+      "2. Çözümlü Örnek 1: Birim Kareli ve Dikdörtgenli Şekillerde tan(α + β)",
+      [
+        "ÖSYM, bir dikdörtgen veya birim kareli zemin içine çizilmiş dar bir açının tanjantını sormayı çok sever. Doğrudan bir dik üçgen içinde bulunmayan x açısını, kenarları tam sayı olan iki dik üçgenin α ve β açılarının toplamı ya da farkı biçiminde yazmalısınız.",
+        "Soru: Birim kareli zeminde oluşturulan iki dik üçgende tan α = 1/2 ve tan β = 1/3 olarak okunmaktadır. Buna göre α + β dar açısının ölçüsü kaç derecedir?"
+      ],
+      [
+        "1) Formül: tan(α + β) = (tan α + tan β) / (1 − tan α · tan β)",
+        "2) Yerine koy: tan(α + β) = (1/2 + 1/3) / (1 − (1/2)(1/3))",
+        "3) Pay ve paydayı düzenle: Pay = 5/6 ; Payda = 1 − 1/6 = 5/6",
+        "4) Sonuç: tan(α + β) = (5/6) / (5/6) = 1 ⇒ α + β = 45°"
+      ]
+    ],
+    [
+      "bir-yok-etme",
+      "3. Çözümlü Örnek 2: Yarım Açı ile '1 Yok Etme' Sadeleştirme Tekniği",
+      [
+        "Kesirli trigonometrik ifadelerde payda veya payda 1 + cos 2x ya da 1 − cos 2x gördüğünüz anda hedefiniz o 1 sabitini yok etmektir. Yanlış cos 2x açılımını seçmek işlemi uzatır; doğru açılım ise ifadeyi iki satırda sadeleştirir.",
+        "Soru: (sin 2x) / (1 + cos 2x) ifadesinin en sade halini bulunuz (cos x ≠ 0)."
+      ],
+      [
+        "1) Paydaki sin 2x yerine 2 sin x · cos x yazılır",
+        "2) Paydada +1 olduğu için −1 içeren cos 2x = 2cos²x − 1 açılımı seçilir",
+        "3) Payda: 1 + (2cos²x − 1) = 2cos²x",
+        "4) Oran: (2 sin x · cos x) / (2cos²x) = sin x / cos x = tan x"
+      ]
+    ],
+    [
+      "denklem-ornegi",
+      "4. Çözümlü Örnek 3: Yarım Açı İçeren Trigonometrik Denklem Çözümü",
+      [
+        "Bir denklemde hem cos 2x hem de sin x birlikte bulunuyorsa tüm terimleri tek bir trigonometrik fonksiyona (burada sin x'e) dönüştürmek gerekir. Bu dönüşüm denklemi ikinci dereceden bir cebirsel denkleme indirger.",
+        "Soru: cos 2x + 3 sin x − 2 = 0 denkleminin [0, 2π) aralığındaki köklerini bulunuz."
+      ],
+      [
+        "1) cos 2x = 1 − 2sin²x yazılır: (1 − 2sin²x) + 3 sin x − 2 = 0",
+        "2) Düzenle: −2sin²x + 3 sin x − 1 = 0 ⇒ 2sin²x − 3 sin x + 1 = 0",
+        "3) Çarpanlara ayır: (2 sin x − 1)(sin x − 1) = 0",
+        "4) sin x = 1/2 ⇒ x = 30° (π/6) ve x = 150° (5π/6)",
+        "5) sin x = 1 ⇒ x = 90° (π/2) ; Toplam 3 kök: {π/6, π/2, 5π/6}"
+      ]
+    ],
+    [
+      "sinav-tuzaklari",
+      "5. AYT Trigonometride En Sık Yapılan 3 Hata",
+      [
+        "Birinci hata, √(1 − cos²x) ifadesini doğrudan sin x diye dışarı çıkarmaktır. Karekökten çıkış her zaman |sin x| şeklinde olur; açının hangi bölgede verildiği kontrol edilerek işaret belirlenmelidir.",
+        "İkinci hata, denklem çözerken her iki tarafı sin x veya cos x gibi bir ifadeye bölüp kök kaybetmektir. Bölmek yerine aynı tarafa alıp ortak paranteze alın. Üçüncü hata ise sadeleştirme sorularında paydanın sıfır olduğu uç değerleri göz ardı etmektir. Karmaşık trigonometrik dönüşümlerde doğru açılımı seçip seçmediğinizi MatAI ile anında doğrulayarak soru çözüm hızınızı artırabilirsiniz."
+      ],
+      [
+        "Kontrol 1: cos 2x açılımını yanındaki +1 veya −1 sabitini yok edecek biçimde seç.",
+        "Kontrol 2: Denklemde sadeleştirme yapma; ortak paranteze al ki kök kaybolmasın.",
+        "Kontrol 3: Bölge işaretlerini (I, II, III, IV. bölge) her adımda kontrol et."
+      ]
+    ]
+  ],
+  "related": {
+    "slug": "trigonometrik-integraller-ve-yarim-aci-donusumleri-rehberi",
+    "title": "Trigonometrik İntegraller",
+    "text": "Yarım açı dönüşümlerini AYT integral sorularında nasıl kullanacağınızı görün"
+  }
+}
